@@ -1,0 +1,207 @@
+# Municipal Activity Watch: pages checked every night.
+#
+# Fields
+#   id          unique key (never rename: it keys the saved state)
+#   entity      town / county
+#   bodies      which boards this page covers (used for labeling in the brief)
+#   url         index page. {year} and {yy} are filled in at run time.
+#   doc_patterns  regexes; a link is a "document" if it matches one of these
+#                 OR ends in .pdf/.doc/.docx
+#   follow      regex for sub-pages to open one level down (folders, event pages)
+#   depth       how many levels of `follow` pages to open (default 1, max 2)
+#   include_context  optional regex; keep only docs whose link text/heading matches
+#   kind        default document type if it can't be told from the file name
+#   verify      true = layout not yet confirmed; first real run will tell
+#
+# A source "breaks" when its page errors out or yields zero document links.
+# Two nights in a row opens a GitHub issue (GitHub emails you).
+
+sources:
+
+  # ---------------- Cape May City ----------------
+  - id: cmc-council-calendar
+    entity: Cape May City
+    bodies: [City Council]
+    url: https://www.capemaycity.com/meetings/182/
+    follow: '/events/\d+'
+    doc_patterns: ['/meetingfiles/']
+    verify: true
+  - id: cmc-boards-calendar
+    entity: Cape May City
+    bodies: [Planning Board, Zoning Board, Historic Preservation Commission]
+    url: https://www.capemaycity.com/meetings/183/
+    follow: '/events/\d+'
+    doc_patterns: ['/meetingfiles/']
+    verify: true
+  - id: cmc-archive
+    entity: Cape May City
+    bodies: [City Council, Planning Board, Zoning Board, Historic Preservation Commission]
+    url: https://www.capemaycity.com/meeting-agendas-minutes-archive
+    follow: '/events/\d+'
+    doc_patterns: ['/meetingfiles/']
+    verify: true
+
+  # ---------------- West Cape May ----------------
+  - id: wcm-boc-minutes
+    entity: West Cape May
+    bodies: [Board of Commissioners]
+    url: https://www.westcapemay.us/government/agendas-minutes/board-of-commissioners-minutes/{year}.html
+    doc_patterns: ['/file\.html$']
+    kind: minutes
+    verify: true
+  - id: wcm-pzb
+    entity: West Cape May
+    bodies: [Planning/Zoning Board]
+    url: https://www.westcapemay.us/document-center/agendas-minutes/planning-zoning-board.html
+    follow: '{year}'
+    doc_patterns: ['/file\.html$']
+    verify: true
+  - id: wcm-legal-notices
+    entity: West Cape May
+    bodies: [Board of Commissioners, Planning/Zoning Board, Historic Preservation Commission, other boards]
+    url: https://www.westcapemay.us/document-center-quick-links/legal-notices.html
+    follow: '{year}-\d\d-|meeting-notices-agendas'
+    depth: 2
+    doc_patterns: ['/file\.html$']
+    kind: agenda
+    verify: true
+
+  # ---------------- Cape May Point ----------------
+  - id: cmp-documents
+    entity: Cape May Point
+    bodies: [Board of Commissioners, Planning Board]
+    url: https://capemaypoint.org/documentcenter.php
+    doc_patterns: ['/uploaded_files/document/']
+  - id: cmp-planning
+    entity: Cape May Point
+    bodies: [Planning Board]
+    url: https://capemaypoint.org/planningboard.php
+    doc_patterns: ['/uploaded_files/document/']
+  - id: cmp-notices
+    entity: Cape May Point
+    bodies: [Public notices]
+    url: https://capemaypoint.org/publicnotices.php
+    doc_patterns: ['/uploaded_files/']
+    kind: notice
+
+  # ---------------- Lower Township ----------------
+  - id: lt-council
+    entity: Lower Township
+    bodies: [Township Council]
+    url: https://townshipoflower.org/mayor.php
+    doc_patterns: ['/uploadfiles/', '/uploaded_files/']
+  - id: lt-planning-zoning
+    entity: Lower Township
+    bodies: [Planning Board, Zoning Board]
+    url: https://townshipoflower.org/planning-zoning.php
+    doc_patterns: ['/uploadfiles/', '/uploaded_files/']
+  - id: lt-notices
+    entity: Lower Township
+    bodies: [Public notices]
+    url: https://townshipoflower.org/publicnotices.php
+    doc_patterns: ['/uploadfiles/', '/uploaded_files/']
+    kind: notice
+
+  # ---------------- Middle Township ----------------
+  - id: mt-committee-agendas
+    entity: Middle Township
+    bodies: [Township Committee]
+    url: https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-{year}/
+    doc_patterns: ['/wp-content/uploads/']
+    kind: agenda
+  - id: mt-committee-minutes
+    entity: Middle Township
+    bodies: [Township Committee]
+    url: https://middletownship.com/departments/clerkregistrar/prior-meeting-minutes/committee-meeting-minutes-{year}/
+    doc_patterns: ['/wp-content/uploads/']
+    kind: minutes
+  - id: mt-pb-agendas
+    entity: Middle Township
+    bodies: [Planning Board]
+    url: https://middletownship.com/departments/zoning-office/planning/planning-board-meeting-dates/
+    doc_patterns: ['/wp-content/uploads/']
+    kind: agenda
+  - id: mt-pb-minutes
+    entity: Middle Township
+    bodies: [Planning Board]
+    url: https://middletownship.com/departments/zoning-office/planning/planning-board-meeting-minutes/
+    doc_patterns: ['/wp-content/uploads/']
+    kind: minutes
+  - id: mt-zb-agendas
+    entity: Middle Township
+    bodies: [Zoning Board]
+    url: https://middletownship.com/departments/zoning-office/zoning/zoning-board-meeting-dates/
+    doc_patterns: ['/wp-content/uploads/']
+    kind: agenda
+  - id: mt-zb-minutes
+    entity: Middle Township
+    bodies: [Zoning Board]
+    url: https://middletownship.com/departments/zoning-office/zoning/zoning-board-meeting-minutes/
+    doc_patterns: ['/wp-content/uploads/']
+    kind: minutes
+  - id: mt-notices
+    entity: Middle Township
+    bodies: [Public notices]
+    url: https://middletownship.com/public-notices/
+    doc_patterns: ['/wp-content/uploads/']
+    kind: notice
+
+  # ---------------- Wildwood Crest ----------------
+  - id: wc-agendas
+    entity: Wildwood Crest
+    bodies: [Board of Commissioners, Planning Board, Zoning Board]
+    url: https://wildwoodcrest.org/agendas.php
+    doc_patterns: ['/uploadfiles/']
+    kind: agenda
+  - id: wc-minutes
+    entity: Wildwood Crest
+    bodies: [Board of Commissioners, Planning Board, Zoning Board]
+    url: https://wildwoodcrest.org/minutes.php
+    doc_patterns: ['/uploadfiles/']
+    kind: minutes
+
+  # ---------------- Wildwood ----------------
+  - id: ww-commissioners
+    entity: Wildwood
+    bodies: [Board of Commissioners]
+    url: https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/{year}
+    doc_patterns: ['/uploads/documents/']
+  - id: ww-planning-zoning
+    entity: Wildwood
+    bodies: [Planning/Zoning Board]
+    url: https://wildwoodnj.gov/documentcenter/23/planningzoningboardofadjustment/{year}
+    doc_patterns: ['/uploads/documents/']
+  - id: ww-redevelopment
+    entity: Wildwood
+    bodies: [Redevelopment]
+    url: https://wildwoodnj.gov/Redevelopment
+    doc_patterns: ['/uploads/documents/']
+    verify: true
+  - id: ww-notices
+    entity: Wildwood
+    bodies: [Public notices]
+    url: https://wildwoodnj.gov/publicnotices
+    doc_patterns: ['/uploads/documents/']
+    kind: notice
+    verify: true
+
+  # ---------------- North Wildwood ----------------
+  - id: nw-council
+    entity: North Wildwood
+    bodies: [City Council]
+    url: https://northwildwood.com/departments/city-clerk/council-schedule-agenda-and-minutes/
+    doc_patterns: ['/wp-content/uploads/']
+  - id: nw-planning
+    entity: North Wildwood
+    bodies: [Planning Board]
+    url: https://northwildwood.com/departments/zoningplanning-board/planning-board-agendas-minutes/
+    doc_patterns: ['/wp-content/uploads/']
+
+  # ---------------- Cape May County ----------------
+  - id: county-agenda-center
+    entity: Cape May County
+    bodies: [Board of County Commissioners, Planning Board, Development Review Committee,
+             Agricultural Development Board (farmland), Open Space Review Board]
+    url: https://www.capemaycountynj.gov/AgendaCenter
+    doc_patterns: ['/AgendaCenter/ViewFile/']
+    include_context: 'Commissioners|Planning Board|Development Review|Agricultur|Open Space'

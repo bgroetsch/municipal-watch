@@ -1,0 +1,71 @@
+name: Nightly municipal watch
+
+on:
+  schedule:
+    # GitHub schedules run on UTC. 06:20 UTC = 1:20 AM EST / 2:20 AM EDT,
+    # finished well before the 6:05 AM Eastern brief.
+    - cron: "20 6 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Run a single source id (optional)"
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: municipal-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Ensure alert label exists
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh label create source-broken --color B60205 --description "A watched page stopped working" 2>/dev/null || true
+
+      - name: Check all sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ github.event.inputs.only }}" ]; then
+            python watch.py --only "${{ github.event.inputs.only }}"
+          else
+            python watch.py
+          fi
+
+      - name: Save results
+        run: |
+          git config user.name "municipal-watch bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A state data docs
+          git diff --cached --quiet || git commit -m "Nightly watch $(date -u +%F)"
+          git push
+
+      # If anything above crashes, this issue (and GitHub's own failure email) tells Brian.
+      - name: Open issue if the whole run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create --label source-broken \
+            --title "Nightly run failed: [workflow] $(date -u +%F)" \
+            --body "The whole nightly run crashed. Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
