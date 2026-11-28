@@ -197,6 +197,8 @@ def extract_links(html: str, base: str, src: dict) -> tuple[list[dict], list[str
             continue
         seen.add(url)
         text = a.get_text(" ", strip=True)
+        if text.lower() in ("download selected", "download all"):
+            continue  # bulk-download buttons, not documents
         is_doc = bool(DOC_EXT.search(url)) or any(p.search(url) for p in pats)
         if is_doc and host == base_host:
             docs.append({"url": url, "link_text": text[:200], "context": context_for(a)})
