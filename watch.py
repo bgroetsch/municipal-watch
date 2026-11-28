@@ -49,7 +49,26 @@ TODAY = dt.date.today()
 # ---------------------------------------------------------------- helpers
 def fill(template: str, year: int | None = None) -> str:
     y = year or TODAY.year
-    return template.replace("{year}", str(y)).replace("{yy}", f"{y % 100:02d}")
+    frm = (TODAY - dt.timedelta(days=75)).strftime("%m%%2F%d%%2F%Y")
+    to = (TODAY + dt.timedelta(days=45)).strftime("%m%%2F%d%%2F%Y")
+    return (template.replace("{year}", str(y)).replace("{yy}", f"{y % 100:02d}")
+            .replace("{from_date}", frm).replace("{to_date}", to))
+
+
+def json_to_html(obj) -> str:
+    """Flatten every string in a JSON response so embedded HTML links can be parsed."""
+    out = []
+    def walk(o):
+        if isinstance(o, dict):
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+        elif isinstance(o, str):
+            out.append(o)
+    walk(obj)
+    return "<div>" + "\n".join(out) + "</div>"
 
 
 def load_json(p: Path, default):
@@ -101,6 +120,8 @@ class Fetcher:
         err = None
         try:
             r = self.s.get(url, timeout=45)
+            if r.status_code == 200 and "json" in r.headers.get("Content-Type", ""):
+                return json_to_html(r.json())
             if r.status_code == 200 and "<a" in r.text.lower():
                 return r.text
             err = f"HTTP {r.status_code}"
@@ -199,6 +220,10 @@ def crawl(fetcher: Fetcher, src: dict) -> tuple[list[dict], int]:
         else:
             raise
     found, subs = extract_links(html, start, src)
+    if not found and not subs and hasattr(fetcher, "_browser_html"):
+        rendered = fetcher._browser_html(start)
+        if rendered:
+            found, subs = extract_links(rendered, start, src)
     docs.extend(found)
     visited = {start}
     frontier = subs

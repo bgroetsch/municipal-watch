@@ -159,3 +159,19 @@ def test_zero_links_is_failure(sandbox, monkeypatch):
     health = json.loads((root / "state" / "health.json").read_text())
     assert health["lt-pz"]["consecutive_failures"] == 1
     assert "no document links" in health["lt-pz"]["last_error"]
+
+
+def test_json_feed_links():
+    feed = {"data": [{"html": '<div class="m"><a href="https://www.capemaycity.com/events/42326/">12-08 Planning Board</a>'
+                              '<a href="/meetingfiles/42326/agendas/de4e.pdf">Agenda</a>'
+                              '<a href="/meetingfiles/42326/attachments/0b5d.pdf">Plans</a></div>'}]}
+    html = watch.json_to_html(feed)
+    src = {"doc_patterns": ["/meetingfiles/"]}
+    docs, _ = watch.extract_links(html, "https://www.capemaycity.com/meetings/get_list?x=1", src)
+    assert sorted(d["url"].rsplit("/", 2)[-2] for d in docs) == ["agendas", "attachments"]
+    assert "Planning Board" in docs[0]["context"]
+
+
+def test_date_window_filled():
+    url = watch.fill("x?start_date={from_date}&end_date={to_date}")
+    assert "{" not in url and "%2F" in url
