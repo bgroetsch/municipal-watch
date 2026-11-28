@@ -1,0 +1,1239 @@
+SOURCE: https://townshipoflower.org/uploadfiles/Resolutions%20Oct%205.pdf
+ENTITY: Lower Township
+LINK TEXT: Resolutions
+CONTEXT: Agenda Packet | Resolutions
+DATE: 2026-10-05 (month-day)
+
+Signed Resolutions —- October 5, 2026
+
+Res. #2026-318
+Res. #2026-319
+
+Res, #2026-320
+Res, #2026-321
+Res, #2026-322
+Res. #2026-323
+Res, #2026-324
+
+Res, #2026-325
+
+Res, #2026-326
+Res, #2026-327
+
+Res, #2026-328
+
+Res. #2026-329
+
+Res. #2026-330
+
+Res, #2026-331
+
+Authorization for the Payment of Vouchers $610,740.48
+
+Insertion of Special Item of Revenue Pursuant to N.J.S.A. 40A:4-87, Chapter 159 (Cops in Shops,
+$4,480)
+
+Authorizing an Agreement Between the County of Cape May and the Township of Lower for the
+Purchase of Gasoline and Diesel Fuel through the Commodity Resale System
+
+Approval of Change Order #1 to Fred Schiavone Construction, Inc. for Clem Mulligan Sports
+Complex Storm Sewer Pump Station Project (LT-C-067)
+
+A Resolution Awarding a Non-Fair and Open Contract to Power DMS to Renew the Software and
+Maintenance for Lower Township Police Department
+
+Approval of a Refund for the Football Program 2026 of $20.00 (Gray)
+
+Approval of a Refund for the Fall Soccer Program 2026 of $10.00 (Gallagher)
+
+Approval of Change Order #1 to A. Larsen Construction, LLC for Delaware Bay Beach Stormwater
+Outfall Extension - Phase 1 Contract 2 (LT-C-070)
+
+Authorization for Refund of Taxes
+
+Insertion of Special Item of Revenue Pursuant to N.J.S.A. 40A:4-87, Chapter 159 (ACM JIF - Safety
+Optional Safety, $2,000)
+
+Insertion of Special Item of Revenue Pursuant to N.J.S.A. 40A:4-87, Chapter 159 (Municipal Alliance
+Program, $26,215)
+
+A Resolution Approving a Professional Service Contract with DeBlasio & Associates for Surveying &
+Engineering Phase Services for the Municipal Complex Parking Improvements Project (LT-C-079)
+Approval of Change Order #2 to R. Maxwell Construction Co., Inc. for the FY2024 NJDCA Small
+Cities Program Municipal Pool Building Replacement Project (LT-C-063)
+
+Authorization for 2026 Incentive Award for Insurance Waiver
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+
+RESOLUTION #2026-318
+Title: AUTHORIZATION FOR THE PAYMENT OF VOUCHERS
+TOTAL COMPUTER GENERATED: $610,740.48
+TOTAL BILL LIST $610,740.48
+MOTION [SECOND | AYE NAY RECUSE | ABSTAIN | ABSENT
+CONRAD x xe
+WAREHAM x
+ROY
+COOMBS i K
+SIPPEL K
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify
+the foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on October
+5, 2026,
+
+
+Page: 1 Lower Township 10/01/2026
+Bill List By Vendor Id
+11:41 AM
+Ranges Item Status Purchase Types Misc
+Range: First to Last Open: N Bid: Y P.O. Type: All
+Revd Batch Id Range: First to Last Void: N State: Y Include Project Line Yes
+Paid: N Other: Y Hems:
+Held: ¥ Exempt: Y Format: Condensed
+Aprv:N Include Non-Budgeted: Y
+Revd: Y Vendors: Alf
+Vendor # Name
+PO. # PO Date Description Status Amount Void Amount Contract PO Type
+00061 ALERT-ALL CORPORATION
+26-02297 09/18/26 Fire Prevention Week LTES Open $1,348.00 $0.00
+00089 ARTHUR AMONETTE
+26-02387 10/01/26 MEDICARE SUPPLEMENT Open $1,850.00 $0.00
+00153 ATLANTIC CITY ELECTRIC
+26-02386 10/01/26 ATLANTIC CITY ELECTRIC- SEPT Open $36,292.76 $0.00
+00179 AVERY TEITLER
+26-01014 05/07/26 PB SOLICITOR SALARY (CONT.) Open $1,041.67 $0.00 B
+26-02296 09/18/26 PB RESOLUTION VOUCHERS Open $600.00 $0.00
+Vendor Total: $1,641.67
+00194 ADVANCED VIDEO & SOUND LLC
+26-02009 08/17/26 CYBER POWER BACK-UP-FREEMAND! Open $375.00 $0.00
+00199 AUTO ZONE INC
+26-02275 09/18/26 BATTERIES/OPW Open $520.57 $0.00
+00239 AALLIANO MASONRY INC
+26-02321 09/25/26 CONCRETE/DPW Open $890.20 $0.00
+00257 BAYSHORE LANDSCAPING INC.
+26-00040 01/08/26 RES#26-49 FINAL YEAR CONTRACT Open. $9,812.50 $0.00 B
+00449 RICHARD M BRASLOW, ESQ
+26-02250 09/15/26 FS Legal 10.1 hours Open $3,030.00 $0.00
+00611 COUNTY OF CAPE MAY (FUEL)
+26-02358 09/29/26 GASOLINE/DIESELIDPW Open $45,959.17 $0.00
+00784 CAPE MAY STAR & WAVE
+26-02165 09/03/26 9/11 publications Open $630.00 $0.00
+26-02228 09/14/26 Online Legal notice 3/25/2026 Open $75.00 $0.00
+26-02325 09/25/26 Online Legal Notices 9/2, 9/46 Open $125.00 $0.00
+Vendor Total: $830.00
+00825 COMCAST INTERNET
+26-02385 10/01/26 COMCAST INTERNET AND TV OCT 26 Open $2,460.54 $0.00
+01125 MARGARET CROMPTON
+26-00248 01/28/26 RETIRED MEDICARE SUPPLEMENT Open $100.00 $0.00 B
+01132 CUMMINS INC
+26-02360 09/29/26 INSPECTION/DPW Open $692.84 $0.00
+
+Page: 2 Lower Township 10/01/2026
+Bill List By Vendor Id
+11:47 AM
+
+Vendor tt Name
+
+PO. # PO Date Description Status Amount Void Amount Contract PO Type
+
+01201 DELL MARKETING LP
+
+26-02246 09/15/26 8 NEW PCS - RECORDS & DC Open $12,653.40 $0.00
+
+01267 EDWARD DONOHUE
+
+26-02354 09/29/26 CONTRACTUAL REIMBURSEMENT M Open $89.23 $0.00
+
+01480 E-Z PASS:
+
+26-02345 09/29/26 9/10/26 REC REPLINISH Open $300.00 $0.00 PC1
+
+26-02346 09/29/26 TOLL VIOLATIONS Open $66.70 $0.00
+Vendor Total: $366.70
+
+01530 FIRE DISTRICT #4
+
+26-00775 04/10/26 2026 FIRE DISTRICT #1 TAX Open $2,939.04 $0.00
+
+01540 FIRE DISTRICT #2
+
+26-00774 04/10/26 2026 FIRE DISTRICT #2 TAXES Open $3,918.72 $0.00
+
+01550 FIRE DISTRICT #3
+
+26-00773 04/10/26 2026 FIRE DISTRICT #3 TAXES Open $1,306.24 $0.00
+
+01603 GENERAL CODE PUBLISHERS
+
+26-02363 09/29/26 Supp #47 Open $1,092.00 $0.00
+
+01690 GRANTURK EQUIPMENT CO
+
+26-02278 09/18/26 RADIO CONVIDPW Open $187.80 $0.00
+
+01741 GENTILIN| CHEVROLET, LLC.
+
+26-02343 09/29/26 ~TANK/DPW Open $60.44 $0.00
+
+01806 ANTHONY J HARVATT, I], ESQ
+
+26-00947 04/28/26 ZBA SOLICITOR SALARY (CONT.) Open $1,041.50 $0.00 8
+
+01834 RICHARD HOOYMAN
+
+26-02317 09/25/26 CONTRACTUAL REIMBURSEMENT V Open $220.00 $0.00
+
+02223 LANOSMAN UNIFORMS,
+
+26-02214 09/14/26 COOL SHIRTS Open $210.00 $0.00
+
+03086 NJ STATE ASSN CHIEFS OF POL
+
+26-01082 05/13/26 OPRA& RECORDS MGMT COURSE — Open $1,196.00 $0.00
+
+03090 NJSACOP - ALUMNI ASSOC.
+
+26-02284 09/18/26 2027 POLICE CHIEFS IN-SERVICE Open $425.00 $0.00
+
+03619 THOMAS SOLENSKI
+
+26-02327 09/25/26 MEDICARE SUPPLEMENT Open $2,400.00 $0.00
+
+03660 SIRCHIE FINGERPRINT LAB. INV.
+
+25-03105 11/21/25 DETS EVIDENCE SUPPLIES Open $1,257.21 $0.00
+
+03692 SOUTH JERSEY GAS CO.
+
+Page: 3
+
+Vendor i
+P.O, #
+
+03692
+26-02365
+
+03764
+26-02156
+
+03915,
+26-02313
+
+04075
+26-02293
+
+04097
+26-02222
+26-02249
+26-02276
+26-02303
+
+05083
+26-02283
+
+06038
+26-00418
+
+6063
+26-02299
+
+6071
+25-03118
+
+26-02099
+26-02100
+26-02362
+
+6074
+
+26-02273
+
+7098
+26-00065
+
+7196
+26-00060
+
+7207
+25-03261
+
+7348
+26-02352
+
+7443
+26-00886
+
+PO Date
+
+09/30/26
+
+09/03/26
+
+09/23/26
+
+09/18/26
+
+09/14/26
+09/15/26
+09/18/26
+09/22/26
+
+09/18/26.
+
+02/25/26
+
+09/18/26
+
+19/21/25
+08/28/26
+08/28/26
+09/29/26
+
+09/18/26
+
+01/43/26
+
+01/12/26
+
+12/09/25
+
+09/29/26
+
+04/16/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+
+Description Status Amount
+SOUTH JERSEY GAS CO Account Continued
+
+SOUTH JERSEY GAS AUG/SEPT 2026 Open $413.43
+TCTANS
+
+WEBINAR -BROWN/FRITSCH Open $100.00
+
+TURF EQUIPMENT & SUPPLY CO
+Open $1,400.45
+
+BARBER CONSULTING SERVICES LLC
+
+MIS RATE SERVICES 7/6- 8/20/26 Open $3,667.50
+
+CINTAS FIRST AID AND SAFETY
+COURT - CABINET SERVICE 9/2026 Open $8.03
+BOCA FIRST AID SUPPLIES Open $34.96
+9/10/26 TOWNHALL. RESTOCK Open $41.55
+FIRST AID SUPPLIES/OPW Open $30.63
+Vendor Total: $115.17
+
+ALLEGRA MARKETING, PRINT & MAIL
+FLYERS-HAUNTED TRAILS Open $315.00
+
+ALIANO BROTHER GENERAL CONTACT
+RES #2026-105 OPW BUILDING Open $331,220.40
+
+CAPE MINING & RECYCLING, LLC
+
+WOOD CHIPS/DPW Open $283.08
+
+UNITED UNIFORMS LIMITED LIAB
+UNIFORMS CPL BOHN & PFC BOYLE Open $627.00
+ACADEMY UNIFORM - L. CUOMO Open $1,195.99
+ACADEMY UNIFORM -S,DONAHUE — Open $1,195.99
+CHIEF VANAMAN BADGES Open $65.00
+Vendor Total: $3,083.98
+
+CAPE ATLANTIC JUNIOR FOOTBALL.
+
+2026 CAJFL OFFICIALS FEES Open $3,016.00
+SHORE VETERINARIAN ANIMAL
+
+RES 26-47 26-27-28 DNE 64,800 Open $5,400.00
+LAUREN HUGGINS SUIT
+
+RES 25-07 PUBLIC INFO OFFICER Open $1,356.67
+MOTOROLA SOLUTIONS
+
+ENCUMBER FUNDS RADIO CONTRAC’ Open $3,630.00
+ROBERT MARTIN JR.
+
+MEDICAL CLAIMS M Open $33.15
+
+R. MAXWELL CONSTRUCTION INC
+MUNICIPAL POOL BUILDING REPLAC Open $68,404.00
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+10/01/2026
+
+PO Type
+
+11:41 AM
+
+Page: 4
+
+Vendor #
+P.O. #
+
+7443
+
+7618
+26-02291
+
+7749
+26-02302
+
+7800
+26-02314
+
+7833
+26-02318
+
+7929
+
+26-02189
+26-02217
+26-02230
+26-02241
+26-02244
+26-02247
+26-02286
+26-02295
+26-02298
+26-02312
+26-02326
+
+8175
+
+26-02309
+
+8214
+26-02340
+
+8443
+26-02221
+
+8721
+
+26-00081
+26-00082
+
+8735
+
+26-00630
+
+8818
+26-02292
+
+8849
+26-02226
+
+8850
+
+PO Date
+
+09/48/26
+
+09/22/26
+
+09/23/26
+
+09/25/26
+
+09/08/26
+09/14/26
+09/14/26
+09/14/26
+09/15/26
+09/15/26
+09/18/26
+09/18/26
+09/48/26
+09/23/26
+09/25/26
+
+09/23/26
+
+09/29/26
+
+09/14/26
+
+01/13/26
+01/13/26
+
+03/24/26
+
+09/18/26
+
+09/14/26
+
+Name
+Description
+
+R. MAXWELL CONSTRUCTION INC
+
+MEGONIGAL ELECTRIC LLC.
+THREE GARAGE DOORS/DPW
+
+WILLIAM KOCIS
+UAG EXAM FEE - KOCIS 9/3/2026
+
+THE FOUNTAIN GUYS,
+FOUNTAIN PUMPS:
+
+AARONS MOBILE DETAILING LLC
+RECREATION DURANGO DETAILED
+
+AMAZON CAPITAL SERVICES, INC
+OFFICE SUPPLIES
+TRASH BAGS & COPY PAPER
+OFFICE, DETS & TRUNK OR TREAT
+CODE ENFORCEMENT PRINTERS
+Office Supplies
+EXIT LIGHTS
+COURT OFFICE SUPPLIES
+SAND BLASTING GLOVES
+
+SAFETY GLOVES, VESTS & GOGGLES Open
+
+USB DRIVE & COFFEE CUPS.
+MICR PRINTER
+
+INTEGRITY INTERPRETING LLC
+COURT INTERPRETING 8/2026
+
+USPS
+
+DETECTIVES DNA OVERNIGHT MAIL Open
+
+MARIA EUGENIA FEHR LLC
+COURT - SPANISH INTERPRETER
+
+BLANEY, WEINBERG, & CURIO, PC
+
+Lower Township
+Bill List By Vendor Id
+
+RES 26-03 PROSECUTOR ONE 45000 Open
+RES 26-03 PROSECUTOR WWC 10000 Open
+
+SURENIAN EDWARDS & NOLAN LLC
+Affordable Housing Res 23-13.
+
+POWERDMS INC
+POWERSTANDARDS ACCREDITATION Open
+
+HORNER ENTERPRISES LLC
+BOUNCE HOUSES 9/18/26
+
+Status Amount
+Account Continued
+Open $925.00
+Open $175,00
+Open $569.59
+Open $603.00
+Open $183.32
+Open $1,447.49
+Open $827.81
+Open $457.80
+Open $131.07
+Open $54.98
+Open $376.15
+Open $31.02
+$1,093.64
+Open $61.89
+Open $399.99
+Vendor Total: $5,065.16
+Open $131.25
+$35.90
+Open $200.00
+$3,750.00
+$833.33
+Vendor Total: $4,683.33
+Open $200.00
+$650.00
+Open $1,750.00
+
+SERVEPRO
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0,00
+$0.00
+$0,00
+
+$0.00
+
+$0.00
+
+$0,00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+10/01/2026
+
+PO Type
+
+PC1
+
+11:41 AM
+
+Page: §
+
+Vendor #
+P.O. #
+
+8850
+
+26-00905
+26-02289
+
+9169
+26-02388,
+
+9216
+26-00432
+
+9244
+26-01932
+
+9268
+26-02300
+
+9296
+26-02344
+
+9316
+26-00063
+
+9334
+26-02288
+
+9391
+26-02277
+
+9445
+26-02282
+26-02287
+
+9447
+26-02353
+
+9453
+26-02281
+
+9456
+26-01931
+
+9463
+26-02224
+
+9536
+26-00883
+
+9664
+26-01934
+
+26-02248
+
+PO Date
+
+04/24/26
+09/18/26
+
+10/01/26
+
+02/25/26
+
+08/07/26
+
+09/21/26
+
+09/29/26
+
+01/42/26
+
+09/18/26
+
+09/18/26
+
+09/18/26
+09/18/26
+
+09/29/26
+
+09/48/26
+
+08/07/26
+
+09/14/26
+
+04/15/26
+
+08/07/26
+09/15/26
+
+Name
+Description
+
+SERVEPRO
+
+HAZARDOUS WASTE CLEAN-UP 2026
+HAZARDOUS WASTE CLEAN-UP 2026
+
+€B EMPLOYEE SOLUTIONS LLC
+AUGI/SEPT 2026 DIFF CARD ADMIN
+
+ATLANTICARE REGIONAL MEDICAL
+ATLANTICARE 2026 RES #2024-229
+
+KIMBERLY ZEOLI
+FAMILY FUN NIGHT 9/18/26
+
+ADOBE INC
+Bob Adobe 1 Year
+
+ALTEK BUSINESS SYSTEMS INC.
+DET. PRINTER 9/15- 10/14/26 PD
+
+THE BELASCO LAW FIRM LLC.
+RES 26-01 RETAINER DNE $40K
+
+THOMSON REUTERS WEST GROUP
+COURT - LAW BOOK
+
+IRON MOUNTAIN INCORPORATED
+7/29-8/25(26 OFFSITE SHREDDING
+
+TWIN ROCKS WATER
+TOWNHALL WATER DELIVERY 9/9/26
+
+COURT WATER DELIVERY 9/2026
+
+JENNIFER FLECK
+VISION REIMBURSEMENT
+
+CAPITAL ONE TRADE CREDIT
+REC. CENTER AUGUST-MONTHLY
+
+CAPE MAY AERIAL ADVERTISING
+DRONE SHOW - 9/18/26
+
+AT&T ENTERPRISES, LLC
+FS AT&T First Net 07.27 08,26
+
+Miguel Valencia
+2026 EQUIPMENT ALLOWANCE
+
+Cooper Electric Supply
+LTALCACR-2 SQLEDR COMBO
+
+OUTSIDE LIGHTS
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+Account Continued
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+Open
+
+Amount
+
+$275.00
+$225.00
+
+$600.00
+
+$7,550.00
+
+$14,500.00
+
+$750.00
+
+$319.75
+
+$32.25
+
+$3,333.33
+
+$439.00
+
+$269.88
+
+$61.94
+$87.96
+$149.90
+
+$130.58
+
+$566.86
+
+$2,500.00
+
+$153.93
+
+$150.00
+
+$238.07
+$538.12
+
+Void Amount
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+Contract
+
+10/01/2026
+11:41 AM
+
+PO Type
+
+PC1
+
+Page: 6
+
+Vendor #
+P.O. #
+
+9654
+
+DOUGHERT
+26-02339
+
+JAMES.
+25-00284
+
+26-00845,
+
+JOSEPOOS
+
+26-02294
+
+JUSTFO0S
+26-02188
+
+KELLEOOS:
+26-02209
+
+ONSOLO05
+26-02245
+
+SMITHS
+26-02384
+
+PO Date
+
+09/29/26
+
+01/27/25
+04/14/26
+
+09/18/26
+
+09/08/28
+
+09/14/26
+
+09/15/26
+
+09/30/26
+
+Lower Township
+Bilt List By Vendor Id
+
+Name
+Description Status
+Cooper Electric Supply Account Continued
+Vendor Total:
+GEORGIA DOUGHERTY
+MEDICAL CLAIMS- DENTAL Open
+MICHAEL IAMES
+2025 EQUIPMENT ALLOWANCE Open
+2026 EQUIPMENT ALLOWANCE Open
+Vendor Total:
+
+Joseph M. Ridgeway
+RETURN OF DEMO BOND & INTEREST Open
+
+SHANNON NAGEL
+
+FACE PAINTER-FFN- 9/18/26, Open
+KELLEIGH TOMMASSELLO
+
+FACE PAINTER / 8/12/26 Open
+OnSolve LLC
+
+ONE CALL FOR RECREATION DEPT. Open
+
+SHEILA D SMITH
+OCTOBER 2026 SUPPLEMENT Open
+
+Amount
+
+$776.19
+
+$347.99
+
+$26.00
+$127.00
+$153.00
+
+$1,750.00
+
+$250.00
+
+$300.00
+
+$3,105.00
+
+$219.23
+
+Void Amount
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+10/01/2026
+
+PO Type
+
+11:41 AM
+
+Total Purchase Orders:
+
+105 Total P.O. Line Items: © Total List Amount: $610,740.48 Total Vold Amount: $0.00
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+
+RESOLUTION #2026-319
+Title: INSERTION OF SPECIAL ITEM OF REVENUE PURSUANT TO N.J.S.A. 40A:4-87, CHAPTER 159
+
+WHEREAS, N.J.S.A. 40A;4-87 provides that the Director of the Division of Local Government Services may
+approve the insertion of any special item of revenue in the budget of any county or municipality when such item shall
+have been made available by law and the amount thereof was not determined at the time of the adoption of the
+budget; and
+
+WHEREAS, said Director may also approve the insertion of any item of appropriation for equal amount.
+
+SECTION 1.
+
+NOW, THEREFORE, BE IT RESOLVED that the Township of Lower hereby requests the Director of the
+Division of Local Government Services to approve the increase of $4,480.00 for an item of revenue in the budget of
+the year 2026 as follows:
+
+Miscellaneous Revenues-
+
+Revenue Offset with Appropriations- Cops in Shops Summer Initiative
+
+SECTION 2.
+
+BE IT FURTHER RESOLVED that a like sum of $4,480.00 be and the same is hereby appropriated under
+the caption of:
+
+General Appropriations
+
+Miscellaneous Revenues-
+
+Revenue Offset with Appropriations Cops in Shops Summer Initiative
+
+FURTHER RESOLVED that a certified copy of this resolution with the appropriate documentation shall be
+filed with the State of New Jersey, Division of Local Government Services.
+
+MOTION | SECOND AYE NAY RECUSE | ABSTAIN | ABSENT
+CONRAD Pas x
+WAREHAM x
+ROY x
+COOMBS *“ x
+SIPPEL xX
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby cerlify the
+foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on October 5,
+2026.
+
+
+interim Director
+
+March 13, 2026
+
+Chief Donald Vanaman
+
+Lower Township Police Department
+405 Breakwater Road
+
+Erma, New Jersey 08204
+
+RE: COPS IN SHOPS FEDERAL FISCAL YEAR 2026
+SUBGRANT # ABC-13-26
+PROGRAM: SUMMER SHORE INITIATIVE 2026
+
+Dear Chief Vanaman:
+
+The Division of Alcoholic Beverage Control (“ABC”) is pleased to accept your municipality's
+application for grant funds to participate in FFY 2026 Cops In Shops Summer Shore Initiative. This
+Initiative is supported by FFY 2026 State and Community Highway Safety (CFDA NO. 20.600) funding
+from the Department of Transportation, National Highway Traffic Safety Administration.
+
+GRANT AWARD
+
+After careful consideration of your application, ABC has allocated $4,480.00 to your municipality
+for the assignment of officers to Cops in Shops details during the Summer Shore Initiative 2026. This
+figure is based on 2-officer teams conducting 4-hour details at the reimbursement rate of $70.00 per
+hour per officer. The program period is from May 20, 2026 through September 15, 2026.
+
+Details are authorized to be conducted at the following cooperating plenary distribution licensees
+located in your municipality:
+
+Salty Siren/Crest Tavern Gorman's Liquor
+Villas Country Liquors Store Joe Canals Discount Liquors of Cape May
+
+
+Chief Donald Vanaman
+Page 2
+
+Neither ABC nor any other State agency will be responsible for any funds expended or liabilities
+incurred in excess of the amount set forth above. This subaward is subject to the requirements set forth
+in all applicable Federal and State statutes and regulations and the Award Conditions included with your
+application. This subaward also incorporates all conditions and representations contained or made in
+the application and notice of award.
+
+The municipality agrees that the failure to comply with the agreement as set forth in the
+application could result in the forfeiture of the right to receive these funds. Each municipality should
+consult with its municipal attorney in connection with any legal or liability issues that may be related to
+this project.
+
+PRO! RMS ~ ENCLOSED
+
+As a condition of funding to implement the Cops in Shops program, the municipality agreed to
+complete all Program Forms in an accurate and timely manner. It is imperative that program participants
+follow the instructions regarding completion and submission of the Monthly Reimbursement Forms,
+Summary of Arrest Forms and Arrest/Citation Report Forms. Failure to do so could affect reimbursement.
+Please do not utilize forms from past programs.
+
+UNICIPAL RESOLUTION, SI RD FO. CONDITIONS & STATE GENERAL
+CONDITIONS
+
+Each municipality is required to pass a resolution and submit a copy to ABC, authorizing the
+acceptance of Cops in Shops funding, prior to reimbursement. The resolution must include all of the
+elements stated in the checklist (enclosed). In addition, the Subaward form, Special Conditions and
+State General Conditions (enclosed) must be signed by the appropriate authorized officials (Mayor or
+Business Administrator) and submitted. Municipalities should email these to my attention (see below)
+by April 30, 2026. Without a municipal resolution, subaward form and special conditions your
+municipality will not be reimbursed for Cops in Shops details.
+
+Should you have any questions regarding this grant or any Cops in Shops related issues, please
+contact me at (609) 262-5110 or Lisa.Low oag.gov,
+
+Very truly yours,
+
+. ZL.
+
+Lisa Lowe
+Assistant Manager, Finance & Operations
+
+Enclosures
+Cc DSG. Corey Scheid
+DFC Michael lames
+
+
+Title:
+
+RESOLUTION #2026-320
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+
+AUTHORIZING AN AGREEMENT BETWEEN THE COUNTY OF CAPE MAY AND THE
+
+TOWNSHIP OF LOWER FOR THE PURCHASE OF GASOLINE AND DIESEL FUEL THROUGH
+
+THE COMMODITY RESALE SYSTEM
+
+WHEREAS, there exists a need for the purchase of gasoline and diesel fuel in the Township of Lower,
+County of May, State of New Jersey; and
+
+WHEREAS, such services are to be provided by the County of Cape May through the Commodity Resale
+System, a program supervised and administered by the County of Cape May; and
+
+WHEREAS, the CFO has certified by his signature below that the funds will be available in each year's
+budget appropriation line item entitled Gasoline & Diesel Fuel:
+
+CFO Signature: :
+James€raft
+
+WHEREAS, the Local Public Contracts Law (N.J.S.A. 40A:11-1 et seq.) requires that the resolution
+authorizing the award of contracts for such services without competitive bids and the contract itself must be available
+
+for public inspection.
+
+NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Lower, County of
+|| Cape May, State of New Jersey as follows:
+
+1. The Mayor and Clerk are hereby authorized and directed to execute the attached agreement with the
+County of Cape May for the purchase of gasoline & diesel fuel for a period of four (4) years; May, 2026, expiring on
+
+September 30, 2030.
+
+2. This contract is awarded without competitive bidding under the provisions of N.J.A.C. 5:34-7.15 to 7.17
+and N.J.S.A. 40A;11-1 et. seq. the Local Public Contracts Law because the contract is with the County of Cape May.
+
+MOTION | SECOND ABSENT
+CONRAD x
+WAREHAM
+ROY
+COOMBS x
+SIPPEL
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify the
+foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on October 5,
+
+2026.
+
+Karen S, Fournier, Tp
+
+Sy
+
+wnship Clerk
+

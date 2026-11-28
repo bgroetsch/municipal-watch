@@ -1,0 +1,38 @@
+SOURCE: https://middletownship.com/wp-content/uploads/2026/09/BILL-LIST-B-MEETING-9.9.26.pdf
+ENTITY: Middle Township
+LINK TEXT: Bill List B 9.9.26
+CONTEXT: CANCELLED | September 9, 2026 Detailed Agenda 9.9.26 Bill List A 9.9.2026 Bill List B 9.9.26
+DATE: 2026-09-09 (text-date)
+
+ 
+September 4, 2026                                                              MIDDLE TOWNSHIP                                                                Page No: 1    
+12:21 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+P.O. Type: All                                                                             Open: N    Paid: N    Void: N
+    Range: B0348      to B0348                                                             Rcvd: Y    Held: Y    Aprv: N      
+   Format: Detail without Line Item Notes                                                   Bid: Y   State: Y   Other: Y   Exempt: Y
+  Vendors: All                            Include Non-Budgeted: Y
+Rcvd Batch Id Range: First    to Last                    
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+B0348     BALDINI, PAUL                                                                                                                                                     
+ 26-00365 02/26/26 LABOR SOLICITOR - 2026                   B
+  16 4200.0000 - JULY 2026                 390.00  6-01-20-155-156-249       B LEGAL PROFESSIONAL SERVICES              R       07/22/26 09/04/26          381             N
+  17 4200.0002 - JULY 2026                 222.00  6-01-20-155-156-249       B LEGAL PROFESSIONAL SERVICES              R       08/27/26 09/04/26          382             N
+                                           612.00 
+ 
+                      Vendor Total:        612.00 
+ 
+Total Purchase Orders:      1  Total P.O. Line Items:      2  Total List Amount:         612.00   Total Void Amount:           0.00 
+ 
+ 
+September 4, 2026                                                              MIDDLE TOWNSHIP                                                                Page No: 2    
+12:21 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Totals by Year-Fund
+Fund Description                      Fund         Budget Rcvd      Budget Held     Budget Total    Revenue Total        G/L Total            Total 
+ 
+CURRENT FUND                          6-01              612.00             0.00           612.00             0.00             0.00           612.00                         
+ 
+                   Total Of All Funds:                  612.00             0.00           612.00             0.00             0.00           612.00                         

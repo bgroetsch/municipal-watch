@@ -1,0 +1,36 @@
+SOURCE: https://middletownship.com/wp-content/uploads/2026/10/BILL-LIST-B-MEETING-10.19.26.pdf
+ENTITY: Middle Township
+LINK TEXT: Bill List B 10.19.26
+CONTEXT: CANCELLED | October, 19, 2026 Detailed Agenda Bill List A 10.19.26 Bill List B 10.19.26 October 19, 2026 WS CANCELLED
+DATE: 2026-10-19 (text-date)
+
+ 
+October 16, 2026                                                               MIDDLE TOWNSHIP                                                                Page No: 1    
+01:22 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+P.O. Type: All                                                                             Open: N    Paid: N    Void: N
+    Range: B0348      to B0348                                                             Rcvd: Y    Held: Y    Aprv: N      
+   Format: Detail without Line Item Notes                                                   Bid: Y   State: Y   Other: Y   Exempt: Y
+  Vendors: All                            Include Non-Budgeted: Y
+Rcvd Batch Id Range: First    to Last                    
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+B0348     BALDINI, PAUL                                                                                                                                                     
+ 26-00365 02/26/26 LABOR SOLICITOR - 2026                   B
+  18 4200.0000 - AUGUST 2026             1,316.25  6-01-20-155-156-249       B LEGAL PROFESSIONAL SERVICES              R       08/27/26 10/16/26          408             N
+ 
+                      Vendor Total:      1,316.25 
+ 
+Total Purchase Orders:      1  Total P.O. Line Items:      1  Total List Amount:       1,316.25   Total Void Amount:           0.00 
+ 
+ 
+October 16, 2026                                                               MIDDLE TOWNSHIP                                                                Page No: 2    
+01:22 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Totals by Year-Fund
+Fund Description                      Fund         Budget Rcvd      Budget Held     Budget Total    Revenue Total        G/L Total            Total 
+ 
+CURRENT FUND                          6-01            1,316.25             0.00         1,316.25             0.00             0.00         1,316.25                         
+ 
+                   Total Of All Funds:                1,316.25             0.00         1,316.25             0.00             0.00         1,316.25                         

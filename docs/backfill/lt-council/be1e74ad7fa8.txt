@@ -1,0 +1,1470 @@
+SOURCE: https://townshipoflower.org/uploadfiles/Nov%202%20Resolutions.pdf
+ENTITY: Lower Township
+LINK TEXT: Resolutions
+CONTEXT: Agenda Packet | Resolutions
+DATE: 2026-11-02 (month-day)
+
+Signed Resolutions - November 2, 2026
+
+Res, #2026-342
+Res, #2026-343
+
+Res. #2026-344
+Res, #2026-345
+
+Res. #2026-346
+Res. #2026-347
+Res. #2026-348
+Res. #2026-349
+Res, #2026-350
+Res, #2026-351
+
+Res, #2026-352
+Res, #2026-353
+Res, #2026-354
+
+Authorization for the Payment of Vouchers $1,310,824.16
+
+A Resolution Approving a Professional Service Contract with DeBlasio & Associates for
+Engineering & Final Design Phase Services for the David Douglass Sr. Memorial Park (LT-C-043)
+Authorization for the Payout of Accumulated Compensatory Time (A. Hegarty, $4,104.90)
+
+A Resolution Approving the Annual Level of Compensation for the Commissioners of Fire District
+#2 Pursuant to N.J.S.A. 40A:14-88 and Local Finance Notice 2021-16
+
+Certification of Lot Clearing Charges to the Tax Collector
+
+A Resolution Authorizing the Appointment of an Emergency Management Coordinator
+Authorization for Refund of Taxes
+
+Transfer of 2026 Appropriations
+
+Approval of Refunds for the Fall Soccer Program 2026
+
+A Resolution Authorizing the Execution of a First Addendum to the Shared Service Agreement
+Between the Township of Lower and the Lower Cape May Regional School District for the
+Placement of School Resource Officers (SRO) within the Lower Cape May Regional Schoo! District
+A Resolution Requesting Release of Certified Check for 3901 & 3903 Bay Dr, Villas, New Jersey
+A Resolution Requesting Release of Surety Bond for 201 Millman Blvd, Villas New Jersey
+
+A Resolution Authorizing a Request for Funds from the Township of Lower Municipal Utilities
+Authority in Connection with the Rotary Park Improvement Project and Additional Paving
+Improvements completed on Authority Owned Property
+
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+
+RESOLUTION #2026-342
+Title: AUTHORIZATION FOR THE PAYMENT OF VOUCHERS
+TOTAL COMPUTER GENERATED: $4,310,824.16
+TOTAL BILL LIST $1,310,824.16
+MOTION [SECOND | AYE NAY RECUSE | ABSTAIN | ABSENT
+CONRAD 7
+WAREHAM |< *
+ROY x x
+COOMBS x
+SIPPEL x’
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby cerlify
+the foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on
+November 2, 2026.
+
+9 OO
+EAB ea As hae
+Karen’S. Fourniér, Township Clerk
+
+|
+
+
+Page: 1 Lower Township 10/29/2026
+Bill List By Vendor td
+09:50 AM
+
+Ranges Item Status Purchase Types Misc
+Range: First to Last Open: N Bid: ¥ PO. Type: All
+Revd Batch Id Range: First to Last Void: N State: ¥ Include Project Line Yes
+
+Pald: N Other: ¥ Items:
+Held: Y Exempt: Y Format: Condensed
+Aprv: N Include Non-Budgeted: Y
+Revd: ¥ Vendors: All
+
+Vendor # Name
+
+P.O.# PO Date Description Status Amount VoidAmount Contract PO Type
+
+00134 ATLANTIC COUNTY JOINT INS FUND
+
+26-00100 01/14/26 2026 JIF PAYMENTS Open $300,861.00 $0.00 B
+
+00153 ATLANTIC CITY ELECTRIC
+
+26-02611 10/28/26 ATLANTIC CITY ELECTRIC OCT 26 Open $10,086.41 $0.00
+
+00179 AVERY TEITLER
+
+26-02515 10/16/26 PB RESOLUTION VOUCHERS. Open $600.00 $0.00
+
+00194 ADVANCED VIDEO & SOUND LLC
+
+26-02008 08/17/26 REPLACE CAMERAS-MILLMAN CENTE Open $1,260.00 $0.00
+
+00199 AUTO ZONE INC
+
+26-02538 10/16/26 CARBON/DPW Open $702.99 $0,00
+
+26-02568 10/26/26 BATTERIES/DPW Open $84.51 $0.00
+
+26-02594 10/27/26 MOTOR OIL/DPW Open $106.89 $0.00
+
+Vendor Total: $894.39
+
+00257 BAYSHORE LANDSCAPING INC
+
+26-02451 10/09/26 106 E Atlantic Lot Clearing Open $865.00 $0.00
+
+00419 RICHARD M BRASLOW, ESQ
+
+26-02514 10/16/26 FS 7.2 hours Open $2,160.00 $0.00
+
+00811 COUNTY OF CAPE MAY (FUEL)
+
+26-02647 10/22I26_ GASOLINE/DIESELIDPW Open $46,533.51 $0.00
+
+00851 MUNICIPAL UTIL AUTH DUMP FEES
+
+26-02533 10/16/28 DISPOSAL FEE/DPW Open $80,972.98 $0.00
+
+00825 COMCAST INTERNET
+
+26-02609 10/28/26 COMCAST TVIINTERENTOCT-NOV Open $2,694.68 $0.00
+
+01125 MARGARET CROMPTON
+
+26-00248 01/28/26. RETIRED MEDICARE SUPPLEMENT Open $100.00 $0.00 B
+
+01200 DELTA DENTAL PLAN OF NJ
+
+26-02521 10/16/26 SEPT 2026 DENTAL CLAIMS Open $16,117.15 $0.00
+
+01269 DISCOUNT HYDRAULICS
+
+26-02634 10/16/28. PRESSURE HYDRAULIC HOSE/DPW Open $105.86 $0.00
+
+01480 E-Z PASS
+
+26-02549 10/22/26 BOCAAND REC REPLISHMENT Open $400.00 $0.00 PCI
+
+01653 GENTILINI FORD.
+
+26-02586 10/27/26 ~COVER/DPW Open $1,639.23 $0.00
+
+Page: 2
+
+Vendor #
+P.O. #
+
+01653
+
+01690
+26-02536
+
+01744
+26-02535
+
+01834
+26-02557
+
+01873
+26-02541
+
+02027
+(26-02537
+
+02097
+26-02152
+
+02590
+26-02575
+
+03162
+26-02242
+
+03179
+26-02558
+
+03466
+26-02511
+
+26-02512
+
+03537
+
+26-01761
+
+03573
+26-00955,
+
+03611
+
+26-02306
+26-02589,
+
+03692
+26-02610
+
+03695
+26-02530
+
+03820
+
+PO Date
+
+10/16/26
+
+10/16/26
+
+10/23/26
+
+10/16/26
+
+10/16/26
+
+09/03/26
+
+10/26/26
+
+09/14/26
+
+10/26/26
+
+10/16/26
+10/16/26
+
+07/21/26
+
+04/28/26
+
+09/22/26
+40/27/26
+
+10/28/26
+
+10/16/26
+
+Name
+Description
+
+GENTILINI FORD
+
+GRANTURK EQUIPMENT CO.
+CHECK VALV/IDPW
+
+GENTILIN| CHEVROLET, LLC
+PARTS/IDPW
+
+RICHARD HOOYMAN
+MEDICARE SUPPLEMENTAL REIM
+
+HOME DEPOT
+HAUNTED TRAILS
+
+JESCO INC
+WIRE/DPW
+
+LACAL EQUIPMENT INC
+BROOM FOR SWEEPER/DPW
+
+ARTHUR MASON
+CONTRACT REIMBURSEMENT-M
+
+RUTGERS UNIVERSITY - OFFICE OF
+
+EXCEL COURSES- JEFF DOUGLASS
+
+OFF-SHORE GETTY STATION
+TOW/ OPW
+
+R&R SPECIALTIES
+8X2 NAME PLATE FOR DOOR
+HALLOWEEN MEDALS & TROPHY
+
+RUTGERS, THE STATE UNIVERSITY
+RICH HARRON MPA CERT PROGRAM
+
+SAFETY-KLEEN CORP
+EQUIP MAINTENCE/DPW
+
+SERVICE TIRE TRUCK CENTERS
+TIRES/RDS/SANTIRECY/DPW
+
+TIRES/(DPW
+
+SOUTH JERSEY GAS CO
+SOUTH JERSEY GAS SEPT/OCT 26
+
+SPECIALTY AUTOMOTIVE EQUP INC.
+
+ANNUAL LIFT INSPECTION/DPW
+
+MUNICIPAL UTHL. AUTH ON CALL
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+Account Continued
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Amount
+
+$168.39
+
+$241.34
+
+$1,391.60
+
+$2,294.34
+
+$127.04
+
+$963.55
+
+$125.92
+
+$300.00
+
+$130.00
+
+$65.00
+$70.50
+$135.50
+
+$2,250.00
+
+$666.55
+
+$5,751.10
+$2,317.24
+$8,068.31
+
+$314.70
+
+$3,300.00
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0,00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0,00
+
+$0.00
+
+Contract
+
+PO Type
+
+Pct
+
+10/29/2026
+
+09:50 AM.
+
+Page: 3
+
+Vendor #
+P.O.#
+
+03820
+26-02532
+
+03899
+26-02562
+
+03915
+26-00935
+
+03917
+26-02522
+
+04075
+26-02424
+26-02597
+
+04089
+26-02279
+
+04097
+26-02513
+26-02545
+
+04266
+26-02560
+
+04301
+26-02445
+
+26-02595
+
+6063
+26-02534
+26-02569
+
+6071
+
+26-01457
+26-01458
+26-01461
+26-02208
+26-02211
+26-02370
+26-02371
+
+7066
+26-02341
+
+7098
+
+PO Date
+
+10/16/26
+
+10/26/26
+
+04/28/26
+
+10/16/26
+
+10/07/26
+10/28/26
+
+09/18/26
+
+10/16/26
+10/20/26
+
+10/26/26
+
+10/07/26
+10/27/26
+
+10/16/26
+10/26/26
+
+06/16/26
+06/16/26
+06/16/26
+09/14/26
+09/14/26
+09/30/26
+09/30/26
+
+09/29/26
+
+Name
+Description
+
+MUNICIPAL UTHL. AUTH ON CALL
+REIMBURSE HALF BILL/DPW
+
+UPS
+SHIPPING URINE TO STATE LAB
+
+TURF EQUIPMENT & SUPPLY CO
+MOWER PARTS/DPW
+
+STATE OF NJ DEPT OF CHILD/FAML
+
+Marriage Licenses
+
+Lower Township
+
+Bill List By Vendor Id
+
+Status
+
+Amount
+
+Account Continued
+
+Open
+
+Open
+
+Open
+
+Open
+
+BARBER CONSULTING SERVICES LLC.
+
+FS BCS OT charges
+CLOUD BACKUP 1 TB
+
+WIZARD'S FESTIVAL OF FUN, INC
+RES#26-134 HALLOWEEN PARADE
+
+CINTAS FIRST AID AND SAFETY
+BOCA FIRST AID SUPPLIES
+FIRST AID SUPPLIES/DPW
+
+NJ DEPT OF HEALTH&SENIOR SVCS:
+
+Dog License Fees - sept 2026
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+SEASHORE ASPHALT CORPORATION
+
+ASPHALT/DPW/ BLANKET
+HP PATCHIDPW.
+
+CAPE MINING & RECYCLING, LLC
+ASPHALT/DPW
+ASPHALT/DPW
+
+UNITED UNIFORMS LIMITED LIAB
+NAME TAG - CPL J, SCHECK
+PTL TALEN TERINONI UNIFORMS
+PTL RYAN O'NEAL UNIFORMS
+
+Open
+Open
+Vendor Total:
+
+Open
+Open
+Vendor Total:
+
+Open
+Open
+Open
+
+DSG COREY SCHEID #201 UNIFORMS Open
+
+PTLAUSTIN PARKER UNIFORMS
+UNIFORM BOOTS CPL SAINI
+UNIFORM BOOTS CPL SCHECK
+
+KETCHUM MFG GO INC
+2027 Dog Tags
+
+SHORE VETERINARIAN ANIMAL
+
+Open
+Open
+Open
+Vendor Total:
+
+Open
+
+$478.95
+
+$76.22
+
+$676.10
+
+$1,150.00
+
+$585.00
+$600.00
+$1,485.00
+
+$1,050.00
+
+$40.52
+$48.42
+$88.94
+
+$37.80
+
+$1,302.69
+$133.65
+
+$1,436.34
+
+$381.90
+$15.84
+
+$397.74
+
+$14.00
+$420.00
+$430.00
+$250.00
+$240.00
+$135.00
+$169.00
+$1,658.00
+
+$613.50
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+Contract
+
+10/29/2026
+
+PO Type
+
+PCA
+
+09:50 AM
+
+Page: 4
+
+Vendor #
+P.O. #
+
+7098
+26-00065
+
+7196
+26-00060
+
+7354
+26-02590
+
+7475
+26-02596
+
+7618
+26-02529
+
+7689
+(26-02458
+
+7751
+26-00388
+
+7805
+26-01291
+
+7820
+26-01747
+
+26-02516
+
+7833
+26-02517
+
+7923
+25-00309
+
+7929
+26-02096
+
+26-02493
+26-02525,
+
+8422
+
+26-02450
+
+8439
+26-00077
+
+8443
+26-02494
+
+8524
+26-01288
+
+PO Date
+
+01/13/26
+
+01/12/26
+
+10/27/26
+
+10/28/26
+
+10/46/26
+
+10/09/26
+
+02/19/26
+
+06/04/26
+
+07/20/26
+40/16/26
+
+10/16/26
+
+01/27/25
+
+08/28/26
+10/13/26
+10/16/26
+
+10/09/26
+
+01/13/26
+
+10/13/26
+
+06/04/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+
+Description Status Amount
+SHORE VETERINARIAN ANIMAL Account Continued
+
+RES 26-47 26-27-28 DNE 64,800 Open $5,400.00
+LAUREN HUGGINS SUIT
+
+RES 25-07 PUBLIC INFO OFFICER Open $1,356.67
+FLEETPRIDE INC
+
+AUTO SLACK/DPW Open $164.88
+SUZANNE M SCHEID
+
+DENTAL REIMBURSEMENT Open $490.00
+MEGONIGAL ELECTRIC LLC.
+
+RELOCATE VEHICLE LIFT/DPW Open $980.00
+GOVERNMENT FORMS AND SUPPLIES.
+
+2027 Yard Sale Permits Open $203.98
+HOFFMAN'S EXTERMINATING
+
+PEST AGREEMENTS/2 CONTRACTS Open $211.38
+LANDBERG CONSTRUCTION LLC
+
+RES 2026-214 LTCO71 ARCTIC AVE Open $195,297.34
+DEBLASIO & ASSOCIATES, P.C
+
+RES 2026-124 LTC071 ARCTIC Open $9,939.00
+
+PB ENGINEER VOUCHERS Open $2,797.32
+
+Vendor Total: $12,736.32
+
+AARONS MOBILE DETAILING LLC
+
+DETAILING 10 PATROL VEHICLES Open $4,450.00
+THOMAS SHOUGH
+
+2025 EQUIPMENT ALLOWANCE Open $139.94
+AMAZON CAPITAL SERVICES, INC
+
+PD SUPPLIES 8/25/2026 Open $473.70
+
+COURT OFFICE SUPPLIES Open $239.29
+
+FS office supplies Open $92.48
+
+Vendor Total: $805.47
+
+Rydin
+
+2028 RECYCLING STICKERS/DPW Open $1,330.44
+J&D SERVICES LLC
+
+RES 26-48 FINAL FERT $37,643 Open $3,535.00
+MARIA EUGENIA FEHR LLC
+
+COURT INTERPRETING 9/8/2026 Open $160.00
+
+FRED M SCHIAVONE CONSTRUCTION
+ROTARY COMMUNITY PARK PHASE 2 Open $519,782.87
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0,00
+
+$0.00
+
+$0.00
+
+$0.00
+$0,00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+Contract
+
+10/29/2026
+
+PO Type
+
+09:50 AM
+
+Page: 5
+
+Vendor #
+P.O. #
+
+8524
+
+8724
+26-00081
+
+26-00082
+
+8723
+26-02350
+
+8824
+26-01692
+
+8848
+26-02462
+
+8863
+26-02572
+
+8809
+26-02608
+
+8973
+26-02415
+
+26-02485
+
+9088
+26-02308
+
+9144
+26-02550
+
+9177
+26-02438
+
+9216
+26-00432
+
+9261
+26-02553
+
+9296
+26-02552
+
+9316
+26-00063
+
+9453
+26-02431
+26-02492
+
+PO Date
+
+01/13/26
+01/43/26
+
+09/29/26
+
+07/13/26
+
+10/09/26
+
+10/26/26
+
+10/28/26
+
+10/05/26
+10/13/26
+
+09/23/26
+
+10/22/26
+
+10/07/26
+
+02/25/26
+
+10/22/26
+
+10/22/26
+
+01/12/26
+
+10/07/26
+10/13/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+Description Status Amount
+FRED M SCHIAVONE CONSTRUCTION Account Continued
+
+BLANEY, WEINBERG, & CURIO, PC
+
+RES 26-03 PROSECUTOR DNE 45000 Open $3,750.00
+RES 26-03 PROSECUTOR WWC 10000 Open $833.33
+Vendor Total: $4,583.33
+
+HOFFMAN INTERNATIONAL INC
+
+MIRROW/DPW Open $335.57
+MUNICIPAL EQUIPMENT LLC
+
+ADMIN 2026 TAHOE UPFIT #2683 Open $14,018.18
+COMFORT NOW LLC
+
+RENEWAL HVAC/BOILER AGREEMENT Open $1,185.00
+BRAVADO COFFEE CAFE
+
+HAUNTED TRAILS BREAKFAST FOOD Open $384,00
+
+COMCAST BUSINESS PD INTERNET
+
+COMCAST PD1 #708748078 Open $1,024.60
+
+LEXIPOL LLG
+CORDICO ANNUAL RENEWAL 2026-27 Open $7,199.10
+TRG ACCREDITATION MGMT 3 OF 3 Open $13,395.38
+Vendor Total: $20,594.48
+
+GLOBAL TECHNOLOGY SYSTEMS INC
+20 BATTERIES FOR MOTOROLAAPEX Open $2,538.80
+
+CITY OF WILDWOOD WATER UTILITY
+WATER BILL- CITY OF WILDWOOD Open $644.40
+
+TREE BARBER TRIMMING &
+229 Bay Ave Lot Clearing tree Open $900.00
+
+ATLANTICARE REGIONAL MEDICAL
+ATLANTICARE 2026 RES #2024-229 = Open $14,500.00
+
+WHEELABRATOR GLOUCESTER
+PROJECT MED DROP BULK DISPOSAL Open $663.27
+
+ALTEK BUSINESS SYSTEMS INC
+KYOCERA-DETECTIVES USAGE Open $281.25
+
+THE BELASCO LAW FIRM LLC.
+
+RES 26-01 RETAINER DNE $40K Open $3,333,66
+CAPITAL ONE TRADE GREDIT
+
+REC CENTER MONTHLY- SEPTEMBER Open $347.54
+
+FS office Open $47.04
+
+Vendor Total: $394.58
+
+Void Amount
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+Contract
+
+10/29/2026
+
+PO Type
+
+09:50 AM
+
+Page: 6
+
+Vendor #
+P.O. #
+
+9453
+
+9516
+26-02484
+
+26-02551
+
+9557
+
+26-02446
+
+9586
+26-02239
+
+CAMILGOS
+26-02519.
+
+DAVEBO0S
+26-02416
+
+ENVIROOS
+26-02527
+
+G-POS
+26-02389
+
+KYLEGOOS
+26-02518
+
+SMITHS
+26-02546
+
+PO Date
+
+40/13/26
+10/22/26
+
+40/07/26
+
+09/14/26
+
+10/16/26
+
+10/07/26
+
+10/16/26
+
+10/02/26.
+
+10/16/26
+
+10/22/26
+
+Name
+Description
+
+CAPITAL ONE TRADE CREDIT
+XEROX BUSINESS SOLUTIONS LLC.
+
+FS Xerox 10.01.2026 12.31.2026
+7H - 9/30 COPIER USAGE/OVERAGE
+
+United Rentals
+EXTENSION OF TRAILER- POOL
+
+OCFM FMBA Local $8
+Belles training OCT 28,29,30
+
+Camille Gray
+RES#26-323-REFUND-FOOTBALL
+
+Dave Burkhardt Welding Inc
+20FT 3 X 3X 1/4" STEEL
+
+Environmental Testing Services
+ETS 407 Arctic
+
+POSITIVE PROMOTIONS
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+Account
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+PENS, HOT/COLD PACKS & MAGNETS Open
+
+Kyle Gallagher
+RES#26-324 REFUND-FALL SOCCER
+
+SHEILA D SMITH
+
+Open
+
+NOVEMEBER MEDICAL SUPPLEMENT Open
+
+Amount
+
+Continued
+
+$113.85
+$4.35
+$118.20
+
+$575.00
+
+$400.00
+
+$20.00
+
+$196.00
+
+$850.00
+
+$1,404.34
+
+$20.00
+
+$219.23
+
+Void Amount
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract PO Type
+
+10/29/2026
+09:50 AM
+
+Total Purchase Orders:
+
+103 Total P.O, Line Items: 0 Total List Amount:
+
+$1,340,824.16 Total Vold Amount:
+
+$0.00
+
+| availability of funds in the following budget line as evidenced by his signature:
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+RESOLUTION #2026-343
+
+|
+Title: | ARESOLUTION APPROVING A PROFESSIONAL SERVICE CONTRACT WITH DEBLASIO & '
+ASSOCIATES FOR ENGINEERING & FINAL DESIGN PHASE SERVICES FOR THE DAVID DOUGLASS |
+
+SR. MEMORIAL PARK (LT-C-043)
+
+WHEREAS, the Township of Lower is given authority by N.J.S.A. 40A:11-1 et seq. to enter into contracts for
+“Professional Services” without competitive bidding, when the need arises, so long as the award of such contract is
+made public by a Resolution of the Governing Body and satisfies the requirements of the New Jersey Pay-to-Play
+law; and
+
+WHEREAS, DeBiasio & Associates have submitted the attached $190,000.00 proposal for Engineering &
+Final Design Phase Services for the David Douglass Sr. Memorial Park Project and the CFO has certified the
+
+Appropriation:  _C-04-55-439-632 Amount $190,000.00
+
+Signature: 7
+Japés Craft, CFO
+
+NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Lower, County of
+Cape May, State of New Jersey, that a Professional Services Contract without public bidding in the amount of
+$190,000.00 is awarded to DeBlasio & Associates for Engineering & Final Design Phase Services for the David |
+Douglass Sr. Memorial Park Project (LT-C-043) in accordance with the proposal attached hereto; and that the |
+Superintendent of Recreation is authorized to execute the Purchase Order. j
+
+BE IT FURTHER RESOLVED that this award shall be published on the Township's Website,
+
+MOTION | SECOND | AYE NAY RECUSE | ABSTAIN | ABSENT
+
+CONRAD C
+
+WAREHAM | __S< %
+
+ROY x j |
+COOMBS x |
+SIPPEL X
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify the |
+
+foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on November 2, |
+2026.
+
+
+4701 NEW JERSEY AVENUE * WILDWOOD, Nu 08260
+
+DEBLASIO &
+ASSOCIATES
+
+ENGINEERS, SURVEYORS AND PLANNERS
+
+October 12, 2026 VIA EMAIL
+
+Al Gentz, Superintendent of Parks and Recreation
+Township of Lower
+
+2600 Bayshore Road
+
+Villas, NJ 08251
+
+Re: Township of Lower, Cape May County, NJ
+David Douglass Sr. Memorial Park - Final Design Phase Services
+DBA File #; LT-C-043
+
+Dear Mr, Gentz:
+
+DeBlaslo & Associates, P.C. (D&A) Is pleased to submit the following scope of work and professional
+service fee to perform the engineering, architectural and construction management services for the David
+Douglass Sr. Memorial Park - Final Design Phase Services.
+
+1,0 Scope of Work
+
+As discussed, the Intent of the Township is to completely renovate David Douglass Sr, Memorial Park,
+inclusive of a new bathroom building, a completely redesigned memorial dedicated to David Douglass Sr.
+and all fallen police officers across the State of New Jersey, redesigned concrete walkways and landscaping
+items, as well as significant improvements to the site to enhance ADA accessibility.
+
+D&A will enter Into a subcontract with OSK Design Partners, P.A. (OSK) for architectural services, McHugh
+Engineering Assoclates for electrical, mechanical and plumbing engineering services, and Melillo Bauer
+Carman (MBC) to finalize the concept plan for the David Douglass Sr. Memorial as well as to prepare a
+landscaping plan for the entire park, The proposed bathroom building will be constructed in accordance
+with ADA access as a primary focus.
+
+2.0 Scope of Services
+A. Design Development
+
+1, Utitize the survey and base map that were prepared in the permitting phase of this project
+and if necessary update any topography to reflect existing conditions and elevations.
+
+2. Prepare preliminary plans and specifications for each of the requested improvements
+from the Township as described in the above scope of work, in the Cape May County Open
+Space application, and all concept plans created.
+
+WWW.DEBLASIOASSOC.COM
+
+PHONE: 609-854-3911 + FAX; 609-864-4323
+
+3.
+
+Review final plans and specifications with the Township to prepare construction
+documents.
+
+B. Preparation of Construction Documents
+
+1.
+
+3,
+
+Construction documents are drawings and specifications that will be utilized to obtain
+public bids, preparation of final opinion of construction costs of the project for the
+construction of the building and sitework by contractors, The construction documents will
+be based on the accepted design development drawings and any further minor
+adjustments in the scope or quality of the project,
+
+No further revisions to the drawing are Included in this proposal after the final design
+development drawings are completed, reviewed, approved and the construction
+document phase begins.
+
+The preparation of contract documents suitable for public bidding.
+
+C. Bidding and Award
+Upon receiving the Township's authorization to advertise, D&A shall:
+
+1
+2,
+
+3.
+4,
+5.
+
+Provide the number of bid documents as required.
+
+Attend a pre-bid conference with perspective bidders, Issue clarifications or addendum in
+response to Bidder's questions.
+
+Attend the bid opening.
+
+Review and tabulate bids.
+
+Provide analysis of the bids and make recommendations for awarding the contract.
+
+3,0 Schedule and Fee
+
+DeBlasio & Associates, P.C, will commence these services once the proposal is approved by the
+Township. Our professional service fee to complete the above referenced scope of work is a lump
+sum fee of $190,000.00. Our fee will be invoiced on a percent complete by phase basis in
+accordance with the following phase schedule:
+
+A. Design Development $ 20,000.00
+8. Preparation of Construction Documents $160,000.00
+C. Bidding and Award $ 10,000.00
+
+Total $190,000,00
+
+Please note that this proposal does not Include construction phase services and a separate proposal can
+be provided for these services upon request from the Township.
+
+DeBlaslo & Associates, P.C. tooks forward to the opportunity of working with the Township of Lower
+Township on the David Douglass Sr. Memorial Park - Final Design Phase Services, Lower Township, NI.
+
+Should you have any questions or require additional Information, please do not hesitate to contact me or
+Andy McTague in our Wildwood office at (609) 854-3311. We thank you for the opportunity to submit
+this proposal,
+
+Sincerely,
+DeBlasio & Associates, P.C.
+
+Maxk DeBlaslo, P.E., P.P., C.M.E,
+Président
+
+T: 609-854-3311
+Mare@deblasioassoc.com
+
+cc; Mayor Frank Sippel (via emall)
+Michael Laffey, Manager (via email)
+Christina Lewis, Deputy Manager (via emall)
+Karen Fournler, Clerk (via emall)
+Andy McTague (via email)
+Finance (via email)

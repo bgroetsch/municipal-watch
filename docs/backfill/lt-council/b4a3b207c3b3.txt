@@ -1,0 +1,1945 @@
+SOURCE: https://townshipoflower.org/uploadfiles/Sept%209%20Resolutions.pdf
+ENTITY: Lower Township
+LINK TEXT: Resolutions
+CONTEXT: Agenda Packet | Resolutions
+DATE: 2026-09-09 (month-day)
+
+Signed Resolutions — September 9, 2026
+
+Res. #2026-283
+Res. #2026-284
+
+Res. #2026-285
+Res, #2026-286
+
+Res, #2026-287
+
+Res, #2026-288
+Res. #2026-289
+Res, #2026-290
+Res. #2026-291
+Res, #2026-292
+Res, #2026-293
+Res, #2026-294
+Res. #2026-295
+
+Res. #2026-296
+Res, #2026-297
+Res. #2026-298
+
+Res, #2026-299
+Res, #2026-300
+
+Res, #2026-301
+Res. #2026-302
+
+Res. #2026-303
+Res. #2026-304
+Res. #2026-305
+Res. #2026-306
+Res, #2026-307
+
+Authorization for the Payment of Vouchers $1,601,295.02
+
+A Resolution Authorizing the Execution of a Contract with American Bounce for the Provision of
+Recreational Amenities at Lower Township Family Fun Night on September 18, 2026 — with a Rain
+Date of September 25, 2026
+
+Approval for Oktoberfest 2026
+
+Bid Acceptance and Contract Award for Lincoln Boulevard Storm Sewer Replacement, Beach
+Drive to Arctic Avenue (LT-C-074)
+
+Bid Acceptance and Contract Award for Concession Contract to Supply, Install and Service
+Vending Machines to Big Time Vending
+
+Approval of Refund for the Football Program 2026 for $20.00 (Lowry)
+
+Approval of Refund for the Football Program 2026 for $20.00 (Wiscott)
+
+Approval of Refund for the Football Program 2026 for $20.00 (Franco)
+
+Approval of Refund for the Football Program 2026 for $20.00 (Yaros)
+
+Approval of Refund for the Football Cheerleading Program 2026 for $15.00 (Jackman)
+
+Approval for Run the Vineyards 5K Event, October 18, 2026
+
+Approval of Refund for the Football Cheerleading Program 2026 for $15.00 (Tomes)
+
+Approval of Refund for the Second Session of the Township Summer Camp Program, August 2026
+for $80.00 (Lund)
+
+A Resolution of the Township of Lower Canceling Certain Taxes per Agreement/Resolution
+Authorization for Refund of Taxes
+
+A Resolution Requesting Release of Demolition Bond for Block 155, Lot 21; 205 W New York
+Avenue, Villas, NU; Demo 205NY
+
+Authorization for the Payout of Accumulated Vacation Time (D. Vanaman, $7,410.46)
+
+Authorizing the Sale of Township of Lower Surplus No Longer Needed for Public Use on GovDeals
+Online Auction Website
+
+Local Arts Program Grant
+
+Approval of Change Order #1 to DKC Contractors LLC for the Judge Nathaniel Foster House
+Phase 2 Project
+
+Authorization for the Payout of Accumulated Compensatory Time (J. Gestwicki, $2,520.38)
+Authorization for the Payout of Accumulated Compensatory Time (C. Vassar, $12,163.30)
+Authorization for the Payout of Accumulated Compensatory Time (A. Cushman, $6,267.45)
+Authorization for the Payout of Accumulated Compensatory Time (K. Walker, $15,266.93)
+
+A Resolution Authorizing and Approving a Shared Service Agreement Between the Township of
+Lower, the Borough of Wildwood Crest, and the Township of Middle to Establish Shared Municipal
+Court
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+
+RESOLUTION #2026-283
+Title: AUTHORIZATION FOR THE PAYMENT OF VOUCHERS
+VENDOR CHECK # DESCRIPTION AMOUNT
+Donald M Dougherty Jr. | #9756 Litigation Settlement $6,980.00
+TOTAL MANUAL CHECKS: $ 6,980.00
+TOTAL COMPUTER GENERATED: $1,594,315,02
+TOTAL BILL LIST $1,601,295.02
+MOTION SECOND | AYE NAY RECUSE__| ABSTAIN | ABSENT
+CONRAD y
+WAREHAM x Xx
+ROY
+COOMBS X
+SIPPEL x
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do
+hereby certify the foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at
+a meeting held on September 9, 2026.
+
+ght
+
+Karen. Fournier, Township Clerk
+
+
+Page: 1 Lower Township 09/03/2026
+Bill List By Vendor Id
+03:41 PM
+Ranges Item Status Purchase Types Mise
+Range: First to Last Open: N Bid: ¥ P.O. Type: All
+Revd Batch Id Range: First to Last Void: N State: Y Include ProjectLine Yes
+Paid: N Other: Y tems:
+Held: Y Exempt: Y Format: Condensed
+Aprv:N Include Non-Budgeted: Y
+Revd: ¥ Vendors: All
+Vendor # Name
+P.O. # PO Date Description Status Amount Void Amount Contract PO Type
+00080 AMERIHEALTH
+26-02161 09/03/26 SEPTEMBER 2026 HEALTH INS Open $406,940.52 $0.00
+00153 ATLANTIC CITY ELECTRIC
+26-02144 09/03/26 ATLANTIC CITY ELECTRIC-AUG 26 Open $18,404.94 $0.00
+00179 AVERY TEITLER
+26-01014 06/07/26 PB SOLICITOR SALARY (CONT.) Open $1,041.67 $0.00 B
+26-02050 08/21/26 PB RESOLUTION VOUCHERS Open $1,400.00 $0.00
+Vendor Total: $2,441.67
+00199 AUTO ZONE INC
+26-02101 08/28/26 BATTERIES/DPW Open $307.98 $0.00
+00432 MICHAEL BROGAN
+26-02174 09/03/26 RETIRED HEALTH/RX INS. Open $174.68 $0.00
+00611 COUNTY OF CAPE MAY (FUEL)
+26-02068 08/25/26 GASOLINE/DPW Open $39,931.88 $0.00
+26-02074 08/26/26 GASOLINE/DPW Open $722.05 $0.00
+Vendor Total: $40,653.93
+00743, COUNTY OF CAPE MAY, TREASURER
+26-02007 08/17/26 8/14/26 - BUS #19 - CMC Z00 Open $80.00 $0.00
+00784 CAPE MAY STAR & WAVE
+26-02091 08/28/26 Online Legal Notices 8/5, 8/19 Open $125.00 $0.00
+00825 COMCAST INTERNET
+26-02150 09/03/26 COMCAST TV&INTERNET AUG/SEPTZ2E Open $1,147.45 $0.00
+00948, COASTAL LANDSCAPING
+26-01986 08/14/26 IRRIGATION CONSULTATION Open $125.00 $0.00
+01075 COPIERS PLUS
+26-02054 08/21/26 COURT COPIERS 6/20- 8/19/26 Open $45.06 $0.00
+26-02055 08/21/26 COPIERS 5/20-8/19 OVERAGE Open $1,308.44 $0.00
+Vendor Total: $1,353.50
+01125 MARGARET CROMPTON,
+26-00248 01/28/26 RETIRED MEDICARE SUPPLEMENT Open $100.00 $0.00 B
+01132 CUMMINS INC
+25-02538 09/24/25 REPAIR GENERATOR / OPW. Open $2,277.34 $0.00
+25-02596 10/01/25 REPAIR REC CENTER GENERATOR Open $462.44 $0.00
+26-01946 08/07/26 GEN SERVICE CLEARWATER Open $1,494.63 $0.00
+
+Vendor Total: $4,234.38
+
+Page: 2
+
+Vendor #
+P.O. #
+
+01132
+
+01200
+26-01975
+26-01976
+
+01201
+26-01917
+26-01944
+
+01269
+26-02102
+
+01340
+26-02033
+
+01480
+26-02077
+
+01530
+26-00775
+
+01540
+26-00774
+
+01550
+26-00773
+
+01585
+26-02173
+
+01690
+26-01096
+
+26-02036
+
+01806
+26-00947
+
+01818
+26-01804
+
+26-02038
+26-02046
+
+01964
+26-01704
+
+02025
+
+PO Date
+
+08/13/26
+08/13/26
+
+08/06/26
+08/07/26
+
+08/28/26
+
+08/19/26
+
+08/26/26
+
+04/10/26
+
+04/10/26
+
+04/10/26
+
+09/03/26
+
+05/16/26
+08/19/26
+
+04/28/26
+
+07/27/26
+08/19/26
+08/21/26
+
+07/13/26
+
+Name
+Description
+
+CUMMINS INC
+
+DELTA DENTAL PLAN OF NJ
+JUly 2026 DENTAL ADMIN
+JULY 2026 DENTAL CLAIMS.
+
+DELL MARKETING LP
+Computer - April
+Jens Laptop
+
+DISCOUNT HYDRAULICS
+HYDRAULIC HOSE/DPW
+
+EAGLE POINT GUN
+AMMUNITION
+
+E-Z PASS
+
+REC AND POLICE EZPASS REPLINSH
+
+FIRE DISTRICT #4
+2026 FIRE DISTRICT #1 TAX
+
+FIRE DISTRICT #2
+2026 FIRE DISTRICT #2 TAXES
+
+FIRE DISTRICT #3
+2026 FIRE DISTRICT #3 TAXES
+
+ALBERT FLITCROFT
+MEDICAL CLAIMS JAN-APRIL 2026
+
+GRANTURK EQUIPMENT CO.
+PARTS FOR RECYCLING/DPW.
+
+PACKING CYLINDER TRK 47
+
+ANTHONY J HARVATT, Il, ESQ.
+ZBA SOLICITOR SALARY (CONT.)
+
+NJLM EDUCATIONAL FOUNDATION
+Jens Human recrs class 9/10
+Christinas NJLM Class
+Jens NJLM Class
+
+NJ IAAL
+C, Fox Fire investigator class
+
+HUNTER TRUCK SALES & SERVICE
+
+Lower Township
+Bill List By Vendor Id
+
+Status Amount Vold Amount
+Account Continued:
+
+Open $1,457.28 $0.00
+Open $5,837.15. $0,00
+Vendor Total: $7,294.43
+
+Open $2,097.74 $0.00
+Open $2,746.46 $0.00
+Vendor Total: $4,844.20
+
+Open $1,343.75 $0.00
+Open $2,121.40 $0.00
+Open $500.00 $0.00
+Open $167,937.50 $0.00
+Open $322,170.00 $0.00
+Open $222,081.00 $0.00
+Open $932.43 $0.00
+Open $2,018.87 $0.00
+Open $2,816.67 $0.00
+Vendor Total: $4,834.54
+
+Open $1,041.50 $0.00
+Open $300.00 $0.00
+Open $75.00 $0.00
+Open $75.00 $0.00
+Vendor Total: $450.00
+
+Open $900.00 $0.00
+
+Contract
+
+09/03/2026
+
+PO Type
+
+03:41 PM
+
+Page: 3
+
+Vendor #
+PO.#
+
+02025
+26-02095
+
+02027
+26-01996
+26-02098
+
+02108
+26-01994
+
+02183
+26-01678
+
+26-01970
+26-01971
+26-01985
+26-02045
+26-02066
+
+02247
+26-01998
+
+02334
+26-02094
+
+02351
+26-01852
+26-02075
+
+03001
+26-02090
+
+03008
+26-01977
+
+03162
+26-01991
+
+03280
+26-01983
+
+03449
+26-01492
+
+03460
+26-01974
+
+03537
+26-01875
+26-01895
+
+PO Date
+
+08/28/26
+
+08/17/26
+08/28/26
+
+08/14/26
+
+07/09/26
+08/13/26.
+08/13/26
+08/14/26
+08/21/26
+08/25/26
+
+08/17/26
+
+08/28/26
+
+07/29/26
+08/26/26
+
+08/28/26
+
+08/13/26
+
+08/14/26
+
+08/14/26
+
+06/19/26
+
+08/13/26
+
+07/31/26
+08/04/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+
+Description Status Amount
+HUNTER TRUCK SALES & SERVICE Account Continued
+
+PARTS/IDPW Open $1,882.22
+JESCO ING
+
+RADIATOR/DPW_ Open $2,361.10
+
+RADIATOR/OPW Open $2,508.00
+
+Vendor Total: $4,869.10
+
+KEEN COMPRESSED GAS CO
+
+COMPRESSED GAS/DPW Open $148.67
+KLENSWITE POOL SPA SUP.CO INC
+
+AUGUST MONTHLY Open $226.75
+
+CHLORINE DELIVERY 8/06/26 Open $506.00
+
+CHECK ROLA CHEM UNITS Open $195.00
+
+CHLORINE CARBOYS Open $127.50
+
+CHLORINE CARBOY DELIVERY Open $93.00
+
+CHLORINE DELIVERY 8/20/26 Open $411.50
+
+Vendor Total: $1,559.75
+
+LAWSON PRODUCTS INC,
+
+SUPPLIES FOR GARAGE/DPW Open $699.97
+
+LOWER TWP CHAMBER OF COMMERCE
+
+Annual Membership Dues 2027 Open $175.00
+
+LOWER CAPE MAY REGIONAL
+TWO CLEAN UP GRANTS/DPW Open $1,000.00
+SHARED AGREEMENT-FOOTBALL 7/8 Open $3,000.00
+Vendor Total: $4,000.00
+
+STATE TOXICOLOGY LABORATORY
+RDT/APPLICANT TESTS 11/25-6/26 Open $1,220.00
+
+NJ DEPT OF TREASURY/FEES
+COMPOST ANNUAL FEE MUA/DPW = Open $1,015.00
+
+RUTGERS UNIVERSITY - OFFICE OF
+
+M Hayes- RPA #1 & MUN.BUDG PR Open $1,911.00
+PARAMOUNT SANITARY SUPPLY
+CLEANING SUPPLIES FOR BUILDING Open $784.79
+
+EUROFINS DRINKING WATER, LLC
+2026 SEASONAL POOL CONTRACT = Open $901.00
+
+V.E. RALPH & SON, INC,
+MED GLOVES, DEFIBTECH AED PADS Open $2,678.50
+
+RUTGERS, THE STATE UNIVERSITY
+Christina MMPA Class Open $2,250.00
+
+Purchasing 1 Apri! Open $1,004.00
+
+Vold Amount
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+Contract
+
+09/03/2026
+
+PO Type
+
+03:41 PM
+
+Page: 4
+
+Vendor #
+P.O. #
+
+03537
+
+03611
+26-01685
+26-02108
+
+03692
+26-02105
+
+03810
+26-02145
+
+03820
+26-01999
+
+03915
+26-01887
+
+26-01990
+
+03974
+26-02018
+
+04097
+26-01921
+
+26-01973
+26-02006
+26-02076
+26-02104
+
+04266
+
+26-01984
+
+04301
+26-01488
+
+05066
+26-02059
+
+2023
+26-01497
+
+5089
+26-02035.
+
+6059
+26-02162
+
+6063
+
+PO Date
+
+07/13/26
+08/31/26
+
+08/28/26
+
+09/03/26
+
+08/17/26
+
+08/03/26
+08/14/26
+
+08/18/26
+
+08/07/26
+08/13/26
+08/17/26
+08/26/26
+08/28/26
+
+08/14/26
+
+06/19/26
+
+08/24/26
+
+06/19/26
+
+08/19/26
+
+09/03/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+Description Status Amount
+RUTGERS, THE STATE UNIVERSITY Account Continued
+Vendor Total: $3,254.00
+SERVICE TIRE TRUCK CENTERS
+TIRES/SANT/RDS/RECY/DPW Open $6,039.91
+DISMOUNT/MOUNT /DPW Open $1,516.00
+Vendor Total: $7,555.91
+SOUTH JERSEY GAS CO
+SOUTH JERSEY GAS JULY-AUG 26 Open $395.26
+MUNICIPAL UTIL AUTH USAGE COST
+WATER AND SEWER 4/15- 7/15/26 Open $1,914.62
+MUNICIPAL UTHL. AUTH ON CALL.
+ONE CALL CONCEPTS/DPW. Open $893,265
+TURF EQUIPMENT & SUPPLY CO
+MOWER PARTS/DPW Open $306.52
+SPACER/OPW Open $85.46
+Vendor Total: $391.98
+VERIZON WIRELESS MDT POLICE
+6/21 TO 7/20/2026 PD & TWP MOT Open $911.83
+CINTAS FIRST AID AND SAFETY
+BOCA FIRST AID SUPPLIES Open $76.38
+PD SAFETY CABINET 8/6/2026 Open $51.57
+RE-STOCK REC. DEPT. Open $94.63
+FIRST AID SUPPLIES/DPW Open $77.29
+RE-STOCK MILLMAN CENTER Open $160.52
+Vendor Total: $460.39
+NJ DEPT OF HEALTH&SENIOR SVCS
+July 2026 Dog fees Open $36.00
+SEASHORE ASPHALT CORPORATION
+ASPALT/DPW Open $2,668.63
+MICHAEL REEB
+DJ- COOMBS/DOUGLASS BAYRUN Open $300.00
+ATLANTIC TACTICAL INC.
+14 BALLISTIC HELMETS Open $10,466.40
+MICHAEL LUCCHESI
+LACROSSE OFFICIAL Open $140.00
+USABLE LIFE
+SEPT 2026 LIFE INS Open $891.00
+
+CAPE MINING & RECYCLING, LLC
+
+Void Amount
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+09/03/2026
+
+PO Type
+
+03:44 PM
+
+Page: §
+
+Vendor #
+P.O. #
+
+6063
+
+26-01993
+26-02069
+26-02073
+26-02128
+
+7079
+26-02010
+
+7098
+26-00065
+
+26-01972
+
+7196
+26-00060
+
+7251
+26-01948
+
+7310
+
+26-02092
+26-02122
+26-02124
+
+7333
+
+26-01969
+
+7378
+26-02065
+
+7437
+26-01988
+
+7441
+26-02071
+
+7475
+26-02146
+
+7555
+26-01995
+
+7677
+26-01987
+
+7578
+26-01509
+
+7772
+
+PO Date
+
+08/14/26
+08/25/26
+08/26/26
+09/02/26
+
+08/17/26
+
+01/13/26
+08/13/26
+
+01/42/26
+
+98/07/26
+
+08/28/26
+09/02/26
+09/02/26
+
+08/13/26
+
+08/26/26
+
+08/14/26
+
+08/25/26
+
+09/03/26
+
+08/14/26
+
+08/14/26
+
+06/22/26
+
+Name
+Description
+
+CAPE MINING & RECYCLING, LLC
+WOOD CHIPS/DPW
+WOOD CHIPS/DPW
+WOOD CHIPS/DPW
+WOOD CHIPS/DPW
+
+SUBURBAN PROPANE L P-
+PROPANE- SHUNPIKE.
+
+SHORE VETERINARIAN ANIMAL
+RES 26-47 26-27-28 DNE 64,800
+AC CALLOUTS JULY 2026
+
+LAUREN HUGGINS SUIT
+RES 25-07 PUBLIC INFO OFFICER
+
+REIT LUBRICANTS CO
+VARIOUS OILS.
+
+CORELOGIC REAL ESTATE TAX SER
+block 42 lot 20
+
+BLOCK 351 L-1 KLOSE/MAGI
+B-753,.22 L-1 SHAUB.
+
+JOSEPH WAREHAM
+
+SUMMER BASKETBALL OFFICIAL
+
+TONY PROCOPIO
+LACROSSE OFFICIAL
+
+ECOVERSE INDUSTRRIES LTD
+DOOR SWITCH/DPW
+
+ARCHER & GREINER
+2026 IBank/New Ords/Misc.
+
+SUZANNE M SCHEID
+DENTAL REIMBURSEMENT
+
+LORCO PETROLEUM SERVICES.
+USED OILDPW
+
+GARY'S AUTOMOTIVE
+NJ STATE SMOKE TEST/DPW
+
+SIGNALSCAPE INC
+STARWITNESS FIELD INTERVIEWER
+
+PIONEER ATHLETICS.
+
+Lower Township
+Bill List By Vendor Id
+
+Status Amount
+Account Continued
+Open $788.50
+Open $1,499.50
+Open $5,238.87
+Open 9655.50
+Vendor Total: $8,182.37
+Open $305.24
+Open $5,400.00
+Open $700.00
+Vendor Total: $6,100.00
+Open $1,356.67
+Open $3,058.00
+Open $1,586.90
+Open $1,659.65
+Open $1,384.65
+Vendor Total: $4,631.20
+Open $120.00
+Open $140.00
+Open $177.52
+Open $3,754.69
+Open $150.00
+Open $180.00
+Open $127.50
+Open $5,029.00
+
+Void Amount
+
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+09/03/2026
+
+PO Type
+
+03:41 PM
+
+Page: 6
+
+Vendor #
+P.O. #
+
+7772
+26-01989
+
+7792
+28-01959
+
+7805
+26-01291
+
+7820
+26-02089
+
+7871
+26-02113
+
+7929
+
+26-01960
+26-01980
+26-01992
+26-02013
+26-02017
+26-02049
+26-02058
+26-02097
+
+7959
+
+26-01846
+
+7977
+26-02147
+
+8072
+26-00467
+
+8175
+26-02048
+
+8211
+26-01947
+
+8212
+26-00400
+
+8241
+26-01218
+
+8439
+26-00077
+
+8454
+26-01997
+
+PO Date
+
+08/14/26
+
+08/12/26
+
+06/04/26
+
+08/28/26
+
+09/02/26
+
+08/12/26
+08/13/26
+08/14/26
+08/17/26
+08/18/26
+08/21/26
+08/24/26
+08/28/26
+
+07/28/26
+
+09/03/26
+
+02/27/26
+
+08/21/26
+
+08/07/26
+
+02/19/26
+
+06/03/26
+
+01/13/26
+
+08/17/26
+
+Name
+Description
+
+PIONEER ATHLETICS
+PAINT FOR FIELDS
+
+JPMONZO MUNICIPAL CONSULTING
+RFP Spec Writing
+
+LANDBERG CONSTRUCTION LLC
+RES 2026-214 LTCO71 ARCTIC AVE
+
+DEBLASIO & ASSOCIATES, P.C
+PB ENGINEER VOUCHERS
+
+PLANET TECHNOLOGIES, INC
+Plamnet log on
+
+AMAZON CAPITAL SERVICES, INC
+EQUIPMENT PARTS.
+
+PD SUPPLIES 8/10/2026
+
+unfi switch
+
+COURT OFFICE SUPPLIES
+
+PD SUPPLIES 8/17/2026
+
+OFFICE SUPPLIES- DEPOSITS
+MEASURE TAPE & PICKLEBALL EQUI
+MISAPPLIED INVOICES/CREDIT
+
+ALL PRO TEAM SPORTS
+FOOTBALLS AND MOUTH GUARDS
+
+JANIA BAILEY
+CONTRACTUAL REIMBURSEMENT V
+
+JOHNSONS CONTROL SERCURITY
+MAINTENANCE AGREEMENT 2026
+
+INTEGRITY INTERPRETING LLC
+COURT INTERPRETING 7/2026
+
+CONFIRES FIRE PROT SERV LLC
+SPRINKLER INSPECTION TOWNHALL
+
+MICHAEL CALAFATI ARCHITECT LLC
+FOSTER HOUSE
+
+ADOLEO INC
+RES#26-203 -DON'T CALL ME FRAN
+
+J&D SERVICES LLC
+RES 26-48 FINAL FERT $37,643
+
+AUTOZONE PARTS INC.
+SUPPLIES/OPW
+
+Lower Township
+Bill List By Vendor Id
+
+Status Amount
+
+Account Continued
+
+Open $1,098.90
+Open $50.00
+Open $114,638.44
+Open $1,212.50
+Open $232.32
+Open $51.34
+Open $596.25
+Open $123.00
+Open $99.55
+Open $260.51
+Open $178.53
+Open $143.01
+Open $64.44
+Vendor Total: $1,606.63
+Open $795.00
+Open $325.00
+Open $137.77
+Open $63.00
+Open $452.50
+Open $2,595.00
+Open $4,000.00
+Open $13,516.00
+
+Open $128.54
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+09/03/2026
+
+PO Type
+
+03:44 PM
+
+Page: 7
+
+Vendor #
+P.O. #
+
+8454
+
+8721
+26-00081
+
+26-00082
+
+8723
+26-02004
+
+8736
+26-01958
+
+8848
+26-01901
+
+26-01978
+26-02001
+26-02002
+
+8909
+26-02149
+
+8931
+26-02037
+
+9021
+26-01902
+
+9026
+26-01981
+
+9146
+26-01851
+
+9166
+26-00420
+
+9216
+26-00432
+
+9296
+26-02056
+
+9316
+26-00063
+
+9317
+26-02088
+
+26-02154
+
+PO Date
+
+01/13/28
+01/43/26
+
+08/17/26
+
+08/12/26
+
+08/04/26
+08/13/26
+08/17/26
+08/17/26
+
+09/03/26
+
+08/19/26
+
+08/04/26
+
+08/13/26
+
+07/29/26
+
+02/25/26
+
+02/26/26
+
+08/21/26
+
+01/12/26
+
+08/28/26
+09/03/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+Description Status Amount
+AUTOZONE PARTS INC Account Continued
+
+BLANEY, WEINBERG, & CURIO, PC
+
+RES 26-03 PROSECUTOR DNE 45000 Open $3,750.00
+RES 26-03 PROSECUTOR WWCC 10000 Open $833.33
+Vendor Total: $4,583.33
+
+HOFFMAN INTERNATIONAL INC.
+
+CONDENSER/OPW Open $1,752.29
+TRACTOR SUPPLY COMPANY
+FUEL TRANSFER TANK 966 Open $899.99
+COMFORT NOW LLC
+HVAC REPAIR TOWNSHIP HALL #3 Open $1,881.00
+REPAIRS- TOWNHALL RTU #2 Open $579.50
+TOWNHALL DIAG/REPAIR RTU #4 Open $4,204.50
+MILLMAN DIAG/REPAIR OUTDOOR #2 Open. $2,379.70
+Vendor Total: $6,044.70
+
+COMCAST BUSINESS PD INTERNET
+COMCAST #708748079 AUG/SEPT 26 Open. $2,038.86
+
+CAPE REGIONAL URGENT CARE LLC
+EXAMS FOR 2ACADEMY RECRUITS Open $304.00
+
+NATIONAL HIGHWAY PRODUCTS INC.
+
+SIGN SHOP MATERIAL Open $746.50
+STARR SEPTIC LLC
+
+250 GALLON HOLDING TANK/DPW Open $3,200.00
+GIRL SCOUT TROOP #49057
+
+CLEAN UP/GRANT/DPW Open $500.00
+
+REMINGTON & VERNICK ENG II INC
+RES #2026-108 BOCA ROOF & HVAC Open $14,850.00
+
+ATLANTICARE REGIONAL MEDICAL
+ATLANTICARE 2026 RES #2024-229 Open $14,500.00
+
+ALTEK BUSINESS SYSTEMS INC.
+
+DETECTIVES PRINTER- KYOCERA Open $166.74
+THE BELASCO LAW FIRM LLC
+RES 26-01 RETAINER ONE $40K Open $3,333.33,
+
+VERIZON CONNECT FLEET USALLC.
+211/26-2/28/26 GPS Open $1,705.50
+
+99/01/26-10/01/26 GPS Open $341.10
+Vendor Total: $2,046.60
+
+Void Amount
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0,00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+Contract PO Type
+
+PC1
+
+09/03/2026
+03:41 PM
+
+Page: 8
+
+Vendor #
+P.O. #
+
+9399
+26-01437
+
+9420
+26-02072
+
+9421
+26-01217
+
+9445
+26-02012
+
+26-02014
+26-02016
+26-02053
+26-02107
+
+9452
+26-01979
+
+9453
+26-01762
+26-02051
+
+9460
+
+26-02039
+
+9463
+26-02003
+
+9485,
+26-02163
+
+9619
+26-01987
+
+9563,
+26-01442
+
+9564
+26-01578
+
+9575
+26-01788
+
+9584
+26-02042
+
+9585
+26-02063
+
+PO Date
+
+06/10/26
+
+08/26/26
+
+06/03/26
+
+08/17/26
+08/17/26
+08/18/26
+08/21/26
+08/31/26
+
+08/13/26
+
+07/21/26
+08/21/26
+
+08/19/26
+
+08/17/26
+
+09/03/26
+
+08/13/26
+
+06/10/26
+
+07/01/26
+
+07/23/26.
+
+08/21/26
+
+08/24/26
+
+Name
+Description
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+CHILDS PLAY CHALLENGE COURSES
+
+CHILD'S PLAY CHALLENGE COURSES
+
+JOE'S ELECTRICAL SERVICES LLC
+REPAIR ELECTRIC PANEL FD PARK
+
+ASBURY ENTERTAINMENT LLC
+RES#26-203- E STREET SHUFFLE
+
+TWIN ROCKS WATER
+RECREATION - WATER DELIVERY
+COURT WATER DELIVERY 8/2026
+PD WATER DELIVERY 8/12/2026
+8/12/26 TOWNHALL WATER DEL,
+PD WATER DELIVERY 8/26/2026
+
+DEPT. OF LAW & PUBLIC SAFETY
+PTC LICENSING INVOICE #12585
+
+CAPITAL ONE TRADE CREDIT
+REC- JULY MONTHLY
+
+2 CHAIN SAWS
+LAWMEN SUPPLY COMPANY OF NJ
+AMMUNITION
+
+AT&T ENTERPRISES, LLC
+FS 06.27 07.28
+
+BRAVEN HEALTH
+SEPT 2026 RETIREE HEALTH
+
+Bloodgood Law Enforcement Trai
+SRO UPDATE COURSE - PTL REILLY
+
+SCHOOL ASSEMBLIES BRANDS LLC
+SUMMER CAMP PRESENTATIONS
+
+Cape Square Entertainment LLC
+BOWLING/SHOE RENTAL
+
+Brett Dinkelacker
+EXEMPT VET REFUND
+
+Field Lining & Painting
+PAINT & LINE FIELD- FOOTBALL
+
+Kelly Hussey
+WINDSHIELD REPL. RESIDENT
+
+Open
+
+Open
+
+Open
+
+Open
+Open
+Open
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Amount
+
+$1,898.00
+
+$297.00
+
+$3,550.00
+
+$47.96
+$23.98
+$249.85
+$81.94
+$129.85
+
+$533.58
+
+$200.00
+
+$226.60
+$1,183.98
+$1,410.58
+
+$7,374.04
+
+$153.93
+
+$31,430.30
+
+$195.00
+
+$1,295.00
+
+$750.00
+
+$18.46
+
+$2,015.00
+
+$562.37
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+99/03/2026
+
+Contract PO Type
+
+03:41 PM
+
+Page: 9
+
+Vendor #
+P.O. #
+
+9585,
+
+ACMJIO05
+26-02126
+
+ALAINOOS
+26-02117
+
+BOYLEJOE
+26-02044
+
+ENVIROOS
+26-02155
+
+FOURNIER
+26-02148
+
+G-REA
+26-02133
+
+HHSPEO05
+26-02057
+
+JAMESO10
+26-02129
+
+JAVIEOOS:
+26-02121
+
+KARLSOOS
+26-02114
+
+KRISTOOS.
+26-01968
+
+LINDAO0S.
+26-02115
+
+LOWER
+26-02172
+
+MARCU005
+26-02119
+
+MORGA005S
+26-02116
+
+ROCCO00S
+26-02118
+
+SEAGE
+26-01868
+
+PO Date
+
+09/02/26
+
+09/02/26
+
+08/21/26
+
+09/03/26
+
+09/03/26
+
+09/02/26
+
+08/24/26
+
+09/02/26
+
+09/02/26
+
+09/02/26
+
+08/13/28
+
+09/02/26
+
+09/03/26
+
+09/02/26
+
+09/02/26
+
+09/02/26
+
+07/30/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+Description Status Amount
+Kelly Hussey Account Continued
+
+ACM JIF, C/O QUAL LYNX
+
+REIMBURSEMENT OF CLAIMS CHECK Open $2,269.71
+Elaine Cassidy
+
+B-512.04 L-2880 Open $3,219.98
+JOSEPH BOYLE
+
+MEDICARE SUPPLEMENT JULY-SEPT Open $278.52
+
+Environmental Testing Services
+ETS inspection 342 Willow Or Open $850.00
+
+KAREN FOURNIER
+
+VISION REIMBURSEMENT Open $175.00
+MICHAEL REARDON
+
+Aug Inspections Invoice Open $700.00
+H&H Specialties
+
+SR SMITH LIFT BATTERY Open $354.00
+James Trunifo
+
+b-368.01 lot 9 Open $572.62
+Javier Montalvo
+
+B-334.07 L-9 Open $820.00
+Karl Schmitt
+
+B-368,06 L-5 Open $958.42
+Kristin Wareham
+
+SUMMER BASKETBALL OFFICIAL Open $300.00
+Linda Wenger
+
+B-35 11,04 Open $4,386.74
+LOWER TOWNSHIP
+
+DIFF CARD USAGE AUGUST 2026 Open $26,388.76
+
+Marcus Patterson
+
+B-578 L-14 Open $938.21
+Morgan Hart
+
+B-741,04 L-23 Open $1,803.79
+Rocco Vespe
+
+B-704 LOT 1 C-443 Open $2,042.16
+SEAGEAR MARINE SUPPLY
+
+FS WBelles Open $120.00
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+09/03/2026
+
+Contract PO Type
+
+03:41 PM
+
+Page: 10
+
+Vendor #
+P.O. #
+
+SEANW005
+26-02120
+
+SMITHS
+26-02043
+
+TACPR
+26-02032
+
+TORITOOS
+26-02078
+
+TRAVIO0S
+26-02031
+
+VERIZOOS
+26-01794
+
+PO Date
+
+09/02/26
+
+08/21/26
+
+08/19/26
+
+08/27/26
+
+08/19/26
+
+07/23/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+
+Description Status
+Sean Wheeler
+
+B-172 L-5 & B-393 L-50 Open
+
+SHEILA D SMITH
+MEDICAL SUPPLEMENT- SEPTEMBER Open
+
+TAC PRINTING & MARKETING SERV
+
+BUSINESS CARDS Open
+TORI TOMLIN:
+
+REIMBURSEMENT NSF FEE Open
+Travis Pritchard
+
+REIMBURSEMENT-SUMMER CAMP — Open
+Verizon, New Jersey
+
+BLOCK 9998 LOT 4 Open
+
+Amount
+
+$1,945.60
+
+$219.23
+
+$118.00
+
+$18.00
+
+$240.00
+
+$38.85
+
+09/03/2026
+03:41 PM
+
+Vold Amount Contract PO Type
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Total Purchase Orders:
+
+181 Total P.O. Line Items: 0 Total List Amount:
+
+$1,594,315.02 Total Vold Amount:
+
+$0.00

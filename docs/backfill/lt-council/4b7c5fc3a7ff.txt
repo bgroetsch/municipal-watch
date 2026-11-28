@@ -1,0 +1,1560 @@
+SOURCE: https://townshipoflower.org/uploaded_files/Signed%20Res%20Dec%202.pdf
+ENTITY: Lower Township
+LINK TEXT: Resolutions
+CONTEXT: Agenda Packet | Resolutions
+DATE: 2026-12-02 (month-day)
+
+Signed Resolutions - December 2, 2024
+
+Res. #2024-377
+Res. #2024-378
+Res. #2024-379
+Res, #2024-380
+Res. #2024-381
+
+Res. #2024-382
+Res. #2024-383
+
+Res. #2024-384
+Res. #2024-385,
+Res. #2024-386
+Res. #2024-387
+Res. #2024-388
+
+Res, #2024-389
+
+Res. #2024-390
+
+Res. #2024-391
+
+Res. #2024-392
+
+Res. #2024-393
+Res, #2024-394
+
+Authorization for the Payment of Vouchers $ 1,157,044,03
+
+Transfer of 2024 Appropriations
+
+2024 Holiday Drive Sober or Get Pulled Over Enforcement Mobilization
+
+Insertion of Special Item of Revenue Pursuant to N.J.S.A. 40A:4-87, Chapter 159 (Drive Sober of
+Get Pulled Over)
+
+Insertion of Special Item of Revenue Pursuant to N.J.S.A. 40A:4-87, Chapter 159 (NJ DOT
+Municipal Aid)
+
+Authorization for Refund of Taxes
+
+A Resolution Approving the Annual Level of Compensation for the Commissioners of Fire District
+#2 Pursuant to N.J.S.A. 40A:14-88 and Local Finance Notice 2021-16
+
+A Resolution Approving the Annual Level of Compensation for the Commissioners of Fire District
+#1 Pursuant to N.J.S.A. 40A:14-88 and Local Finance Notice 2021-16
+
+A Resolution Approving the Annual Level of Compensation for the Commissioners of Fire District
+#3 Pursuant to N.J.S.A, 40A;14-88 and Local Finance Notice 2021-16
+
+Authorization for the Payment of College Credits
+
+Authorization for 2024 Incentive Award for Insurance Waiver
+
+Resolution Supporting the Annual 2024 Greater Cape May Elk’s/Tom Beheler Youth Basketball
+Tournament
+
+Resolution Approving the Acceptance of and Participation In the State of New Jersey, Department
+of Law and Public Safety Emergency Management Performance Grant (EMPG) and Emergency
+Management Agency Assistance (EMAA) Subaward #FY24-EMPG-EMAA-0505
+
+Approving Change Order #1 for DeBlasio & Associates for the Townbank ADA Ramp Project (LT-
+C-056)
+
+Approval of an Alcoholic Beverage Control License Place To Place Transfer — Expansion of
+Licenses Premises - License # 0505-33-019-010; Panico's Secondo, LLC.
+
+Local Recreation Improvement Grant Application for $100,000 ADA Improvements at David
+Douglas Jr. Memorial Park
+
+Authorization for the Payout of Accumulated Compensatory Time (W.Omrod $2,799.16)
+
+Bid Acceptance and Contract Award for the Townbank ADA Improvement Project (LT-C-056)
+
+TOWNSHIP OF LOWER, COUTNY OF CAPE MAY, STATE OF NEW JERSEY
+
+RESOLUTION #202457 7
+
+Title: AUTHORIZING THE PAYMENT OF VOUCHERS
+Vendor Description Amount
+Target Solutions Learning LLC Guardian Tracking 12/23-11/25 $3687.03
+TOTAL Manual Checks $3687.03
+
+TOTAL Computer Generated $1,153,357.00
+
+TOTAL BILL $1,157,044.03
+MOTION | SECOND AYE NAY | ABSTAIN | ABSENT
+CONRAD | <— x
+COOMBS
+ROY a x
+PERRY xX
+SIPPEL om
+
+|, Julie A, Picard, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify the |
+foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on Dec ,02 , |
+2024,
+
+
+Page: 1 Lower Township 11/27/2024
+Bill List By Vendor Id
+11:43 AM
+Ranges Item Status Purchase Types Misc
+Range: First to Last Open: N Bid: Y P.O. Type: All
+Revd Batch Id Range: First to Last Vold: N State: Y Include Project Line Yes
+Paid: N Other: Y Items:
+Held: ¥ Exempt: ¥ Format: Condensed
+Aprv:N include Non- Y
+Revd: Y Budgeted:
+Vendors: All
+Vendor # Name
+P.O. # PO Date Description Status Amount VoidAmount Contract PO Type
+$00028 ACTION SUPPLY*
+24-02793 10/24/24 CONCRETE FOR TIMEBER LANE/DPW Open $721,00 $0.00
+$00153 ATLANTIC CITY ELECTRIC*
+24-03263 11/26/24 NOV 2024 ELECTRIC Open $20,199.09 $0.00
+$00179 AVERY TEITLER
+24-01228 05/10/24 PB SOLICITOR MONTHLY FEES Open $625.00 $0.00
+24-03224 11/22/24 PB RESOLUTION VOUCHERS Open $900.00 $0.00
+Vendor Total: $1,525.00
+$00194 ADVANCED VIDEO & SOUND LLC
+24-03124 11/15/24 REPLACED MONITOR REC. CENTER Open $180.00 $0,00
+$00301 BELMONT AND CRYSTAL SPRINGS*
+24-02951 11/12/24 COURT WATER DELIVERY 10/24 Open $55.95 $0.00
+24-03228 11/22/24 BOCAWATER 9/24, 10/21, 11/4/24 Open $92.76 $0.00
+Vendor Total: $148.71
+$00401 KATHLEEN BROWN
+24-03267 11/27/24 MILEAGE & PARKING 14/20,11/21 Open $169.98 $0.00
+$00651 MUNICIPAL UTIL AUTH DUMP FEES
+24-03164 11/20/24 DISPOSAL FEES/OCT.2024 Open $73,724.82 $0.00
+$00784 CAPE MAY STAR & WAVE
+24-03171 11/20/24 Legals - 11/13/2024 Open. $69.50 $0.00
+$00825 COMCAST’
+24-03261 11/26/24 INTERNET(ALL) 11/15 -12/14/24 Open $1,466.94 $0.00
+$00854 JOHN CHEW JR.
+24-03238 11/22/24 CONTRACTUAL REIMBURSEMENT M_ Open. $1,131.74 $0.00
+$01075 COPIERS PLUS*
+24-03140 11/19/24 COPIER DPW 11/17-11/16/25 Open $526.00 $0.00
+24-03253, 11/26/24 8/20-11/19/24 COPIER OVERAGES Open $1,285.04 $0.00
+Vendor Total: $1,811.04
+$01125 MARGARET CROMPTON
+24-00097 01/08/24 CONTRACTUAL REIMBURSEMENT M Open $100.00 $0.00
+$01200 DELTA DENTAL PLAN OF NJ
+24-03260 11/26/24 NOVEMBER 2024 ADMIN Open $1,379.95 $0.00
+
+
+Page: 2
+
+Vendor #
+P.O, #
+
+01200
+
+$01246
+24-03254
+
+$01294
+24-03136
+
+$01319
+24-03240
+
+$01340
+24-03154
+
+$01389
+24-02386
+
+24-03177
+
+$01530
+
+24-00619
+
+$01540
+24-00667
+
+$01550
+24-00732
+
+$01641
+24-02562
+
+$01653
+24-02242
+
+$01690
+
+24-02885,
+24-03179
+
+$01785
+
+24-03155.
+
+$01806
+24-01227
+
+$01873
+24-02816
+
+$02025
+
+PO Date
+
+11/26/24
+
+14/19/24
+
+11/22/24
+
+11/20/24
+
+99/06/24
+11/20/24
+
+02/27/24
+
+03/06/24
+
+03/12/24
+
+09/27/24
+
+08/19/24
+
+11/01/24
+11/20/24
+
+14/20/24
+
+05/10/24
+
+10/28/24
+
+Name
+Description
+
+DELTA DENTAL PLAN OF NJ
+
+ROCCO SANSONE
+FALL SOCCER OFFICIAL
+
+RUSSELL F, DOUGLASS
+
+CONTRACTUAL REIMBURSEMENT M
+
+EDWARD EDWARDS
+
+CONTRACTUAL REIMBURSEMENT V
+
+EAGLE POINT GUN ~
+AMMO
+
+EDDIE'S AUTO BODY
+
+RECONDITION OLD PATROL CAR
+
+FRONT ALIGNMENT/DPW
+
+FIRE DISTRICT #1
+
+2024 FIRE TAXES DISTRICT 1
+
+FIRE DISTRICT #2
+FIRE TAXES 2024 DISTRICT 2
+
+FIRE DISTRICT #3
+2024 FIRE TAXES
+
+GALL'S INC*
+MK-3 SPRAY
+
+GENTILINI FORD ~
+PARTS/DPW
+
+GRANTURK EQUIPMENT CO*
+WASHERS/DPW
+
+SUPPLIES/DPW
+
+ROBERT HARTMAN SR:
+
+CONTRACTUAL REIMBURSEMENT M
+
+ANTHONY J HARVATT, Il, ESQ
+
+ZBA SOLICITOR JAN-DEC 2024 FEE
+
+HOME DEPOT*
+SUPPLIES/DPW
+
+HUNTER JERSEY PETERBILT~
+
+Lower Township
+Bill List By Vendor Id
+
+Status Amount
+Account Continued
+Open $20.00
+Open $2,790.13
+Open $435.00
+Open $1,138.55
+Open $3,167.00
+Open $129.95
+Vendor Total: $3,296.95
+Open $191,000.00
+Open $105,668.50
+Open $274,887.98
+Open $408.20
+Open $2,626.03
+Open $200.80
+Open $871.61
+Vendor Total: $1,072.41
+Open $1,441.70
+Open $625.00
+Open $527.21
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+PO Type
+
+11/27/2024
+
+11:43 AM
+
+
+Page: 3
+
+Vendor #
+P.O. #
+
+02025
+24-03180
+
+$02027
+
+24-02829
+24-02921
+24-02968
+
+$02045
+24-01580
+
+24-02054
+
+$02099
+24-03115
+
+$02108
+24-03173
+
+$02175
+24-03153
+
+$02247
+24-03174
+
+$02351
+24-03117
+
+$02538
+24-00009
+
+$03021
+24-02848
+24-02950
+
+$03026
+24-03234
+
+24-03235
+
+$03086
+24-00589
+
+$03160
+24-03135
+
+$03305
+
+PO Date
+
+11/20/24
+
+10/28/24
+41/07/24
+41/12/24
+
+06/07/24
+07/26/24
+
+11/14/24
+
+11/20/24
+
+11/49/24
+
+11/20/24
+
+11/14/24
+
+01/02/24
+
+10/29/24
+W224
+
+11/22/24
+11/22/24
+
+02/27/24
+
+11/19/24
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+Description Status Amount
+HUNTER JERSEY PETERBILT~ Account Continued
+SENSOR/DPW Open $156.47
+JESCO INC~
+SEAT FOR WHEEL LOADER: Open $3,580.25
+COUNTY PARTS. Open $840.00
+DRIVE SPROCKET FOR SKIDSTEER Open $780.98
+
+Vendor Total: $5,201.23
+
+LIBERTY PARKS AND PLAYGROUNDS*
+
+TRASH CANS -LEISURE CRAFT Open $9,832.00
+STOCK - BENCHES Open $3,894.80
+Vendor Total: $13,726.80
+
+EILEEN KREIS
+
+Reimbursement Vet Parade Flags Open $122.97
+KEEN COMPRESSED GAS CO*
+
+COMPRESSED AIR/DPW Open $693.64
+BRUCE KLAUSING
+
+CONTRACTUAL REIMBURSEMENT V_ Open $125.00
+
+LAWSON PRODUCTS, INC. ~
+
+SUPPLIES FOR GARAGE/DPW Open $699.44
+LOWER CAPE MAY REGIONAL
+WEB HOSTING 2024 Open $1,000.00
+
+MARSH & MCLENNAN AGENCY, LLC
+RES#24-42 DNE$40K MNTHLY Open $3,333.37
+
+NJ MOTOR VEHICLE COMMISION
+
+2025 ANNUAL FEE/DPW Open $150.00
+REGISTER 2 NEW PATROL VEHICLES Open $120.00
+Vendor Total: $270.00
+
+NJ STATE HEALTH BENEFITS
+
+DEC 2024 RETIREE Open $113,081.57
+DEC 2024 HEALTH ACTIVE Open $215,264.94
+Vendor Total: $328,346.51
+
+NJ STATE ASSN CHIEFS OF POL*
+TRAINING -FALL SESSION AUG-NOV Open $1,400.00
+
+OFFICE BASICS, INC*
+2025 DESK & WALL CALENDARS Open $663.45
+
+PEDRONI FUEL*
+
+Void Amount
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+19/2712024
+
+PO Type
+
+Pct
+
+11:43 AM
+
+
+Page: 4
+
+Vendor #
+P.O, #
+
+03305
+
+24-03161
+24-03256
+
+$03365,
+24-03239
+
+$03387
+24-03178
+
+$03518
+24-03162
+
+24-03163
+
+$03611
+24-01896
+
+$03619
+24-03212
+
+$03637
+24-03119
+
+$03692
+24-03262
+
+$03810
+24-03195
+
+24-03196
+
+$03820
+24-03175
+
+$03904
+24-02502
+24-02656
+
+$03992
+
+24-02406
+
+$03994
+24-03275
+
+$03996
+24-02746
+
+PO Date
+
+11/20/24
+11/26/24
+
+11/22/24
+
+11/20/24
+
+11/20/24
+11/20/24
+
+07/1124
+
+11/2124
+
+41/15/24
+
+11/26/24
+
+11/20/24
+11/20/24
+
+11/20/24
+
+09/18/24
+10/07/24
+
+09/06/24
+
+14/27/24
+
+10/21/24
+
+Name
+Description
+
+PEDRONI FUEL*
+
+NO LEAD GAS/DPW
+NO LEAD GAS/DPW
+
+LYNN JEFFERIS.
+CONTRACTUAL REIMBURSEMENT M
+
+POGUE INC. *
+PRE EMPLOYMENT/DPW M.MULLIN
+
+RIGGINS, INC.*
+DIESELIDPW
+OFF HIGHWAY DIESEL/DPW
+
+SERVICE TIRE TRUCK CENTERS ~
+TIRES/DPW
+
+THOMAS SOLENSKI
+CONTRACTUAL REIMBURSEMENT M
+
+SHOPPE
+Vet Parade Ads Oct31 Nov7 24
+
+SOUTH JERSEY GAS CO*
+10/16 TO 11/14/24 NATURAL GAS
+
+MUNICIPAL UTIL AUTH USAGE COST
+
+WATER 7/15-10/15/24
+SEWER 7/15-10/15/24 PD 12348-0
+
+MUNICIPAL UTIIL. AUTH ON CALL
+REIMBURSE HALF TOTAL BILLIDPW
+
+LOWE'S HOME CENTER INC*
+SUPPLIES/DPW
+MISC.FOR HAUNTED TRAILS
+
+VAL-U AUTO PARTS LLC ~
+RDS/SANT/DPW
+
+MARGARET VITELLI
+LEAGUE REIMB.
+
+VINELAND AUTO ELECTRIC, INC."
+SEAT BELTS/DPW
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+Account Continued
+
+Open
+Open
+
+Vendor Total:
+
+Open
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+
+Amount
+
+$609.05
+$569.18
+$4,178.23
+
+$252.00
+
+$150.00
+
+$763.50
+$872.65
+
+$1,636.15
+
+$4,991.47
+
+$2,400.00
+
+$330.00
+
+$3,114.80
+
+$1,882.07
+$87.38
+
+$1,949.45
+
+$301.19
+
+$561.09
+$734.24
+
+$1,295.33
+
+$6,411.32
+
+$148.67
+
+$424.00
+
+Void Amount
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+PO Type
+
+19/2712024
+
+11:43 AM
+
+
+Page: 5
+
+Vendor #
+PO. #
+
+03996
+
+$04097
+24-03168
+
+24-03227
+
+$04301
+24-03255
+
+$05066
+24-02874
+
+$6063
+24-03182
+
+$7092
+24-03172
+
+$7098
+24-00007
+
+$7196
+24-00006
+
+$7310
+24-03116
+
+24-03118
+
+$7354
+24-03176
+
+$7440
+24-02752
+
+$7507
+24-00001
+
+$7618
+24-03126
+
+$7751
+24-00428
+
+24-03129
+
+$7922
+23-01217
+
+PO Date
+
+11/20/24
+11/22/24
+
+11/26/24
+
+11/01/24
+
+11/20/24
+
+11/20/24
+
+01/02/24
+
+01/02/24
+
+11/14/24
+11/15/24
+
+11/20/24
+
+10/21/24
+
+01/02/24
+
+19/15/24
+
+02/05/24
+14/15/24
+
+05/19/23
+
+Name
+Description
+
+VINELAND AUTO ELECTRIC, INC.*
+
+CINTAS FIRST AID AND SAFETY*
+FIRST AID SUPPLIES/DPW
+
+BOCA FIRST AID SUPPLIES.
+
+Lower Township
+Bill List By Vendor Id
+
+Status Amount
+Account Continued
+Open $61.33
+Open $19.58
+Vendor Total: $80.91
+
+SEASHORE ASPHALT CORPORATION*
+
+ASPHALT/PAVING
+
+MICHAEL REEB
+DJ FOR VETERAN'S DAY PARADE
+
+CAPE MINING & RECYCLING, LLC*
+WOOD CHIPS/DPW
+
+TREASURER STATE OF NJ FIRE ENF
+
+Life Hazard - 2600 Bayshore
+
+SHORE VETERINARIAN ANIMAL
+RES#24-27 DNES62K
+
+LAUREN HUGGINS SUIT
+RES#24-06 DNE$16280 MNTHLY
+
+CORELOGIC REAL ESTATE TAX SER
+B-499.01 L-30.18
+B-91 Lot 10 Shuman
+
+FLEETPRIDE INC.*
+SUPPLIES/DPW
+
+RICKY BRANDS LLC*
+SPONSOR SHIRTS FROM BAYRUN
+
+STEFANKIEWICZ & BELASCO LLC
+RES#24-01 DNE$40K MTHLY
+
+MEGONIGAL ELECTRIC LLC.
+REPAIR 2 RECEPTACLES/REC CENTE
+
+HOFFMAN'S EXTERMINATING
+PEST AGREEMENT-CANAL PARK
+
+PEST CONTROL-INITIAL SERVICE
+
+WILLIAM OMROD-
+2023 EQUIPMENT ALLOWANCE
+
+Open $2,013.22
+Open $150.00
+Open $4,296.73
+
+Open $512.00
+Open $5,166.63
+Open $1,356.63
+
+Open $3,149.48
+Open $63.73
+Vendor Total: $3,213.24
+Open $40.38
+Open $467.28
+Open $3,333.37
+
+Open $325.00
+
+Open $132.60
+Open $170.00
+Vendor Total: $302.60
+
+Open $150.00
+
+Void Amount
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+Contract
+
+PO Type
+
+11/2712024
+
+11:43 AM
+
+|
+|
+
+
+Page: 6
+
+Vendor #
+P.O. #
+
+7922
+24-00256
+
+$7929
+24-02911
+
+24-02969
+
+$7959
+24-02785
+
+$8001
+24-03230
+
+$8072
+24-00575,
+
+$8175
+24-03233
+
+$8257
+24-03268
+
+$8403
+24-03130
+
+$8490
+24-03133,
+
+$8493
+23-01204
+
+24-00242
+
+$8575
+
+24-03121
+
+$8672
+24-00280
+
+$8707
+24-01700
+
+$8710
+24-03114
+
+$8721
+24-00004
+
+PO Date
+
+01/22/24
+
+11/07/24
+11/42/24
+
+10/23/24
+
+41/22/24
+
+02/27/24
+
+11/22/24
+
+11/27/24
+
+41/15/24
+
+41/15/24
+
+05/19/23
+01/22/24
+
+41/15/24
+
+01/22/24
+
+06/19/24
+
+41/44/24
+
+01/02/24
+
+Lower Township
+Bili List By Vendor Id
+
+Name
+Description Status
+WILLIAM OMROD- Account Continued
+2024 EQUIPMENT ALLOWANCE Open
+Vendor Total:
+AMAZON CAPITAL SERVICES, INC ~
+Misc Supplies Open
+BLADES FOR HEDGE TRIMMER Open
+
+Vendor Total:
+
+ALL PRO TEAM SPORTS
+
+SUBLIMATED UNIFORMS. Open
+KEVIN O'BRIEN
+
+REIMBURSEMENTS Open
+
+JOHNSONS CONTROL SERCURITY *
+SERVICE CONTRACT FOR COMPUTER Open
+
+INTEGRITY INTERPRETING LLC *
+COURT INTERPRETING 10/2024 Open
+
+STEPHANIE FRITSCH
+MILEAGE 11/21/24 Open
+
+ANDREA IAPALUCCi
+TOWNSHIP MAYOR OFFICE Open
+
+BUSINESS INFORMATION SYSTEMS*
+COURT ON-SITE SERVICE RENEWAL Open
+
+SAMUEL GELLURA
+2023 EQUIPMENT ALLOWANCE Open
+2024 EQUIPMENT ALLOWANCE Open
+Vendor Total:
+FAMILY AUTO GLASS
+
+WINDSHIELD REC CLEANING VAN Open
+
+LOGMEIN INC.
+2024 GO TO MEETINGS Open
+
+PAUL J BALDINI P.A.
+TAX ASSESSOR APPEAL RES 24-169 Open
+
+MICHAEL LAFFEY
+Reimbursement Haunted Trail Open
+
+BLANEY, DONOHUE, & WEINBERG PC
+RES#24-03 PROSECUTOR DNE$45K Open
+
+Amount
+
+$29.00
+$179.00
+
+$68.76
+$45.00
+
+$113.76
+
+$1,185.00
+
+$101.98
+
+$128.16
+
+$195.00
+
+$62.31
+
+$2,770.00
+
+$8.86
+
+$150.00
+$33.94
+
+$183.94
+
+$950.00
+
+$19.00
+
+$1,297.50
+
+$59.96
+
+$3,750.00
+
+Void Amount
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+PO Type
+
+PCI
+
+11/2712024
+11:43 AM
+
+Page: 7 Lower Township 19/27/2024
+Bill List By Vendor Id
+
+11:43 AM
+
+Vendor # Name
+P.O, # PO Date Description Status Amount Void Amount Contract PO Type
+8721 BLANEY, DONOHUE, & WEINBERG PC Account Continued
+24-00005 01/02/24 RES#24-03 WW CREST DNE$10K Open $833.37 $0.00
+
+Vendor Total: $4,583.37
+$8752 VALARIE CUEVAS
+24-03229 11/22/24 FALL SOCCER OFFICIAL Open $60.00 $0.00
+$8904 WILLIAM BELLES
+24-03264 14/26/24. CONTRACTUAL REIMBURSEMENT V Open $360.00 $0.00 |
+$8927 TIM CASWELL,
+24-03198 11/20/24 FALL SOCCER OFFICIAL Open. $60.00 $0.00
+$9026 STARR SEPTIC LLC -
+24-02500 09/18/24 PORTABLE RESTROOM @ MAUD ABR/ Open $148.00 $0.00
+24-02501 09/18/24 PORTA-POT@ JONATHAN HOFFMAN Open $148.00 $0.00
+24-02886 11/01/24 LUXURY BATHROOM/DPW Open $948.00 $0.00
+
+Vendor Total: $1,244.00
+$9056 KRISTEN GATES |
+24-02872 11/01/24 REIMBURSEMENT- SOCCER COACH Open $25,00 $0.00 i
+$9057 JAMES SMITH
+24-02869 11/01/24 REIMBURSEMENT- SOCCER COACH Open $25.00 $0.00
+$9063 SUSAN BENSON
+24-02871 11/01/24 REIMBURSEMENT- SOCCER COACH Open $15.00 $0.00
+$9151 ANDREW BOVE
+24-02870 11/01/24 REIMBURSEMENT- SOCCER COACH Open $15.00 $0.00
+$9216 ATLANTICARE REGINAL MEDICAL
+24-01959 07/18/24 RES#2024-229 $5K PER MONTH Open $5,000.00 $0.00 |
+$9224 CHRISTINA LEWIS
+24-03158 11/20/24 C, Lewis League Reimbursement Open $70.00 $0.00
+$9259 DTM POWERSPORTS
+24-02700 10/10/24 RES 24-327 KAWASAKI MULE. Open $27,084.72 $0.00 |
+$9265 ANGERMAN COMPANY LLC
+24-02724 10/16/24 DUNE GRASS RESTORATION Open $7,500.00 $0.00
+$9275 ROBBIE ECKEL
+24-02868 11/01/24 REIMBURSEMENT- SOCCER COACH Open $15.00 $0.00
+$9279 MUNICIPAL EMERGENCY SERVICES
+
+24-02003 07/25/24 BALLISTIC VEST - NEW HIRE Open $1,390.00 $0.00
+
+Page: &
+
+Vendor #
+P.O.#
+
+$9296
+24-03113
+
+$9297
+24-03128
+
+$9300
+24-03197
+
+$9301
+24-03199
+
+$9303
+24-03237
+
+$9304
+24-03226
+
+AUSTIO05
+24-02946
+
+BIRCH
+24-02575
+
+BLAUE
+24-02953
+
+PRINCE
+24-03258
+
+PO Date
+
+11/44/24
+
+41/15/24
+
+11/20/24
+
+44/20/24
+
+19/22/24
+
+11/22/24
+
+41112124
+
+09/27/24
+
+41/12/24
+
+11/26/24
+
+Name
+Description
+
+ALTEK BUSINESS SYSTEMS INC
+DETECTIVE ECOSYS MA3500CIFX
+
+RUPERTO DELA PENA
+B-499.19 L-1.06 DELA PENA
+
+RYAN GIBSON
+FALL SOCCER OFFICIAL
+
+DUSTIN STURM
+FALL SOCCER OFFICIAL
+
+JUSTIN SWEENEY
+B-753.08 L-4
+
+CAMERON ODOM
+FALL SOCCER OFFICIAL
+
+AUSTIN PARKER
+TRAINING REIMBURSMENT
+
+BIRCH'S COMMUNICATIONS LLC*
+REMOVE LIGHTBAR
+
+BLAUER ASSOCIATES INC*
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+FY 2025 SCPF ADADOUGLASS PARK Open
+
+STEPHEN PRINCE JR
+FALL SOCCER OFFICIAL
+
+Open
+
+Amount
+
+$2,384.00
+
+$880.71
+
+$260.00
+
+$20.00
+
+$1,140.29
+
+$980.00
+
+$295.59
+
+$200.00
+
+$1,500.00
+
+$850.00
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+PO Type
+
+11/27/2024
+
+14:43 AM
+
+Total Purchase Orders;
+
+129 Total P.O. Line items: 0 Total List Amount:
+
+$1,153,357.00 Total Void Amount:
+
+$0.00
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+RESOLUTION #2024-378
+Title: TRANSFER OF 2024 APPROPRIATIONS
+
+WHEREAS, N.J.S.A. 40A: 4-58 provides for appropriation transfers during the last two months of
+
+_ the current fiscal year when it has been determined that any appropriation is insufficient to pay the claims authorized
+| or incurred during the current year, which are chargeable to said appropriation, and there is an excess in any
+
+appropriation over and above the amount deemed to be necessary to fulfill its purpose.
+
+NOW, THEREFORE BE IT RESOLVED by the Township Council of the Township of Lower, State
+
+of New Jersey that the following transfers totaling $55,000 be made between the 2024 budget appropriations:
+
+LINE ITEM ACCT. NUMBER TO FROM
+ASSESSOR OE | 4-01-20-150-200 25,000.00
+PUBLIC WORKS. OE | 4-01-26-305-200 20,000.00
+ELECTRIC OE | 4-01-31-430-200 10,000.00
+ENGINEERING OE | 4-01-20-165-200 6,500.00
+INSURANCE OE | 4-01-23-220-400 48,500.00
+55,000.00 55,000.00
+
+MOTION [SECOND | AYE NAY RECUSE [ABSTAIN | ABSENT
+CONRAD ac x
+COOMBS. ;
+ROY a ax
+PERRY ,
+SIPPEL x
+
+|, Julie A. Picard, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify the
+2024
+
+/
+
+foregoing to be a true and exact copy of a resolution duly authorized by the Township Council al a meeting held on December 2,
+4 — |
+
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+RESOLUTION #2024-379
+
+Title: 2024 HOLIDAY DRIVE SOBER OR GET PULLED OVER ENFORCEMENT MOBILIZATION |
+
+WHEREAS, the Township of Lower desires to apply for and obtain a grant from the New Jersey
+Department of Law and Public Safety, Division of Highway Traffic Safety for $7,000.00 to carry out a 2024
+Holiday Drive Sober or Get Pulled Over Enforcement Mobilization from December 6, 2024 through January 1,
+2025;
+
+BE IT THEREFORE RESOLVED, that the Township of Lower does hereby authorize the application for .
+such a grant; and, upon receipt of the grant agreement from the New Jersey Department of Law and Public
+Safety, Division of Highway Traffic Safety, does further authorize the execution of the grant agreement; and also,
+upon receipt of the fully executed agreement from the Department, does further authorize the expenditure of
+funds pursuant to the terms of said agreement between the Township of Lower and the New Jersey Department
+of Law and Public Safety, Division of Highway Traffic Safety.
+
+BE IT FURTHER RESOLVED, that the persons whose names, titles and signatures appear below are
+authorized to sign the application, and that they or their successors in said titles are authorized to sign the
+agreement and any a necessary in connection therewith:
+
+Zo Afank A Spal oom — _-~ Kevin Lewis, Chief of Police
+MOTION SECOND AYE NAY ABSTAIN ABSENT |
+CONRAD a a i
+COOMBS a i
+ROY a AO i
+PERRY Xx
+SIPPEL x
+
+|, Julie A. Picard, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify
+the foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on
+December 2, 2024.
+

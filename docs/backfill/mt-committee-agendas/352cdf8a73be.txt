@@ -1,0 +1,983 @@
+SOURCE: https://middletownship.com/wp-content/uploads/2026/09/Bill-List-09.21.26.pdf
+ENTITY: Middle Township
+LINK TEXT: Bill List A 9.21.26
+CONTEXT: CANCELLED | September 21, 2026 Detailed Agenda 9/21 Bill List A 9.21.26 September 21. 2026 WS WS Agenda
+DATE: 2026-09-21 (text-date)
+
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 1    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+P.O. Type: All                                                                             Open: N    Paid: N    Void: N
+    Range: First      to Last                                                              Rcvd: Y    Held: Y    Aprv: N      
+   Format: Detail without Line Item Notes                                                   Bid: Y   State: Y   Other: Y   Exempt: Y
+  Vendors: All                            Include Non-Budgeted: Y
+Rcvd Batch Id Range: First    to Last                    
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+A0110     ATLANTIC CITY ELECTRIC                                                                                                                                            
+ 26-01872 09/10/26 ELECTRIC BILLING - AUGUST 2026            
+   1 50014214006 - 111 OCEAN DRIVE         262.91  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/10/26 09/11/26          200852609722    N
+   2 55000535595 - VARIOUS LOCATION     18,860.74  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/10/26 09/11/26          200512736940    N
+   3 55007917309 - VARIOUS LOCATION      1,247.47  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/10/26 09/11/26          200202799031    N
+   4 55010700957 - PACIFIC AVE             324.73  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/10/26 09/11/26          200692681309    N
+   5 55010064206 - RTE 147 & GLF CL         64.01  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/10/26 09/11/26          200452746729    N
+   6 55005169838 - 306 E PACIFIC AV        917.54  6-07-55-502-502-430       B ELECTRICITY                              R       09/10/26 09/11/26          200622707701    N
+   7 55005169325 - SAYRE RD                164.92  6-07-55-502-502-430       B ELECTRICITY                              R       09/10/26 09/11/26          200622707700    N
+   8 55031082377 - 617 STN HBR BLVD         52.63  6-07-55-502-502-430       B ELECTRICITY                              R       09/10/26 09/11/26          200772651337    N
+   9 55004744797 - 650 SHUNPIKE RD         141.44  6-07-55-502-502-430       B ELECTRICITY                              R       09/10/26 09/11/26          200232793750    N
+                                        22,036.39 
+ 
+ 26-01924 09/15/26 ELECTRIC BILLING - SEPT 2026              
+   1 55002058281 - RAILROAD AVENUE         132.88  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/15/26 09/15/26          200362768449    N
+ 
+ 26-01930 09/16/26 ELECTRIC BILLING - SEPT 2026              
+   1 55002878076 - RTE 47                   53.01  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/16/26 09/16/26          200452750427    N
+   2 55002861767 - RTE 47                   53.01  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/16/26 09/16/26          200452750426    N
+   3 55002879181 - RTE 47 & 5TH AVE         45.87  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/16/26 09/16/26          200822621389    N
+   4 55002878381 - RTE 47                   10.54  6-01-31-430-430-475       B ELECTRICITY COSTS                        R       09/16/26 09/16/26          200822621388    N
+                                           162.43 
+ 
+                      Vendor Total:     22,331.70 
+ 
+A0204     A.C. SCHULTES, INC.                                                                                                                                               
+ 26-01697 08/18/26 IRRIGATION WELL PUMP REPAIRS              
+   1 IRRIGATION WELL PUMP REPAIRS        9,463.00  6-01-23-310-310-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       08/18/26 09/11/26          308086          N
+ 
+                      Vendor Total:      9,463.00 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 2    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+A0255     A & C SEPTIC SERVICES                                                                                                                                             
+ 26-01914 09/15/26 GRASSY SOUNDS TOILET RENTAL               
+   1 GRASSY SOUNDS TOILET RENTAL           240.00  6-01-23-310-310-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/15/26 09/16/26          33261           N
+ 
+                      Vendor Total:        240.00 
+ 
+A0845     ABEL'S CLEANING AGENCY, LLC                                                                                                                                       
+ 26-00080 01/21/26 CLEANING SERVICES - 2026                 B
+  10 CLEANING SERVICES - SEPT 2026       3,959.17  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       08/20/26 09/11/26          4094            N
+ 
+                      Vendor Total:      3,959.17 
+ 
+ALLEG005  ALLEGRA MARKETING, PRINT& MAIL                                                                                                                                    
+ 26-01860 09/09/26 PD ENVELOPES                              
+   1 PD ENVELOPES                          590.00  6-01-25-240-240-223       B PRINTING AND BINDING                     R       09/09/26 09/17/26          94258           N
+ 
+                      Vendor Total:        590.00 
+ 
+AMAZO005  AMAZON BUSINESS                                                                                                                                                   
+ 26-01088 06/02/26 FOAMING HAND SOAP                         
+   1 FOAMING HAND SOAP/SANITIZER           220.27  6-01-23-310-310-235       B JANITORIAL, LAUNDRY & HOUSEHOLD SUP      R       06/02/26 09/18/26          1P1W1DKDM7YK    N
+ 
+ 26-01323 06/23/26 OFFICE SUPPLIES/TV                        
+   1 CARD STOCK                             10.79  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       06/23/26 09/18/26          16YNHXWHDLVK    N
+   2 55 TV                                 249.99  6-01-25-240-240-237       B ELECTRONIC & COMMUNICATION SUPPLIES      R       06/23/26 09/18/26          1631XKVTRH7N    N
+   3 USB FOR PATROL CARS                   104.40  6-01-25-240-240-237       B ELECTRONIC & COMMUNICATION SUPPLIES      R       06/23/26 09/18/26          16YNHXWHDLVK    N
+   4 TV MOUNT                               21.99  6-01-25-240-240-237       B ELECTRONIC & COMMUNICATION SUPPLIES      R       06/23/26 09/18/26          16YNHXWHDLVK    N
+                                           387.17 
+ 
+ 26-01503 07/21/26 WATER & FIRST AID SUPPLIES                
+   1 PALLET OF BOTTLED WATER               383.49  6-01-26-290-291-258       B OTHER EQUIPMENT AND SUPPLIES             R       07/21/26 09/11/26          1FY3KCWFF6VR    N
+   2 DISINFECTING WIPES                     12.03  6-01-26-290-291-258       B OTHER EQUIPMENT AND SUPPLIES             R       07/21/26 09/11/26          1WLN9YRX94QM    N
+   3 FIRST AID SUPPLIES                     38.37  6-01-26-290-291-258       B OTHER EQUIPMENT AND SUPPLIES             R       07/21/26 09/11/26          1WLN9YRX94QM    N
+                                           433.89 
+ 
+ 26-01602 07/31/26 Ink, Boxed Birthday Cards                 
+   1 BIRTHDAY CARDS, INK                   185.26  6-01-28-370-371-236       B OFFICE SUPPLIES                          R       07/31/26 09/11/26          1QG3-LQLF-M7DC  N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 3    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+AMAZO005  AMAZON BUSINESS                   Continued                                                                                                                       
+ 26-01602 07/31/26 Ink, Boxed Birthday Cards      Continued
+   2 BLACK INK                              70.18  6-01-28-370-371-236       B OFFICE SUPPLIES                          R       09/09/26 09/11/26          1VKL-TJKH-1GJR  N
+                                           255.44 
+ 
+ 26-01663 08/12/26 OFFICE SUPPLIES                           
+   1 OFFICE SUPPLIES                       361.31  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       08/12/26 09/15/26          17X3CCX93WJ9    N
+   2 TECH SUPPLY FOR SIGN BOARD            249.99  6-01-25-240-240-237       B ELECTRONIC & COMMUNICATION SUPPLIES      R       08/12/26 09/15/26          17X3CCX93WJ9    N
+   3 NOTE PADS                               8.99  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       08/12/26 09/15/26          17X3CCX93WJ9    N
+                                           620.29 
+ 
+ 26-01735 08/19/26 END OF SUMMER SOCIAL                      
+   1 END OF SUMMER SOCIAL                  428.56  T-28-56-880-000-007       B SUMMER CONCERTS-OCKIE WISTING            R       08/19/26 09/18/26          1P1R3NMWTRVQ    N
+   2 END OF SUMMER SOCIAL                  148.76  T-28-56-880-000-007       B SUMMER CONCERTS-OCKIE WISTING            R       09/17/26 09/18/26          1FYHLQPQ13YG    N
+   3 END OF SUMMER SOCIAL                  258.95  T-28-56-880-000-007       B SUMMER CONCERTS-OCKIE WISTING            R       09/17/26 09/18/26          174W4JGPTY41    N
+                                           836.27 
+ 
+ 26-01783 08/27/26 FUEL LINE                                 
+   1 FUEL LINE CK VALVE FITTING            147.68  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       08/27/26 09/11/26          19TVHDL1L9V3    N
+ 
+ 26-01785 08/27/26 tech supplies                             
+   1 TECH SUPPLIES RECORD COMPUTERS        397.06  6-01-25-240-240-237       B ELECTRONIC & COMMUNICATION SUPPLIES      R       08/27/26 09/16/26          11Y7Q963CNW1    N
+ 
+ 26-01787 08/27/26 CHAIR/WEB CAM                             
+   1 OFFIC CHAIR CODE ENF                  159.99  6-01-22-195-195-285       B MISCELLANEOUS                            R       08/27/26 09/11/26          1G6MRMPH47R1    N
+   2 WEBCAM                                 59.99  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       08/27/26 09/11/26          1G6MRMPH47R1    N
+                                           219.98 
+ 
+ 26-01789 08/27/26 FRONT BRAKE PADS FOR PW                   
+   1 FRONT BRAKE PADS FOR PW                13.86  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       08/27/26 09/11/26          197KNNTW3KW7    N
+ 
+ 26-01792 08/27/26 FIRST AID SUPPLIES & TAPE                 
+   1 FIRST AID SUPPLIES & TAPE              58.22  6-01-26-290-291-258       B OTHER EQUIPMENT AND SUPPLIES             R       08/27/26 09/11/26          1QG3LQLF91PH    N
+ 
+ 26-01824 09/01/26 08/26/2026 TOWN HALL SUPPLIES             
+   1 08/26/2026 TOWN HALL SUPPLIES         266.49  6-01-23-310-310-235       B JANITORIAL, LAUNDRY & HOUSEHOLD SUP      R       09/01/26 09/18/26          1LJQ1CFRNW11    N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 4    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+AMAZO005  AMAZON BUSINESS                   Continued                                                                                                                       
+ 26-01824 09/01/26 08/26/2026 TOWN HALL SUPPLIES  Continued
+   2 08/26/2026 TOWN HALL SUPPLIES       1,608.63  6-01-23-310-310-235       B JANITORIAL, LAUNDRY & HOUSEHOLD SUP      R       09/17/26 09/18/26          139FKLQKM3GP    N
+                                         1,875.12 
+ 
+ 26-01850 09/04/26 TRIMMER HEADS & GLOVES                    
+   1 TRIMMER HEADS & GLOVES                 34.19  6-01-26-290-291-238       B GENERAL HARDWARE AND MINOR TOOLS         R       09/04/26 09/17/26          1WKD93JRXW4R    N
+   3 TRIMMER HEADS & GLOVES                221.16  6-01-26-290-291-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/17/26 09/17/26          1WKD93JRXW4R    N
+   4 SHIPPING/HANDLING                       6.99  6-01-26-290-291-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/17/26 09/17/26          1WKD93JRXW4R    N
+                                           262.34 
+ 
+ 26-01887 09/11/26 LABEL MAKER/REFILLS                       
+   1 LABLE MAKER                           221.60  6-01-22-195-195-285       B MISCELLANEOUS                            R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   2 LABEL REFILLS                          39.34  6-01-22-195-195-285       B MISCELLANEOUS                            R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+                                           260.94 
+ 
+ 26-01888 09/11/26 POLICE DEPT SUPPLIES                      
+   1 DESK CAL REFILL                         8.50  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   2 DAYMINDER                             106.38  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   3 MED DESK CAL 3PK                       14.84  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   4 LARGE DESK CAL 3PK                     93.10  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   5 TN850                                  39.99  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   6 DR730                                  33.24  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   7 TABLET CASE                            23.99  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   8 FILE FOLDERS                           28.97  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+   9 AAA BATTERIES 20                       12.19  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+  10 WHITE CATALOG ENVELOPES                24.99  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/16/26          1YF6K6R4VKYD    N
+                                           386.19 
+ 
+                      Vendor Total:      6,374.72 
+ 
+AMERI020  AMERIFLEX                                                                                                                                                         
+ 26-01874 09/10/26 AMF9TOOMI HRA FEE - SEPT 2026             
+   1 AMF9TOOMI-HRA ADMIN FEE SEP 26      1,262.25  6-01-23-220-220-411       B GROUP INSURANCE PREMIUMS                 R       09/10/26 09/11/26          INV1029278      N
+ 
+                      Vendor Total:      1,262.25 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 5    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+ANDRE005  ANDRE PROPERTIES                                                                                                                                                  
+ 26-01922 09/15/26 SEWER ESCROW RELEASE                      
+   1 SEWER ESCROW APP#SEWR310-88         1,000.05  T-19-00-891-000-011       B ZONING FEES PAYABLE                      R       09/15/26 09/15/26                          N
+ 
+                      Vendor Total:      1,000.05 
+ 
+ARENB015  ARENBERG HOMES LLC                                                                                                                                                
+ 26-01920 09/15/26 SEWER ESCROW RELEASE                      
+   1 ESCROW RELEASE APP#SEWR310-92       1,000.05  T-19-00-891-000-011       B ZONING FEES PAYABLE                      R       09/15/26 09/15/26                          N
+ 
+                      Vendor Total:      1,000.05 
+ 
+ASHLE005  ASHLEY MATHERS                                                                                                                                                    
+ 26-01900 09/15/26 ART CAMP VENDOR                           
+   1 Art Camp Guest                        525.00  T-28-56-887-001-511       B ARTS PROGRAM                             R       09/15/26 09/15/26          2026-02         N
+ 
+                      Vendor Total:        525.00 
+ 
+ATLAN055  ATLANTICARE REG. MEDICAL CTR.                                                                                                                                     
+ 26-00503 03/12/26 EMS SERVICES 2026                        B
+   9 EMS SERVICES - SEPTEMBER 2026      14,500.00  6-01-25-262-262-220       B CONTRACTUAL SERVICES                     R       08/19/26 09/11/26          MT-092026       N
+ 
+                      Vendor Total:     14,500.00 
+ 
+AXONE005  AXON ENTERPRISE, INC.                                                                                                                                             
+ 26-01858 09/09/26 Axon Drone Software                       
+   1 Axon Drone Software                 7,087.35  5-01-25-240-240-220       B CONTRACTUAL SERVICES                     R       09/09/26 09/11/26          INUS288886      N
+ 
+ 26-01859 09/09/26 Axon Drone Software                       
+   1 Axon Drone Software                 7,087.35  5-01-25-240-240-220       B CONTRACTUAL SERVICES                     R       09/09/26 09/11/26          INUS387235      N
+ 
+                      Vendor Total:     14,174.70 
+ 
+B0678     THE BELASCO LAW FIRM, LLC                                                                                                                                         
+ 26-00233 02/05/26 ZONING BOARD SOLICITOR - 2026            B
+  11 ZONING BOARD GENERAL- AUG 2026        982.00  6-01-21-185-185-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       08/20/26 09/15/26          1499            N
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 6    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+B0678     THE BELASCO LAW FIRM, LLC         Continued                                                                                                                       
+ 26-00234 02/05/26 PLANNING BOARD SOLICITOR- 2026           B
+   9 PLANNING BOARD GEN - AUG 2026         950.00  6-01-21-180-180-228       B OTHER PROF. CONSULT & SPECIAL SVCS       R       08/20/26 09/15/26          1494            N
+ 
+                      Vendor Total:      1,932.00 
+ 
+BENSP005  BEN'S PROFESSIONAL SVC. LLC                                                                                                                                       
+ 26-01904 09/15/26 08/31/2026 RIO GRANDE DOG PARK            
+   1 08/31/2026 RIO GRANDE DOG PARK        635.00  6-01-23-310-310-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/15/26 09/16/26          38645           N
+ 
+                      Vendor Total:        635.00 
+ 
+BIBBKINV  BIB-BACKGROUND INVEST BUREAU                                                                                                                                      
+ 26-01926 09/15/26 AEGIS 250 - 2026 THROUGH 2027             
+   1 AEGIS 250 ANNUAL FEE                  168.00  6-01-20-105-105-220       B CONTRACTUAL SERVICES                     R       09/15/26 09/16/26          INV-105521      N
+ 
+                      Vendor Total:        168.00 
+ 
+C0009     CAPE MAY COUNTY MUA                                                                                                                                               
+ 26-01851 09/04/26 AUGUST 2026 DUMPING FEES                  
+   1 DUMPING FEES AUG 2026 SW000016     53,915.88  6-01-32-465-465-373       B SANITARY LANDFILL - CONTRACT             R       09/04/26 09/11/26          31333           N
+   2 2ND QTR 2026 HCB CREDIT            31,407.06- 6-01-32-465-465-373       B SANITARY LANDFILL - CONTRACT             R       09/15/26 09/15/26          31333           N
+                                        22,508.82 
+ 
+                      Vendor Total:     22,508.82 
+ 
+C0016     CAPE MAY COUNTY TREASURER                                                                                                                                         
+ 26-01962 09/18/26 MAGNOLIA DRIVE INITIAL FUNDING            
+   1 MAGNOLIA DRIVE INITIAL FUNDING    225,000.00  G-06-10-G22-501-022       B FY2022 NJDOT - MAGNOLIA AVENUE           R       09/18/26 09/18/26          MAGNOLIA26-003  N
+ 
+                      Vendor Total:    225,000.00 
+ 
+C0089     CHERYL CREWS                                                                                                                                                      
+ 26-01957 09/18/26 8 Tai Chi classes/September'26            
+   1 8 Tai Chi classes/September'26        360.00  6-01-28-370-371-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/18/26 09/18/26                          N
+ 
+                      Vendor Total:        360.00 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 7    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+C0436     CIT                                                                                                                                                               
+ 26-01928 09/15/26 CONSTRUC/ZONING COPIER- SEP 26            
+   1 900-0336251-000 S/N3102R270506         94.50  6-01-22-195-196-220       B CONTRACTUAL SERVICES                     R       09/15/26 09/15/26          49779216        N
+   2 900-0336251-000 S/N3102R270506         94.50  6-01-21-185-185-220       B CONTRACTUAL SERVICES                     R       09/15/26 09/15/26          49779216        N
+                                           189.00 
+ 
+                      Vendor Total:        189.00 
+ 
+C0461     CASHMERE, CATHY                                                                                                                                                   
+ 26-01955 09/18/26 3 Toning Classes/September'26             
+   1 3 Toning Classes/September'26         135.00  6-01-28-370-371-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/18/26 09/18/26                          N
+ 
+                      Vendor Total:        135.00 
+ 
+C0601     CAPE MINING & RECYCLING, LLC                                                                                                                                      
+ 26-01910 09/15/26 08/14/2026 & 08/20/2026                   
+   1 08/24/2026 STUMPS/TREE PARTS          643.68  6-01-26-290-291-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/15/26 09/16/26          64325           N
+   2 08/20/2026 STUMPS/TREE PARTS          444.82  6-01-26-290-291-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/15/26 09/16/26          64419           N
+                                         1,088.50 
+ 
+                      Vendor Total:      1,088.50 
+ 
+CAPEM040  CAPE MAY CAR WASH LLC                                                                                                                                             
+ 26-01881 09/11/26 August 2026 Car Washes                    
+   1 August 2026 Car Washes                264.00  6-01-25-240-240-225       B MAINTENANCE OF MOTOR VEHICLES            R       09/11/26 09/11/26          AUGUST 2026     N
+ 
+                      Vendor Total:        264.00 
+ 
+CITYO030  CITY OF NORTH WILDWOOD                                                                                                                                            
+ 26-00034 01/15/26 CONSTRUCTION OFFICIAL - 2026             B
+  10 CONSTRUCTION OFFICIAL - SEP 26      6,584.92  6-01-22-195-196-300       B CONSTRUCTION - OE - CONTRACTUAL          R       08/19/26 09/11/26          SEPTEMBER 2026  N
+ 
+                      Vendor Total:      6,584.92 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 8    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+CL085     STATE OF NEW JERSEY                                                                                                                                               
+ 26-01873 09/10/26 DOG LIC FEES OWED TO STATE AUG            
+   1 DOG LIC FEES OWED TO STATE AUG         43.80  T-12-56-883-000-011       B RESERVE FOR DOG TRUST                    R       09/10/26 09/15/26          AUG 2026 MD TWP N
+ 
+                      Vendor Total:         43.80 
+ 
+COCHR005  COCHRAN, NELSON C III                                                                                                                                             
+ 26-01948 09/17/26 REFUND OF TAXES - ACCT #1482              
+   1 REFUND OF TAXES B51 L6 #1482        1,497.53  6-01-55-001-000-013       B TAX REFUNDS                              R       09/17/26 09/17/26                          N
+ 
+                      Vendor Total:      1,497.53 
+ 
+CREEK005  CREEKVIEW DEVELOPMENT CO LLC                                                                                                                                      
+ 26-01921 09/15/26 SEWER ESCROW RELEASE                      
+   1 SEWER ESCROW APP#SEWR310-89           902.24  T-19-00-891-000-011       B ZONING FEES PAYABLE                      R       09/15/26 09/15/26                          N
+ 
+                      Vendor Total:        902.24 
+ 
+CTSLA005  LANGUAGE LINK                                                                                                                                                     
+ 26-01875 09/10/26 INTERPRETING SERVICE AUG 2026             
+   1 ACCT. 26035 - AUG INTERPRETER         131.57  6-01-43-490-490-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/10/26 09/16/26          341192          N
+ 
+                      Vendor Total:        131.57 
+ 
+D0075     DONEGAN, DENNIS                                                                                                                                                   
+ 26-01954 09/18/26 3 Computerclass/September'26              
+   1 3 Computerclass/September'26          135.00  6-01-28-370-371-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/18/26 09/18/26                          N
+ 
+                      Vendor Total:        135.00 
+ 
+DEBLA005  DEBLASIO & ASSOCIATES, PC                                                                                                                                         
+ 26-00248 02/10/26 SEWER GENERAL ENGINEERING 2026           B
+   9 SEWER GENERAL ENGINEER- AUG 26        970.00  6-07-55-502-502-228       B OTHER PROF. CONSULT & SPECIAL SVCS       R       08/18/26 09/15/26          G003-8          N
+ 
+ 26-00317 02/12/26 FY2026 CLEAN WATER APPLICATION           B
+   7 FY2026 CLEAN WATER ENG &DESIGN        750.00  C-08-00-223-000-001       B VARIOUS SEWER UTILITY IMPROVEMENTS       R       02/12/26 09/15/26          C011-6          N
+ 
+                      Vendor Total:      1,720.00 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 9    
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+DKCCO005  DKC CONTRACTORS, LLC                                                                                                                                              
+ 26-01895 09/11/26 REPAIRS/CLEANING OF ALL COURTS            
+   1 REPAIRS/CLEANING OF ALL COURTS      2,000.00  6-01-28-370-370-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/11/26 09/11/26          31000000402     N
+ 
+                      Vendor Total:      2,000.00 
+ 
+DOUGLASS  DOUGLASS LANDSCAPING SERVICES                                                                                                                                     
+ 26-01868 09/09/26 LANDSCAPING SERVICES- AUG 26              
+   1 LANDSCAPING PYMT - AUG 2026        21,026.00  6-01-23-310-310-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/09/26 09/15/26          35754           N
+ 
+                      Vendor Total:     21,026.00 
+ 
+E0007     VECTOR SECURITY, INC.                                                                                                                                             
+ 26-01906 09/15/26 08/22/2026 INTERCOM SERVICE               
+   1 08/22/2026 INTERCOM SERVICE            77.95  6-01-26-290-291-256       B FIRE AND OTHER SAFETY EQUIPMENT          R       09/15/26 09/16/26          78370695        N
+ 
+                      Vendor Total:         77.95 
+ 
+F0107     FBI NATIONAL ACADEMY ASSOC-NJ                                                                                                                                     
+ 26-01879 09/11/26 October AC Conference 2026                
+   1 FBINAA TRAINING CONFERENCE          2,710.00  6-01-25-240-240-241       B CONFERENCES AND MEETINGS                 R       09/11/26 09/11/26          26-074          N
+ 
+                      Vendor Total:      2,710.00 
+ 
+FIELD005  FIELD LINING AND PAINTING                                                                                                                                         
+ 26-01953 09/18/26 Lining of Soccer Fields -2026             
+   1 Lining of Soccer Fields -2026         622.50  T-28-56-887-001-226       B SOCCER                                   R       09/18/26 09/18/26          91423502        N
+ 
+                      Vendor Total:        622.50 
+ 
+G0008     TK ELEVATOR CORPORATION                                                                                                                                           
+ 26-01918 09/15/26 09/01/2026 MAINTENANCE INVOICE            
+   1 09/01/2026 MAINTENANCE INVOICE        416.34  6-01-23-310-310-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/15/26 09/16/26          3009774939      N
+   2 09/01/2026 MAINTENANCE INVOICE        100.00  6-01-23-310-310-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/15/26 09/16/26          4800142990      N
+                                           516.34 
+ 
+                      Vendor Total:        516.34 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 10   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+G0020     GENTILINI FORD, INC                                                                                                                                               
+ 26-01909 09/15/26 08/11/2026 - 08/28/2026                   
+   1 08/11/2026 PD PARTS                    67.10  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          69332           N
+   2 08/12/2026 PD REPAIR PARTS            445.70  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          69319           N
+   3 08/19/2026 PD REPAIT PARTS            579.28  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          69786           N
+   4 08/24/2026 PD REPAIR PARTS             35.38  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          69986           N
+   5 08/27/2026 PW REPAIR PARTS            374.51  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          70148           N
+   6 08/28/2026 PD REPAIR PARTS             64.90  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          70242           N
+                                         1,566.87 
+ 
+                      Vendor Total:      1,566.87 
+ 
+GARDE005  NATIONAL HIGHWAY PRODUCTS, INC                                                                                                                                    
+ 26-01810 09/01/26 25 MPH & RAILROAD AVE SIGN                
+   1 25 MPH & RAILROAD AVE SIGN            634.59  6-01-26-290-291-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/01/26 09/17/26          PS-INV135150    N
+ 
+                      Vendor Total:        634.59 
+ 
+H0002     HA DEHART & SON                                                                                                                                                   
+ 26-01827 09/01/26 08/26/2026 SW8 JET-VAC PARTS              
+   1 08/26/2026 SW8 JET-VAC PARTS          212.85  6-01-26-315-315-226       B MAINTENANCE OF OTHER EQUIP. (NON-AUTO)   R       09/01/26 09/17/26          X101043707:01   N
+   2 08/26/2026 SW8 JET-VAC PARTS        4,410.39  6-01-26-315-315-226       B MAINTENANCE OF OTHER EQUIP. (NON-AUTO)   R       09/17/26 09/17/26          X101043707:02   N
+                                         4,623.24 
+ 
+                      Vendor Total:      4,623.24 
+ 
+H0078     HOME DEPOT CREDIT SERVICES*                                                                                                                                       
+ 26-01886 09/11/26 Key Lockbox                               
+   1 Key Lockbox                            29.46  6-01-25-240-240-236       B OFFICE SUPPLIES                          R       09/11/26 09/15/26          0514538         N
+ 
+ 26-01911 09/15/26 08/19/2026 - 09/02/2026                   
+   1 08/19/2026 SCREWS                      19.94  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          5020909         N
+   2 08/12/2026 GUTTER SCOOP                 7.96  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          2020007         N
+   3 08/25/2026 TOILET SEAT                 29.98  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          9270079         N
+   4 08/27/2026 PLYWOOD                    436.38  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          7021961         N
+   5 08/28/2026 YELLOW PAINT                19.26  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          6270139         N
+   6 08/31/2026 FOAM CORE PIPE              88.65  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3281741         N
+   7 08/31/2026 GAS SHUT OFF VALVE          40.73  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3281725         N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 11   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+H0078     HOME DEPOT CREDIT SERVICES*       Continued                                                                                                                       
+ 26-01911 09/15/26 08/19/2026 - 09/02/2026        Continued
+   8 08/31/2026 ANCHOR BOLTS               107.70  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3281716         N
+   9 09/01/2026 PVC PIPE                   121.26  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          2022589         N
+  10 09/02/2026 PVC PIPE                   269.61  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          1281791         N
+  11 09/03/2026 CAULK                      145.32  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          0281833         N
+  12 09/02/2026 PVC APEX PARTS              62.71  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          1281811         N
+  13 09/04/2026 PIPE CUTTER                 23.43  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          9281873         N
+                                         1,372.93 
+ 
+ 26-01916 09/15/26 03/23/2026 - 07/20/2026                   
+   1 TILE FLOOR ADHESIVE                   304.20  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          0901365         N
+   2 CEILING TILE                          103.86  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          3903552         N
+   3 MISS. ITEMS FOR EMS                   386.00  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          3903556         N
+   4 KNEELING PAD & ELECTRICAL TAPE         90.21  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          3903617         N
+   5 FLOOR ADHESIVE REMOVER                125.68  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          4272109         N
+   6 SPRAY FOAM SEALANT                     34.66  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          5021727         N
+   7 DOUBLE BEVEL MITER                    551.22  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          5281223         N
+   8 POLYESTER KNIT TRIM                    24.91  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          6010865         N
+   9 TILE FLOOR ADHESIVE                   151.88  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          6164775         N
+  10 HITCHING RING                         333.92  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       09/15/26 09/16/26          6901593         N
+                                         2,106.54 
+ 
+ 26-01917 09/15/26 SUPPLIES                                  
+   1 WIRE ROPE                              23.96  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3522251         N
+   2 TURNBUCKLE ZINC                        10.52  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3522251         N
+   3 SCREW EYE ZINC                          6.08  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3522251         N
+   4 FERRULE & STOP SET                     11.91  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3522251         N
+   5 CLAMP SET 3/16 ZINC 4 PK                4.71  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          3522251         N
+                                            57.18 
+ 
+                      Vendor Total:      3,566.11 
+ 
+H0750     HEALTH INSURANCE SOLUTIONS INC                                                                                                                                    
+ 26-01927 09/15/26 RETIREE HEALTH COVERAGE OCT 26            
+   1 ACCT 06431 HEALTH COVERAGE OCT     56,544.30  6-01-23-220-220-411       B GROUP INSURANCE PREMIUMS                 R       09/15/26 09/16/26          10/1/2026       N
+ 
+                      Vendor Total:     56,544.30 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 12   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+K0095     KDI                                                                                                                                                               
+ 26-01876 09/10/26 ADMIN COPIER OVERAGES MAY-AUG             
+   1 OVERAGES-68291 ACC#DE5935             326.28  6-01-20-100-100-223       B PRINTING AND BINDING                     R       09/10/26 09/11/26          1528429         N
+ 
+                      Vendor Total:        326.28 
+ 
+L0005     LAWSON PRODUCTS INC                                                                                                                                               
+ 26-01811 09/01/26 08/20/2026 PW SHOP SUPPLIES               
+   1 08/20/2026 PW SHOP SUPPLIES           563.61  6-01-26-315-315-225       B ROUTINE MAINTENANCE/STOCK PARTS & FLUIDS R       09/01/26 09/11/26          9313766417      N
+ 
+                      Vendor Total:        563.61 
+ 
+L0009     LOWER TOWNSHIP MUNICIPAL                                                                                                                                          
+ 26-01890 09/11/26 Q4 2026 SEWERAGE BILL 5-0, 5-1            
+   1 QTR 4 2026 SEWERAGE BILL  #5-0     60,614.40  6-07-55-502-504-351       B MUA USER CHARGES                         R       09/11/26 09/11/26          5-0 QTR 4       N
+   2 QTR 4 2026 SEWERAGE BILL  #5-1     17,715.08  6-07-55-502-504-351       B MUA USER CHARGES                         R       09/11/26 09/11/26          5-1 QTR 4       N
+                                        78,329.48 
+ 
+                      Vendor Total:     78,329.48 
+ 
+LOWER010  LOWER TOWNSHIP                                                                                                                                                    
+ 26-01896 09/11/26 SHARED MUNIC COURT AUGUST 2026            
+   1 MUNICI COURT ADMIN - AUGUST 26     11,810.00  6-01-43-490-490-220       B CONTRACTUAL SERVICES                     R       09/11/26 09/17/26          2026-MTCA-3     N
+ 
+                      Vendor Total:     11,810.00 
+ 
+M0006     MGL PRINTING SOLUTIONS                                                                                                                                            
+ 26-01898 09/15/26 SEWER BILLS,TAX CERTS,PD5'S               
+   1 SEWER BILLS,TAX CERTS,PD5'S         1,931.00  6-01-20-145-145-223       B PRINTING AND BINDING                     R       09/15/26 09/16/26          226850          N
+ 
+                      Vendor Total:      1,931.00 
+ 
+M0018     MIDDLE TOWNSHIP SEWER UTILITY                                                                                                                                     
+ 26-01889 09/11/26 4TH QUARTER SEWER UTILITY 2026            
+   1 33 MECHANIC ST B238 L3 - QTR 4        575.00  6-01-31-445-445-475       B WATER                                    R       09/11/26 09/11/26          238/3 QTR 4     N
+   2 10 S BOYD ST B238 L2 - QTR 4          190.00  6-01-31-445-445-475       B WATER                                    R       09/11/26 09/11/26          238/2 QTR 4     N
+   3 400 MECHANIC B 56.01 L49 - Q4         490.00  6-01-31-445-445-475       B WATER                                    R       09/11/26 09/11/26          56.01/49 QTR 4  N
+   4 23 ROMNEY PL B 230 L2 - Q4            190.00  6-01-31-445-445-475       B WATER                                    R       09/11/26 09/11/26          230/2 QTR 4     N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 13   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+M0018     MIDDLE TOWNSHIP SEWER UTILITY     Continued                                                                                                                       
+ 26-01889 09/11/26 4TH QUARTER SEWER UTILITY 2026 Continued
+   5 207 W MAIN ST B 936 L 8 - Q4          190.00  6-01-31-445-445-475       B WATER                                    R       09/11/26 09/11/26          936/8 QTR 4     N
+   6 100 E MAIN ST B 1024 L 9 - Q4         217.50  6-01-31-445-445-475       B WATER                                    R       09/11/26 09/11/26          1024/9 QTR 4    N
+                                         1,852.50 
+ 
+                      Vendor Total:      1,852.50 
+ 
+M0019     MIDDLE TOWNSHIP FIRE DIST #1                                                                                                                                      
+ 26-00790 04/23/26 FIRE DISTRICT #1 2026 TAXATION           B
+   4 Q3 2026 FIRE DIST #1 TAXATION     382,586.25  6-01-55-001-000-023       B FIRE DISTRICT #1                         R       04/23/26 09/18/26          Q3 2026 FD #1   N
+ 
+                      Vendor Total:    382,586.25 
+ 
+M0020     MIDDLE TOWNSHIP FIRE DIST #2                                                                                                                                      
+ 26-00791 04/23/26 FIRE DISTRICT #2 2026 TAXATION           B
+   5 Q3 2026 FIRE DIST #2 TAXATION     224,181.73  6-01-55-001-000-025       B FIRE DISTRICT #2                         R       04/23/26 09/18/26          Q3 2026 FD #2   N
+ 
+                      Vendor Total:    224,181.73 
+ 
+M0021     MIDDLE TOWNSHIP FIRE DIST #3                                                                                                                                      
+ 26-00792 04/23/26 FIRE DISTRICT #3 2026 TAXATION           B
+   4 Q3 2026 FIRE DIST #3 TAXATION     152,613.75  6-01-55-001-000-027       B FIRE DISTRICT #3                         R       04/23/26 09/18/26          Q3 2026 FD #3   N
+ 
+                      Vendor Total:    152,613.75 
+ 
+M0022     MIDDLE TOWNSHIP FIRE DIST #4                                                                                                                                      
+ 26-00793 04/23/26 FIRE DISTRICT #4 2026 TAXATION           B
+   4 Q3 2026 FIRE DIST #4 TAXATION      72,543.00  6-01-55-001-000-029       B FIRE DISTRICT #4                         R       04/23/26 09/18/26          Q3 2026 FD #4   N
+ 
+                      Vendor Total:     72,543.00 
+ 
+M0275     MAACO AUTO PAINTING & BODY*                                                                                                                                       
+ 26-01696 08/18/26 Repaint Vehicle 20F                       
+   1 Repaint Vehicle 20F                 1,599.85  6-01-25-240-240-225       B MAINTENANCE OF MOTOR VEHICLES            R       08/18/26 09/11/26          81224           N
+ 
+                      Vendor Total:      1,599.85 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 14   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+MALEYAND  MALEY GIVENS                                                                                                                                                      
+ 26-00152 01/27/26 REDEVELOPMENT COUNSEL - 2026             B
+  25 INDIAN TRAIL REDEVELOP AUG 26      15,412.76  6-01-20-155-156-249       B LEGAL PROFESSIONAL SERVICES              R       06/16/26 09/17/26          25910           N
+  26 RT 9 REDEVELOPMENT - AUG 2026       1,428.40  6-01-20-155-156-249       B LEGAL PROFESSIONAL SERVICES              R       06/16/26 09/17/26          25909           N
+                                        16,841.16 
+ 
+                      Vendor Total:     16,841.16 
+ 
+N0005     NJLM                                                                                                                                                              
+ 26-01819 09/01/26 NJLM CONFERENCE - A. WOODROW              
+   1 CONFERENCE REGISTRATION                75.00  6-01-21-185-185-242       B EDUCATION AND TRAINING                   R       09/01/26 09/15/26          1032410516      N
+ 
+ 26-01885 09/11/26 NJLM                                      
+   1 NJLM Reg                               75.00  6-01-20-130-131-241       B CONFERENCES AND MEETINGS                 R       09/11/26 09/15/26          1032417702      N
+ 
+ 26-01947 09/17/26 payroll training                          
+   1 payroll training                       75.00  6-01-20-105-105-242       B EDUCATION AND TRAINING                   R       09/17/26 09/17/26          26MNGMNTHLU0042 N
+ 
+                      Vendor Total:        225.00 
+ 
+N0106     NORTHEAST INDUSTRIAL & MARINE                                                                                                                                     
+ 26-01796 08/27/26 08/19/26 SHELLBAY PIER REPAIR             
+   1 08/19/26 SHELLBAY PIER REPAIR       1,299.43  6-01-23-310-310-224       B CLEANING AND MAINT OF BLDGS & GRNDS      R       08/27/26 09/11/26          18168           N
+ 
+                      Vendor Total:      1,299.43 
+ 
+N0123     NJ MOTOR VEHICLE COMMISSION                                                                                                                                       
+ 26-01944 09/17/26 21B DUPLICATE TITLE FEE                   
+   1 21B DUPLICATE TITLE FEE                60.00  6-01-26-315-315-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/17/26 09/17/26                          N
+ 
+                      Vendor Total:         60.00 
+ 
+NOVAK010  NOVAK, WILLIAM                                                                                                                                                    
+ 26-01923 09/15/26 ESCROW RELEASE                            
+   1 ESCROW REL. APP# 212314SUB          1,896.10  T-19-00-891-000-011       B ZONING FEES PAYABLE                      R       09/15/26 09/15/26                          N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 15   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+NOVAK010  NOVAK, WILLIAM                    Continued                                                                                                                       
+ 26-01923 09/15/26 ESCROW RELEASE                 Continued
+   2 ESCROW REL.  APP#212314               576.70  T-19-00-891-000-011       B ZONING FEES PAYABLE                      R       09/15/26 09/15/26                          N
+                                         2,472.80 
+ 
+                      Vendor Total:      2,472.80 
+ 
+O0154     ONE CALL CONCEPTS, INC.                                                                                                                                           
+ 26-01871 09/10/26 MONTHLY INVOICE                           
+   1 REGULAR LOCATE                        682.10  6-07-55-502-502-228       B OTHER PROF. CONSULT & SPECIAL SVCS       R       09/10/26 09/11/26          6085422         N
+   2 VOICE TICKET DELIVERY                  22.50  6-07-55-502-502-228       B OTHER PROF. CONSULT & SPECIAL SVCS       R       09/10/26 09/11/26          6085422         N
+                                           704.60 
+ 
+                      Vendor Total:        704.60 
+ 
+PITNE005  PITNEY BOWES BANK INC.                                                                                                                                            
+ 26-01854 09/08/26 POSTAGE METER FEES                        
+   1 POLICE PORTION                         71.99  6-01-25-240-240-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   2 COURT PORTION                          71.99  6-01-43-490-490-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   3 FINANCE PORTION                        71.99  6-01-20-130-130-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   4 HR PORTION                             71.99  6-01-20-105-105-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   5 TAX ASSESSOR PORTION                   71.99  6-01-20-150-150-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   6 CLERK PORTION                          71.99  6-01-20-120-120-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   7 ADMINISTRATION PORTION                 71.99  6-01-20-100-100-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   8 CONSTRUCTION PORTION                   71.99  6-01-22-195-196-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+   9 ZONING PORTION                         71.99  6-01-21-185-185-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+  10 DPW PORTION                            71.99  6-01-26-290-291-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+  11 SEWER PORTION                          71.98  6-07-55-502-502-222       B POSTAGE AND EXPRESS CHARGES              R       09/08/26 09/11/26          000909011433906 N
+                                           791.88 
+ 
+                      Vendor Total:        791.88 
+ 
+PITNE015  PITNEY BOWES BANK INC.                                                                                                                                            
+ 26-01946 09/17/26 POSTAGE METER REFILL TOWN HALL            
+   1 POLICE PORTION                        150.00  6-01-25-240-240-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+   2 COURT PORTION                          50.00  6-01-43-490-490-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+   3 FINANCE PORTION                       175.00  6-01-20-130-130-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+   4 TAX ASSESSOR PORTION                  125.00  6-01-20-150-150-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 16   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+PITNE015  PITNEY BOWES BANK INC.            Continued                                                                                                                       
+ 26-01946 09/17/26 POSTAGE METER REFILL TOWN HALL Continued
+   5 CLERK PORTION                         150.00  6-01-20-120-120-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+   6 ADMINISTRATION PORTION                110.00  6-01-20-100-100-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+   7 CONSTRUCTION PORTION                   90.00  6-01-22-195-196-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+   8 ZONING PORTION                         90.00  6-01-21-185-185-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+   9 DPW PORTION                            50.00  6-01-26-290-291-222       B POSTAGE AND EXPRESS CHARGES              R       09/17/26 09/17/26                          N
+  10 GRANTS PORTION                         10.00  6-01-20-130-131-248       B POSTAGE/PREPAID ENVELOPES                R       09/17/26 09/17/26                          N
+                                         1,000.00 
+ 
+                      Vendor Total:      1,000.00 
+ 
+PRIME010  PRIME DIGITAL MARKETING                                                                                                                                           
+ 26-01866 09/09/26 PUBLIC INFORMATION - JULY 2026            
+   1 PUBLIC INFORMATION - JULY 2026      3,625.00  6-01-20-100-100-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/09/26 09/15/26          1208            N
+ 
+                      Vendor Total:      3,625.00 
+ 
+PRIMEPOI  PRIMEPOINT LLC                                                                                                                                                    
+ 26-01865 09/09/26 PAYROLL PROCESSING AUGUST 2026            
+   1 PAYROLL AUG 26 FINANCE CHARGES        778.05  6-01-20-130-130-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/09/26 09/11/26          724117          N
+   2 PAYROLL AUGUST 2026 HR CHARGES        693.50  6-01-20-105-106-299       B TIMEKEEPING & HR SOFTWARE                R       09/09/26 09/11/26          724117          N
+   3 ADJUSTMENT PAYROLL 8.25.2026           71.80  6-01-20-130-130-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/09/26 09/11/26          724422          N
+                                         1,543.35 
+ 
+ 26-01941 09/16/26 PAYROLL PROCESSING SEPT 2026              
+   1 PAYROLL SEP 26 FINANCE CHARGES        825.80  6-01-20-130-130-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/16/26 09/16/26          727657          N
+   2 PAYROLL SEPT 2026 HR CHARGES          693.00  6-01-20-105-106-299       B TIMEKEEPING & HR SOFTWARE                R       09/16/26 09/16/26          727657          N
+                                         1,518.80 
+ 
+                      Vendor Total:      3,062.15 
+ 
+R0732     REIT LUBRICANTS CO.                                                                                                                                               
+ 26-01816 09/01/26 08/20/2026 15W40 BULK OIL                 
+   1 08/20/2026 15W40 BULK OIL           1,703.00  6-01-31-460-460-475       B GASOLINE COSTS                           R       09/01/26 09/17/26          1399880         N
+ 
+                      Vendor Total:      1,703.00 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 17   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+RICHA005  RICHARD LAUGHLIN                                                                                                                                                  
+ 26-01901 09/15/26 CLOTHING REIMBURSEMENT                    
+   1 GE BOOT JEAN                           19.98  6-07-55-502-502-232       B CLOTHING AND UNIFORMS                    R       09/15/26 09/16/26                          N
+   2 HIKE JEAN                              49.96  6-07-55-502-502-232       B CLOTHING AND UNIFORMS                    R       09/15/26 09/16/26                          N
+   3 OZ CARGOPANT                           25.00  6-07-55-502-502-232       B CLOTHING AND UNIFORMS                    R       09/15/26 09/16/26                          N
+                                            94.94 
+ 
+                      Vendor Total:         94.94 
+ 
+S0006     SHORE VETERINARIAN ANIMAL                                                                                                                                         
+ 26-01863 09/09/26 ANIMAL CONTROL SERVICE SEPT               
+   1 ANIMAL CONTROL SERVICES SEP 26      3,500.00  6-01-27-340-340-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/09/26 09/15/26          9/1/26 MT       N
+ 
+ 26-01864 09/09/26 ANIMAL CONTROL AUGUST MT COs              
+   1 ANIMAL CONTROL AUGUST MT COs          393.75  6-01-27-340-340-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/09/26 09/15/26          AUG COS MT      N
+ 
+                      Vendor Total:      3,893.75 
+ 
+S0040     SMELTZER & SONS FEED SUPPLY                                                                                                                                       
+ 26-01849 09/04/26 GROUND MAINTANCE FOR PUMP STAT            
+   1 PLAYGROUND MULCH                      360.00  6-07-55-502-502-224       B CLEANING AND MAINT OF BLDGS & GROUNDS    R       09/04/26 09/11/26          78648           N
+   2 3/4" TRAP ROCK                        231.96  6-07-55-502-502-224       B CLEANING AND MAINT OF BLDGS & GROUNDS    R       09/04/26 09/11/26          78648           N
+                                           591.96 
+ 
+                      Vendor Total:        591.96 
+ 
+S0107     SOUTH JERSEY FUEL                                                                                                                                                 
+ 26-01903 09/15/26 08/26/2026 ULS DIESEL                     
+   1 08/26/2026 ULS DIESEL               1,658.69  6-01-31-460-460-475       B GASOLINE COSTS                           R       09/15/26 09/16/26          732808          N
+ 
+                      Vendor Total:      1,658.69 
+ 
+S0416     SUPER, TRACEY                                                                                                                                                     
+ 26-01933 09/16/26 IACP Conference and Airfare               
+   1 IACP Conference and Airfare           990.80  6-01-25-240-240-241       B CONFERENCES AND MEETINGS                 R       09/16/26 09/17/26                          N
+ 
+                      Vendor Total:        990.80 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 18   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+S0431     S. HUGHES ELECTRIC COMPANY LLC                                                                                                                                    
+ 25-02766 12/19/25 LIGHTING IMPROV GOSHEN COMPLEX           B
+   5 LIGT IMPROV GOSHEN-PAY 4 FINAL     10,783.74  C-04-00-225-000-001       B ORD 1727-25 - BUILDINGS AND GROUNDS      R       12/19/25 09/18/26          PAYMENT #4      N
+ 
+                      Vendor Total:     10,783.74 
+ 
+S0525     STATE TOXICOLOGY LABORATORY                                                                                                                                       
+ 26-01882 09/11/26 2026 Drug Testing Invoices                
+   1 2026 Drug Testing Invoices          1,130.00  6-01-25-240-240-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/11/26 09/15/26          001767 - JAN 26 N
+   2 2026 Drug Testing Invoices            180.00  6-01-25-240-240-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/11/26 09/15/26          CL CODE 0050600 N
+                                         1,310.00 
+ 
+                      Vendor Total:      1,310.00 
+ 
+S0598     SURENIAN EDWARDS BUZAK & NOLAN                                                                                                                                    
+ 26-01869 09/09/26 PROFESSIONAL SERV - LITIGATION            
+   1 PROFESS SERV - LITIGATION JULY        288.00  T-27-57-894-000-011       B COAH EXPENSES                            R       09/09/26 09/15/26          JULY 2026       N
+ 
+                      Vendor Total:        288.00 
+ 
+SAFET005  SAFETY-KLEEN SYSTEMS INC.                                                                                                                                         
+ 26-01908 09/15/26 08/27/2026 WASHER SOLVENT                 
+   1 08/27/2026 WASHER SOLVENT             304.34  6-01-26-315-315-225       B ROUTINE MAINTENANCE/STOCK PARTS & FLUIDS R       09/15/26 09/16/26          100603388       N
+ 
+                      Vendor Total:        304.34 
+ 
+SCHUC005  SCHUCK, TERRI L                                                                                                                                                   
+ 26-01959 09/18/26 2 Craft classes/ September'26             
+   1 2 Craft classes/ September'26          90.00  6-01-28-370-371-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/18/26 09/18/26                          N
+ 
+                      Vendor Total:         90.00 
+ 
+SEASH005  SEASHORE ACE                                                                                                                                                      
+ 26-01912 09/15/26 08/21/2026 & 09/02/2026                   
+   1 08/21/2026 US FLAG                     38.69  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          290499/1        N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 19   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+SEASH005  SEASHORE ACE                      Continued                                                                                                                       
+ 26-01912 09/15/26 08/21/2026 & 09/02/2026        Continued
+   2 09/02/2026 BATTERIES                   54.86  6-01-23-310-310-258       B OTHER EQUIPMENT AND SUPPLIES             R       09/15/26 09/16/26          K91075/1        N
+                                            93.55 
+ 
+                      Vendor Total:         93.55 
+ 
+SEATO005  SEA TOW                                                                                                                                                           
+ 26-01963 09/18/26 SHELLBAY PIER-CAR RECOVERY                
+   1 SHELLBAY PIER-CAR RECOVERY          4,250.00  6-01-23-310-310-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/18/26 09/18/26          1329            N
+ 
+                      Vendor Total:      4,250.00 
+ 
+SERVP005  SERVPRO OF CM CUMBERLAND                                                                                                                                          
+ 26-01856 09/09/26 Processing Room and 21B clean             
+   1 Bio Clean Processing and 21B          500.00  6-01-25-240-240-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/09/26 09/11/26          5721            N
+ 
+                      Vendor Total:        500.00 
+ 
+SPADA005  SPADA, JANET M.                                                                                                                                                   
+ 26-01958 09/18/26 4 Zumba classes/ September'26             
+   1 4 Zumba classes/ September'26         180.00  6-01-28-370-371-228       B OTHER PROF. CONSULT  & SPECIAL SVCS      R       09/18/26 09/18/26                          N
+ 
+                      Vendor Total:        180.00 
+ 
+T0042     TRIAD ASSOCIATES, INC.                                                                                                                                            
+ 26-01929 09/16/26 AFFORDABLE HOUSING APRIL 26               
+   1 AFFORDABLE HOUSING APRIL 26           277.50  T-27-57-894-000-011       B COAH EXPENSES                            R       09/16/26 09/17/26          71633           N
+ 
+                      Vendor Total:        277.50 
+ 
+T0073     COMCAST                                                                                                                                                           
+ 26-01862 09/09/26 INTERNET/CABLE - SEPT 2026                
+   1 8499050100145099 - 31 MECH VID        156.38  6-01-31-450-450-475       B INTERNET                                 R       09/09/26 09/11/26          499050100145099 N
+ 
+ 26-01931 09/16/26 INTERNET/CABLE - SEPT 2026                
+   1 8499050100035878 - 400 MECH ST        194.89  6-01-31-450-450-475       B INTERNET                                 R       09/16/26 09/16/26          499050100035878 N
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 20   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+T0073     COMCAST                           Continued                                                                                                                       
+ 26-01931 09/16/26 INTERNET/CABLE - SEPT 2026     Continued
+   2 8499050100135371 - 23 ROMNEY 2        279.23  6-01-31-450-450-475       B INTERNET                                 R       09/16/26 09/16/26          499050100135371 N
+                                           474.12 
+ 
+                      Vendor Total:        630.50 
+ 
+T0173     THE GALLERY COLLECTION                                                                                                                                            
+ 26-01857 09/09/26 HOLIDAY CARDS                             
+   1 HOLIDAY CARDS                         325.26  6-01-25-240-240-223       B PRINTING AND BINDING                     R       09/09/26 09/16/26          INV001571263    N
+ 
+                      Vendor Total:        325.26 
+ 
+U0015     USA BLUE BOOK                                                                                                                                                     
+ 26-01711 08/18/26 EQUIPMENT                                 
+   1 #65089 1"X25' LEADER HOSE BLK         176.35  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       08/18/26 09/11/26          INV01138591     N
+   2 #60540 3"X3' TIGERTAIL W/ROPE          99.85  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       08/18/26 09/11/26          INV01138591     N
+   3 #89661 PARKER HOSE-1"X600'          3,879.95  6-07-55-502-502-258       B OTHER EQUIPMENT AND SUPPLIES             R       08/18/26 09/11/26          INV01143418     N
+                                         4,156.15 
+ 
+                      Vendor Total:      4,156.15 
+ 
+U0150     UNITED UNIFORMS                                                                                                                                                   
+ 26-01861 09/09/26 Rzotkiewicz Academy Uniforms              
+   1 Rzotkiewicz Acadmey Uniforms        1,048.98  6-01-25-240-240-232       B CLOTHING AND UNIFORMS                    R       09/09/26 09/11/26          13-1093369      N
+ 
+                      Vendor Total:      1,048.98 
+ 
+ULINE005  ULINE                                                                                                                                                             
+ 26-01628 08/04/26 20 DELINEATORS-GOSHEN REC CMPL            
+   1 20 DELINEATORS-GOSHEN REC CMPL        660.00  C-04-00-225-000-001       B ORD 1727-25 - BUILDINGS AND GROUNDS      R       08/04/26 09/11/26          211624873       N
+   2 SHIPPING                               54.76  C-04-00-225-000-001       B ORD 1727-25 - BUILDINGS AND GROUNDS      R       08/04/26 09/11/26          211624873       N
+                                           714.76 
+ 
+                      Vendor Total:        714.76 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 21   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+V0019     VAL-U AUTO PARTS                                                                                                                                                  
+ 26-01907 09/15/26 08/10/2026 CERULEAN GREASE                
+   1 08/10/2026 CERULEAN GREASE             62.10  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          567590          N
+ 
+                      Vendor Total:         62.10 
+ 
+V0054     GENUINE PARTS COMPANY                                                                                                                                             
+ 26-01905 09/15/26 08/25/2026 - 09/02/2026                   
+   1 08/25/2026 SENSOR                     186.60  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          408248          N
+   2 08/28/2026 STANDARD ROTOR             174.08  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          408473          N
+   3 08/31/2026 WINDSHIELD                  38.98  6-01-26-315-315-234       B REPAIR PARTS (POLICE VEHICLES)           R       09/15/26 09/16/26          408560          N
+   4 08/17/2026 DEPOSIT                     10.00- 6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          407869          N
+   5 08/25/2026 BATTERY                    113.06  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408256          N
+   6 08/25/2026 CORE DEPOSIT                18.00- 6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408274          N
+   7 08/26/2026 GRN RATCH                   18.88  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408317          N
+   8 08/27/2026 COOLANT RESERVOIR          204.43  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408390          N
+   9 08/27/2026 LATEX GLOVE                 40.08  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408409          N
+  10 08/27/2026 BALL JOINT                  37.12  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408411          N
+  11 08/28/2026 SPARK PLUG                  37.20  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408452          N
+  12 09/01/2026 GLOVES                      37.98  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408639          N
+  13 09/02/2026 TIRE PATCH KIT              56.76  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408706          N
+  14 09/02/2026 CONNECTORS                  10.78  6-01-26-315-315-235       B REPAIR PARTS (NON-POLICE VEHICLES)       R       09/15/26 09/16/26          408700          N
+                                           927.95 
+ 
+                      Vendor Total:        927.95 
+ 
+W0035     SOUTH JERSEY GLASS & DOOR INC.                                                                                                                                    
+ 26-01678 08/12/26 CONSTRUCTION FRONT DOOR REPAIR            
+   1 CONSTRUCTION FRONT DOOR REPAIR        633.02  6-01-23-310-310-226       B MAINTENANCE OF OTHER EQUIPMENT           R       08/12/26 09/17/26          INV2026-271235  N
+ 
+                      Vendor Total:        633.02 
+ 
+W0144     WB MASON CO., INC.                                                                                                                                                
+ 26-01601 07/31/26 OFFICE SUPPLIES                           
+   1 OFFICE SUPPLIES                       252.55  6-01-20-145-145-236       B OFFICE SUPPLIES                          R       07/31/26 09/11/26          263606503       N
+ 
+                      Vendor Total:        252.55 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 22   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Vendor #  Name                             
+ PO #     PO Date  Description                    Contract  PO Type                                                             First    Rcvd     Chk/Void              1099
+ Item Description                          Amount  Charge Account    Acct Type Description                             Stat/Chk Enc Date Date     Date     Invoice      Excl
+W0471     WIRELESS ELECTRONICS INC.                                                                                                                                         
+ 26-01891 09/11/26 23D E-Ticket equipment/instal             
+   1 E-Ticket printer/scanner 23D        2,285.00  C-04-00-218-000-005       B POLICE/IT REPLACE VIDEO SYSTEM & IT EQP  R       09/11/26 09/11/26          S51226098       N
+ 
+                      Vendor Total:      2,285.00 
+ 
+WAHLE005  WAHLER, KENNETH E                                                                                                                                                 
+ 26-01949 09/17/26 REFUND OF TAXES - ACCT #13799             
+   1 REFUND OF TAXES - ACCT #13799         742.63  6-01-55-001-000-013       B TAX REFUNDS                              R       09/17/26 09/17/26                          N
+ 
+                      Vendor Total:        742.63 
+ 
+Total Purchase Orders:    115  Total P.O. Line Items:    238  Total List Amount:   1,429,812.56   Total Void Amount:           0.00 
+ 
+ 
+September 18, 2026                                                             MIDDLE TOWNSHIP                                                                Page No: 23   
+02:40 PM                                                                   Bill List By Vendor Id                                                                           
+ 
+Totals by Year-Fund
+Fund Description                      Fund         Budget Rcvd      Budget Held     Budget Total    Revenue Total        G/L Total            Total 
+ 
+CURRENT FUND                          5-01           14,174.70             0.00        14,174.70             0.00             0.00        14,174.70                         
+ 
+CURRENT FUND                          6-01        1,081,883.33             0.00     1,081,883.33             0.00             0.00     1,081,883.33                         
+ 
+SEWER UTILITY                         6-07           86,252.82             0.00        86,252.82             0.00             0.00        86,252.82                         
+                           Year Total:            1,168,136.15             0.00     1,168,136.15             0.00             0.00     1,168,136.15                         
+ 
+**IMPROVEMENT AUTHORIZATIONS          C-04           13,783.50             0.00        13,783.50             0.00             0.00        13,783.50                         
+ 
+**IMPROVEMENT AUTHORIZATION           C-08              750.00             0.00           750.00             0.00             0.00           750.00                         
+                           Year Total:               14,533.50             0.00        14,533.50             0.00             0.00        14,533.50                         
+ 
+GRANTS                                G-06          225,000.00             0.00       225,000.00             0.00             0.00       225,000.00                         
+ 
+**DOG TRUST FUND DISBURSEMENTS        T-12               43.80             0.00            43.80             0.00             0.00            43.80                         
+ 
+**ZONING MASTER ESCROW ACCOUNT        T-19            5,375.14             0.00         5,375.14             0.00             0.00         5,375.14                         
+ 
+                                      T-27              565.50             0.00           565.50             0.00             0.00           565.50                         
+ 
+                                      T-28            1,983.77             0.00         1,983.77             0.00             0.00         1,983.77                         
+                           Year Total:                7,968.21             0.00         7,968.21             0.00             0.00         7,968.21                         
+ 
+                   Total Of All Funds:            1,429,812.56             0.00     1,429,812.56             0.00             0.00     1,429,812.56                         

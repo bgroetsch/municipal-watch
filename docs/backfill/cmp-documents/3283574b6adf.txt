@@ -1,0 +1,568 @@
+SOURCE: https://capemaypoint.org/uploaded_files/document/2026/2026%20User%20Friendly%20%20Budget.pdf
+ENTITY: Cape May Point
+LINK TEXT: View
+CONTEXT: 2026 (5) | View
+DATE: 2026-11-09 (last-modified)
+
+Year: 2026 Municipal User Friendly Budget
+MUNICIPALITY: 1 Government Type: 3
+Municode: 0503 Filename: 0503_fbi_2026.xlsm 
+Website: Election Type: 3
+Phone Number: 609-884-8468
+Mailing Address:
+Municipality: Cape May Point State: NJ Zip: 08212
+Mayor
+First Name Middle Name Last Name Term Expires Business Email
+Anita VanHeeswyk 12/31/2028
+Chief Administrative Officer
+Elaine Wallace
+Chief Financial Officer Cert. Number
+James Craft N-0426
+Municipal Clerk
+Elaine Wallace C-1070
+Registered Municipal Accountant
+Michael Garcia 472
+Governing Body Members
+First Name Middle Name Last Name Term Expires Business Email
+Elise Geiger 12/31/2028
+Suzanne Yunghans 12/31/2028
+mgarcia@ford-scott.com
+179
+www.capemaypoint.org
+215 Lighthouse Avenue
+avanheeswyk@capemaypoint.org
+Local Government Services
+State of New Jersey
+ewallace@capemaypoint.org
+syunghans@capemaypoint.org
+egeiger@capemaypoint.org
+jcraft@capemaypoint.org
+ewallace@capemaypoint.org
+
+Calendar Year Calendar Year % of Avg Residential Taxes Actual/Estimated Tax Levy
+Tax Rate Tax Levy Total Levy Taxpayer Impact
+Municipal Purpose Tax 0.365 $1,808,088.08 47.69% $2,723.89 Municipal Purpose Tax ACTUAL $1,986,088.08
+Municipal Library 0.00% $0.00 Municipal Library
+Municipal Open Space 0.00% $0.00 Municipal Open Space
+Municipal Arts and Culture 0.00% $0.00 Municipal Arts and Culture
+Fire Districts (avg. rate/total levies) 0.00% $0.00 Fire Districts (total levies)
+Other Special Districts (total levies) 0.00% $0.00 Other Special Districts (total levies)
+Local School District 0.021 $103,118.00 2.72% $156.72 Local School District ESTIMATED $105,000.00
+Regional School District 0.00% $0.00 Regional School District
+County Purposes 0.312 $1,543,134.93 40.70% $2,328.36 County Purposes ESTIMATED $1,575,000.00
+County Library 0.050 $246,121.05 6.49% $373.13 County Library ESTIMATED $250,000.00
+County Board of Health 0.00% $0.00 County Board of Health
+County Open Space 0.018 $91,122.21 2.40% $134.33 County Open Space ESTIMATED $100,000.00
+Other County Levies (total) 0.00% $0.00 Other County Levies (total)
+Total (Calendar Year 2025 Budget) 0.766 $3,791,584.27 100.00% $5,716.43 Total ESTIMATED amount to be raised by taxes $4,016,088.08
+Total Taxable Valuation as of October 1, 2025 Revenue Anticipated, Excluding Tax Levy 815,985.55
+(To be used to calculate the current year tax rate) Budget Appropriations, before Reserve for Uncollected Taxes 2,737,073.63
+Current Year (2026) Average Residential Assessment Total Non-Municipal Tax Levy $2,030,000.00
+Prior Year (2025) Average Residential Assessment $746,269.98 Amount to be Raised by Taxes - Before RUT $3,951,088.08
+Reserve for Uncollected Taxes (RUT) $65,000.00
+                     Prior Year to Current Year Comparison Total Amount to be Raised by Taxes $4,016,088.08
+Comparison - Municipal Purposes Tax Rate
+Prior Year Current Year % Change (+/-) % of Tax Collections used to Calculate RUT 98.38%
+0.365 0.395 8.22%
+If % used exceeds the actual collection % then
+                            Comparison - Municipal Purposes Tax Levy reference the statutory exception used
+Prior Year Current Year % Change (+/-) $ Change (+/-)
+$1,808,088.08 $1,986,088.08 9.84% $178,000.00 Tax Collections - ACTUAL as of Prior Year
+Total Tax Revenue, Collections CY 2025 3,768,382.03
+                                                                                                                                                                                                                                                                          Comparison - Impact on Avg. Residential Tax Payment (Municipal Purposes Only)Total Tax Levy, CY 2025 3,807,832.27
+Prior Year Current Year % Change (+/-) $ Change (+/-) % of Taxes Collected, CY 2025 98.96%
+$2,723.89 $0.00 -100.00% ($2,723.89)
+Delinquent Taxes - December 31, 2025 $32,895.06
+Sheet UFB-1
+USER FRIENDLY BUDGET SECTION - PROPERTY TAX BREAKDOWN
+Current Year 2026 Budget2025 Calendar Year Property Tax Levies - ALL entities levying property taxes
+USER FRIENDLY BUDGET SECTION - ANTICIPATED REVENUE SUMMARY (ALL OPERATING FUNDS)
+General Open Space Arts and Culture Water/Sewer
+FCOA Budget Budget Trust Fund Utility Utility Utility Utility Utility
+08 Surplus -9.39% ($38,175.55) $406,475.97 $368,300.42 $197,324.92 $170,975.50
+08 Local Revenue 4.51% $58,702.36 $1,302,797.64 $1,361,500.00 $331,500.00 $1,030,000.00
+09 State Aid (without offsetting appropriation) 0.15% $39.80 $26,448.20 $26,488.00 $26,488.00
+08 Uniform Construction Code Fees #DIV/0! $0.00 $0.00
+Special Revenue Items w/ Prior Written Consent
+11 Shared Services Agreements #DIV/0! $0.00 $0.00
+08 Additional Revenue Offset by Appropriations 3142.79% $173,647.37 $5,525.26 $179,172.63 $179,172.63
+10 Public and Private Revenue #DIV/0! $0.00 $0.00
+08 Other Special Items 79.37% $25,000.00 $31,500.00 $56,500.00 $56,500.00
+15 Receipts from Delinquent Taxes 16.60% $3,559.70 $21,440.30 $25,000.00 $25,000.00
+Amount to be raised by taxation
+07 Local Tax for Municipal Purposes 8.02% $147,483.49 $1,838,604.59 $1,986,088.08 $1,986,088.08
+07 Minimum Library Tax #DIV/0! $0.00 $0.00
+54 Open Space Levy Tax #DIV/0! $0.00 $0.00
+56 Arts and Cultural Levy Tax #DIV/0! $0.00 $0.00
+07 Addition to Local District School Tax #DIV/0! $0.00 $0.00
+08 Deficit General Budget #DIV/0! $0.00 $0.00
+Total 10.19% $370,257.17 $3,632,791.96 $4,003,049.13 $2,802,073.63 $0.00 $0.00 $1,200,975.50 $0.00 $0.00 $0.00 $0.00
+Sheet UFB-2
+% Difference 
+Current vs. 
+Prior Year              
+$ Difference 
+Current vs. Prior 
+Year              
+Total Realized 
+Revenue (Prior 
+Year)
+Total Anticipated 
+Revenue (Current 
+Year)
+General Public & Private Open Space Arts and Culture Water/Sewer
+FCOA Full-Time Part-Time Budget Offsets Budget Trust Fund Utility Utility Utility Utility Utility
+20 General Government 2.00 7.00 3.17% $18,250.00 $575,250.00 $593,500.00 $399,500.00 $194,000.00
+21 Land-Use Administration 3.00 11.82% $3,250.00 $27,500.00 $30,750.00 $30,750.00
+22 Uniform Construction Code 2.74% $1,000.00 $36,550.00 $37,550.00 $37,550.00
+23 Insurance 1.82% $2,492.00 $136,611.00 $139,103.00 $82,343.00 $56,760.00
+25 Public Safety 40.61% $16,550.00 $40,750.00 $57,300.00 $57,300.00
+26 Public Works 4.00 3.00 7.49% $78,260.00 $1,044,540.00 $1,122,800.00 $477,800.00 $645,000.00
+27 Health and Human Services 41.00 #DIV/0! $0.00 $0.00 $0.00
+28 Parks and Recreation 5.32% $18,152.00 $341,248.00 $359,400.00 $359,400.00
+29 Education (including Library) #DIV/0! $0.00 $0.00 $0.00
+30 Unclassified #DIV/0! $0.00 $0.00 $0.00
+31 Utilities and Bulk Purchases 0.00% $0.00 $85,000.00 $85,000.00 $60,000.00 $25,000.00
+32 Landfill / Solid Waste Disposal #DIV/0! $0.00 $0.00 $0.00
+35 Contingency #DIV/0! $0.00 $0.00 $0.00
+36 Statutory Expenditures 11.48% $15,827.00 $137,922.00 $153,749.00 $140,749.00 $13,000.00
+37 Judgements #DIV/0! $0.00 $0.00 $0.00
+42 Shared Services 4.22% $14,521.00 $344,226.00 $358,747.00 $358,747.00
+43 Court and Public Defender 2.00% $330.00 $16,500.00 $16,830.00 $16,830.00
+44 Capital 26.08% $63,500.00 $243,500.00 $307,000.00 $147,000.00 $160,000.00
+45 Debt -21.40% ($43,180.00) $201,780.00 $158,600.00 $56,432.00 $102,168.00
+46 Deferred Charges 35.42% $88,547.50 $250,000.00 $338,547.50 $333,500.00 $5,047.50
+48 Debt - Type 1 School District #DIV/0! $0.00 $0.00 $0.00
+50 Reserve for Uncollected Taxes 6.56% $4,000.00 $61,000.00 $65,000.00 $65,000.00
+55 Surplus General Budget #DIV/0! $0.00 $0.00
+Total 6.00 54.00 7.95% $281,499.50 $3,542,377.00 $3,823,876.50 $2,622,901.00 $0.00 $0.00 $0.00 $1,200,975.50 $0.00 $0.00 $0.00 $0.00
+  Sheet UFB-3
+USER FRIENDLY BUDGET SECTION - APPROPRIATIONS SUMMARY  (ALL OPERATING FUNDS)
+% Difference 
+Current v. 
+Prior Year                     
+$ Difference 
+Current v. Prior 
+Year                     
+Total Modified 
+Appropriation 
+for Service Type 
+(Prior Year)
+Total 
+Appropriation for 
+Service Type 
+(Current Year)
+Budgeted Positions
+USER FRIENDLY BUDGET SECTION
+STRUCTURAL BUDGET IMBALANCES
+Revenues at Risk
+Non-recurring  appropriation 
+reductions
+Future Year Appropriation 
+Increases
+Structural Imbalance Offsets
+Line Item.  
+Put "X" in cell to the left that 
+corresponds to the type of imbalance.
+Amount Comment/Explanation
+Sheet UFB-4
+# of Parcels Assessed Value % of Total # of Parcels Assessed Value % of Total
+1 Vacant Land 36 $15,350,100.00 3.05% 15A Public Schools 0.00%
+2 Residential 643 $486,451,700.00 96.78% 15B Other Schools 0.00%
+3A/3B Farm 0.00% 15C Public Property 26 $32,480,700.00 70.44%
+4A Commercial 1 $817,400.00 0.16% 15D Church and Charities 6 $9,510,100.00 20.62%
+4B Industrial 0.00% 15E Cemeteries & Graveyards 0.00%
+4C Apartments 0.00% 15F Other Exempt 5 $4,121,100.00 8.94%
+5A/5B Railroad 0.00%
+6A/6B Business Personal Property 0.00%
+Total 680 $502,619,200.00 100.00% Total 37 $46,111,900.00 100.00%
+Average Ratio (%), Assessed to True Value
+Equalized Valuation, Taxable Properties #DIV/0! Percentage of Exempt vs.
+Non-Exempt Properties 9.17%
+        Total # of property tax appeals filed in 2025 County Tax Board
+State Tax Court 1.00
+Number of 2025 County Tax Board decisions appealed to Tax Court
+Number of pending property tax appeals in State Tax Court 2.00
+Amount paid out by municipality for tax appeals in 2025
+# of PILOT
+Parcels Billing/Revenue Assessed Value
+G Commercial/Industrial Exemption
+I Dwelling Exemption
+J Dwelling Abatement
+K New Dwelling/Conversion Exemption
+L New Dwelling/Conversion Abatement
+N Multiple Dwelling Exemption
+O Multiple Dwelling Abatement
+Total 5 Yr Exemptions/Abatements 0 0.00 0.00
+ASSESSED PROPERTY VALUATIONS - EXEMPT PROPERTY - PROPERTY TAX APPEAL DATA
+Property Tax Assessments - Taxable Properties (October 1, 2025 Value) Property Tax Assessments - Exempt Properties (October 1, 2025 Value)
+Sheet UFB-5
+0.00
+Prior Budget Year's Payments in Lieu of Tax (PILOT) - 5 Year Exemptions/Abatements
+2025 Total Tax Rate
+Taxes if Billed in Full
+Type of Project Taxes if Billed Type of Project Taxes if Billed Type of Project Taxes if Billed
+Project (use drop-down Agreement Agreement In Full Project (use drop-down Agreement Agreement In Full Project (use drop-down Agreement Agreement In Full
+Name for data entry) Start Date End Date PILOT Billing Assessed Value 2025 Total Tax Rate Name for data entry) Start Date End Date PILOT Billing Assessed Value 2025 Total Tax Rate Name for data entry) Start Date End Date PILOT Billing Assessed Value 2025 Total Tax Rate
+Total Long Term Exemptions - Column Total 0.00 0.00 0.00 Total Long Term Exemptions - Column Total $0.00 $0.00 $0.00 Total Long Term Exemptions - Column Total $0.00 $0.00 $0.00
+Mark "X" if Grand Total Total Long Term Exemptions - PAGE TOTAL $0.00 $0.00 $0.00
+Prior Budget Year's Payments in Lieu of Tax (PILOT) - Long Term Tax Exemptions Prior Budget Year's Payments in Lieu of Tax (PILOT) - Long Term Tax Exemptions
+Sheet UFB-6
+USER FRIENDLY BUDGET SECTION
+Long Term Tax Exemptions
+Prior Budget Year's Payments in Lieu of Tax (PILOT) - Long Term Tax Exemptions
+Type of Project Taxes if Billed Type of Project Taxes if Billed Type of Project Taxes if Billed
+Project (use drop-down Agreement Agreement In Full Project (use drop-down Agreement Agreement In Full Project (use drop-down Agreement Agreement In Full
+Name for data entry) Start Date End Date PILOT Billing Assessed Value 2025 Total Tax Rate Name for data entry) Start Date End Date PILOT Billing Assessed Value 2025 Total Tax Rate Name for data entry) Start Date End Date PILOT Billing Assessed Value 2025 Total Tax Rate
+Total Long Term Exemptions - Column Total 0.00 0.00 0.00 Total Long Term Exemptions - Column Total $0.00 $0.00 $0.00 Total Long Term Exemptions - Column Total $0.00 $0.00 $0.00
+Total Long Term Exemptions - GRAND TOTAL (All Pages) $0.00 $0.00 $0.00
+Prior Budget Year's Payments in Lieu of Tax (PILOT) - Long Term Tax Exemptions
+Sheet UFB-6 (2)
+USER FRIENDLY BUDGET SECTION
+Long Term Tax Exemptions
+Prior Budget Year's Payments in Lieu of Tax (PILOT) - Long Term Tax Exemptions Prior Budget Year's Payments in Lieu of Tax (PILOT) - Long Term Tax Exemptions
+# of # of Total Overtime Pension Health Benefits Employment
+Full-Time Part-Time Personnel Base and other (Estimate) Net of Taxes and
+Organization / Individuals Eligible for Benefit Employees Employees Cost Pay Compensation Cost Share Other Benefits
+Governing Body 3.00 34,606.00 $30,000.00 $2,311.00 $2,295.00
+Supervisory Staff (Department Heads & Managers) 2.00 2.00 296,368.08 $243,050.00 $34,724.75 $18,593.33
+Police Officers (Including Superior Officers) 0.00
+Fire Fighters (Including Superior Officers) 0.00
+All Other Union Employees not listed above 0.00
+All Other Non-Union Employees not listed above 4.00 49.00 783,036.97 $650,703.60 $31,812.90 $50,741.64 $49,778.83
+Totals 6.00 54.00 1,114,011.05 $923,753.60 $0.00 $68,848.65 $50,741.64 $70,667.16
+Is the Local Government required to comply with N.J.S.A. 11A (Civil Service)? - YES or NO No
+Note - Base Pay is the annualized rate of pay to which overtime (if eligible) and/or pension is calculated.  Either calculation is fine at the discretion of the Local Unit.
+Overtime and other compensation is any other item that is charged as a salary and wage expense but not included in Base Pay.
+USER FRIENDLY BUDGET SECTION
+BUDGETED PERSONNEL COSTS
+Sheet UFB-7
+Current Year # of 
+Covered Members 
+(Medical & Rx)
+Current Year 
+Annual Cost 
+Estimate per 
+Employee
+Total Current 
+Year Cost
+Prior Year # of 
+Covered Members 
+(Medical & Rx)
+Prior Year Annual 
+Cost per Employee 
+(Average)
+Total Prior Year 
+Cost
+Active Employees - Health Benefits - Annual Cost
+Single Coverage 3.00 $21,115.56 $63,346.68 1.00 $17,944.20 $17,944.20
+Parent & Child $0.00 $0.00
+Employee & Spouse (or Partner) $0.00 1.00 $39,840.00 $39,840.00
+Family $0.00 1.00 $35,888.40 $35,888.40
+Employee Cost Sharing Contribution (enter as negative - ) ($12,605.04) ($6,998.16)
+Subtotal 3.00 $50,741.64 3.00 $86,674.44
+Elected Officials - Health Benefits - Annual Cost 
+Single Coverage $0.00 $0.00
+Parent & Child $0.00 $0.00
+Employee & Spouse (or Partner) $0.00 $0.00
+Family $0.00 $0.00
+Employee Cost Sharing Contribution (enter as negative - )
+Subtotal 0.00 $0.00 0.00 $0.00
+Retirees - Health Benefits - Annual Cost 
+Single Coverage $0.00 $0.00
+Parent & Child $0.00 $0.00
+Employee & Spouse (or Partner) $0.00 $0.00
+Family $0.00 $0.00
+Employee Cost Sharing Contribution (enter as negative - )
+Subtotal 0.00 $0.00 0.00 $0.00
+GRAND TOTAL 3.00 $50,741.64 3.00 $86,674.44
+Is medical coverage provided by the SHBP (Yes or No)? NO
+Is prescription drug coverage provided by the SHBP (Yes or No)? NO
+USER FRIENDLY BUDGET SECTION - HEALTH BENEFITS 
+Sheet UFB-8
+Note - other health insurances such as dental and vision are not included in this analysis unless included in the employees total 
+premium.  Therefore, the total from this sheet may not agree with the budgeted appropriation.
+Legal basis for benefit
+("X" applicable items)
+Bargaining Unit or Non-Union Position Eligible for Benefit 
+(List Union Employees Liabilities by Bargaining Unit and 
+Non-Union Employees by Individual Title Rather Than 
+Naming Each Individuals)
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence 
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Approved 
+Labor 
+Agreement
+Local 
+Ordinance
+Individual 
+Employment 
+Agreement
+TOTALS (THIS PAGE ONLY) -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00
+UFB-9 Accumulated Absence Liability
+USER FRIENDLY BUDGET SECTION
+ACCUMULATED ABSENCE LIABILITY
+Sick Time Vacation Time Compensatory Time Personal Time Other
+Legal basis for benefit
+("X" applicable items)
+Bargaining Unit or Non-Union Position Eligible for Benefit 
+(List Union Employees Liabilities by Bargaining Unit and 
+Non-Union Employees by Individual Title Rather Than 
+Naming Each Individuals)
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence 
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Approved 
+Labor 
+Agreement
+Local 
+Ordinance
+Individual 
+Employment 
+Agreement
+TOTALS (THIS PAGE ONLY) -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00
+UFB-9 Accumulated Absence Liability (2)
+USER FRIENDLY BUDGET SECTION
+ACCUMULATED ABSENCE LIABILITY
+Sick Time Vacation Time Compensatory Time Personal Time Other
+Legal basis for benefit
+("X" applicable items)
+Bargaining Unit or Non-Union Position Eligible for Benefit 
+(List Union Employees Liabilities by Bargaining Unit and 
+Non-Union Employees by Individual Title Rather Than 
+Naming Each Individuals)
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence 
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Approved 
+Labor 
+Agreement
+Local 
+Ordinance
+Individual 
+Employment 
+Agreement
+TOTALS (THIS PAGE ONLY) -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00
+UFB-9 Accumulated Absence Liability (3)
+USER FRIENDLY BUDGET SECTION
+ACCUMULATED ABSENCE LIABILITY
+Sick Time Vacation Time Compensatory Time Personal Time Other
+Legal basis for benefit
+("X" applicable items)
+Bargaining Unit or Non-Union Position Eligible for Benefit 
+(List Union Employees Liabilities by Bargaining Unit and 
+Non-Union Employees by Individual Title Rather Than 
+Naming Each Individuals)
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence 
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Approved 
+Labor 
+Agreement
+Local 
+Ordinance
+Individual 
+Employment 
+Agreement
+TOTALS (THIS PAGE ONLY) -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00
+UFB-9 Accumulated Absence Liability (4)
+USER FRIENDLY BUDGET SECTION
+ACCUMULATED ABSENCE LIABILITY
+Sick Time Vacation Time Compensatory Time Personal Time Other
+Legal basis for benefit
+("X" applicable items)
+Bargaining Unit or Non-Union Position Eligible for Benefit 
+(List Union Employees Liabilities by Bargaining Unit and 
+Non-Union Employees by Individual Title Rather Than 
+Naming Each Individuals)
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Gross Days of 
+Accumulated 
+Absence 
+Dollar Value of 
+Compensated Absences 
+Gross Days of 
+Accumulated 
+Absence
+Dollar Value of 
+Compensated Absences
+Approved 
+Labor 
+Agreement
+Local 
+Ordinance
+Individual 
+Employment 
+Agreement
+TOTALS (ALL PAGES) -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00 -                    $0.00
+Total Funds Reserved as of end of 2025: Total Employees subject to accumulated absence restrictions of P.L. 2007, c. 92:
+Total Funds Appropriated in 2026: Total Employees subject to accumulated absence restrictions of P.L. 2010, c. 3:
+UFB-9 Accumulated Absence Liability (5)
+USER FRIENDLY BUDGET SECTION
+ACCUMULATED ABSENCE LIABILITY
+Sick Time Vacation Time Compensatory Time Personal Time Other
+Gross Net Current Year 2027 2028 All Additional Future
+Debt Deductions Debt Budget Budget Budget Years' Budgets
+Local School Debt $0.00 Utility Fund - Principal $86,000.00 $77,400.00 $73,100.00 $189,200.00
+Regional School Debt $0.00 Utility Fund - Interest $16,168.00 $13,588.00 $10,492.00 $30,788.00
+Bond Anticipation Notes - Principal
+Utility Fund Debt Bond Anticipation Notes - Interest $39,800.00
+Water/Sewer $435,047.50 $435,047.50 $0.00 Bonds - Principal $14,000.00 $12,600.00 $11,900.00 $30,800.00
+$0.00 Bonds - Interest $2,632.00 $2,212.00 $1,708.00 $5,012.00
+$0.00 Loans & Other Debt - Principal
+$0.00 Loans & Other Debt - Interest
+$0.00
+Total $158,600.00 $105,800.00 $97,200.00 $255,800.00
+Municipal Purposes
+Debt Authorized (BNI) $2,618,250.00 $2,618,250.00 Total Principal $100,000.00 $90,000.00 $85,000.00 $220,000.00
+Notes Outstanding $995,000.00 $995,000.00 Total Interest $58,600.00 $15,800.00 $12,200.00 $35,800.00
+Bonds Outstanding $70,000.00 $70,000.00 % of Total Current Year Budget 4.15%
+Loans and Other Debt $0.00
+Description
+Total (Current Year) $4,118,297.50 $435,047.50 $3,683,250.00 Total Guarantees - Governmental
+Total Guarantees - Other
+Total Capital/Equipment Leases
+Population (2020 census) 305 Total Other
+Per Capita Gross Debt $13,502.61 Bond Rating Moody's Standard & Poors Fitch
+Per Capita Net Debt $12,076.23 Rating AA
+Year of Last Rating 2018
+3 Year Average Property Valuation $873,004,781.67
+Mark "X" if Municipality has no bond rating
+Net Debt as % of 3 Year Average Property Valuation 0.42%
+      Sheet UFB-10
+USER FRIENDLY BUDGET SECTION - OUTSTANDING DEBT; PER CAPITA AND BUDGET IMPACT
+Debt Not Listed Above
+Lead or 
+Recipient 
+Agency
+Agency Type Agency Providing Services To/Receiving Services From Department Type of Shared Service Notes (Enter more specifics if needed) Begin Date End Date Amount to be Received/Paid
+Recipient Municipality Cape May City, Cape May County Police 1/1/2026 12/31/2030 $346,285.00
+Recipient Municipality Cape May City, Cape May County Court and Public Defender 3/1/2017 $16,830.00
+Recipient Municipality Cape May City, Cape May County Uniform Construction Code 11/1/2019
+Recipient Authority Cape May County Utilities Authority Landfill / Solid Waste Disposal 1/1/2019
+Recipient Municipality Cape May City, Cape May County EMS / Dispatch 3/1/2017 $38,500.00
+ 
+ 
+Amount Received Page Total $0.00
+Amount Paid Page Total $401,615.00
+Page Total $401,615.00
+USER FRIENDLY BUDGET SECTION - SHARED SERVICES PROVIDED AND RECEIVED
+Sheet UFB-11
+Lead or 
+Recipient 
+Agency
+Agency Type Providing Services To/Receiving Services From Department Type of Shared Service Notes (Enter more specifics if needed) Begin Date End Date Amount to be Received/Paid
+ 
+ 
+Amount Received Total $0.00
+Amount Paid Total $401,615.00
+Total $401,615.00
+USER FRIENDLY BUDGET SECTION - SHARED SERVICES PROVIDED AND RECEIVED
+Sheet UFB-11
+             USER FRIENDLY BUDGET SECTION - LIST OF AUTHORITIES AND FIRE DISTRICTS
+Please set forth below the names of all authorities and fire districts that serve your municipality
+(Press ALT-Enter to go to a new line in each cell)
+USER FRIENDLY BUDGET SECTION - Notes 
