@@ -2,200 +2,204 @@
  "cmc-meetings-feed": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
   "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
+  "last_attempt": "2026-11-29T15:35:22+00:00",
   "last_error": null,
-  "last_ok": "2026-11-28T17:57:40+00:00",
+  "last_new_doc": null,
+  "last_ok": "2026-11-29T15:35:22+00:00",
   "link_count": 58
  },
  "cmp-documents": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 1063
  },
  "cmp-notices": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 28
  },
  "county-agenda-center": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: ConnectTimeout",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 89
  },
  "lt-council": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 221
  },
  "lt-notices": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 1
  },
  "lt-planning-zoning": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 116
  },
  "mt-committee-agendas": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 63
  },
  "mt-committee-minutes": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 27
  },
  "mt-notices": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 153
  },
  "mt-pb-agendas": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 19
  },
  "mt-pb-minutes": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 4
  },
  "mt-zb-agendas": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 15
  },
  "mt-zb-minutes": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 4
  },
  "nw-council": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 50
  },
  "nw-planning": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 146
  },
  "wc-agendas": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 218
  },
  "wc-minutes": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 474
  },
  "wcm-boc-minutes": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
   "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
+  "last_attempt": "2026-11-29T15:35:22+00:00",
   "last_error": null,
-  "last_ok": "2026-11-28T17:57:40+00:00",
-  "link_count": 21
+  "last_new_doc": null,
+  "last_ok": "2026-11-29T15:35:22+00:00",
+  "link_count": 20
  },
  "wcm-legal-notices": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
   "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
+  "last_attempt": "2026-11-29T15:35:22+00:00",
   "last_error": null,
-  "last_ok": "2026-11-28T17:57:40+00:00",
-  "link_count": 31
+  "last_new_doc": null,
+  "last_ok": "2026-11-29T15:35:22+00:00",
+  "link_count": 30
  },
  "wcm-pzb": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
   "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
+  "last_attempt": "2026-11-29T15:35:22+00:00",
   "last_error": null,
-  "last_ok": "2026-11-28T17:57:40+00:00",
-  "link_count": 12
+  "last_new_doc": null,
+  "last_ok": "2026-11-29T15:35:22+00:00",
+  "link_count": 11
  },
  "ww-commissioners": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 48
  },
  "ww-notices": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 245
  },
  "ww-planning-zoning": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 10
  },
  "ww-redevelopment": {
   "baseline_at": "2026-11-28T17:57:40+00:00",
-  "consecutive_failures": 0,
-  "last_attempt": "2026-11-28T17:57:40+00:00",
-  "last_error": null,
+  "consecutive_failures": 1,
+  "last_attempt": "2026-11-29T15:35:22+00:00",
+  "last_error": "RuntimeError: no document links found (page changed or blocked?)",
   "last_ok": "2026-11-28T17:57:40+00:00",
   "link_count": 4
  }
