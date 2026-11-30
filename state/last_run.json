@@ -1,28 +1,6 @@
 {
- "failing": [
-  "cmp-documents",
-  "cmp-notices",
-  "county-agenda-center",
-  "lt-council",
-  "lt-notices",
-  "lt-planning-zoning",
-  "mt-committee-agendas",
-  "mt-committee-minutes",
-  "mt-notices",
-  "mt-pb-agendas",
-  "mt-pb-minutes",
-  "mt-zb-agendas",
-  "mt-zb-minutes",
-  "nw-council",
-  "nw-planning",
-  "wc-agendas",
-  "wc-minutes",
-  "ww-commissioners",
-  "ww-notices",
-  "ww-planning-zoning",
-  "ww-redevelopment"
- ],
- "finished": "2026-11-29T15:35:22+00:00",
- "new_documents": 0,
+ "failing": [],
+ "finished": "2026-11-30T19:15:48+00:00",
+ "new_documents": 3,
  "sources": 25
 }

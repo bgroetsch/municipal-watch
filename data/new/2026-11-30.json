@@ -1,0 +1,62 @@
+[
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 82359,
+  "chars": 724,
+  "context": "PUBLIC NOTICES | Tax Notice",
+  "entity": "Middle Township",
+  "found_at": "2026-11-30T19:15:48+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "824f312a6585",
+  "kind": "notice",
+  "link_text": "Tax Notice",
+  "ocr": false,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/824f312a6585.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/11/Tax-Notice.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 184921,
+  "chars": 2393,
+  "context": "Planning Board Agendas | December 2 2026 - December 2026",
+  "entity": "Wildwood Crest",
+  "found_at": "2026-11-30T19:15:48+00:00",
+  "found_on": "https://wildwoodcrest.org/agendas.php",
+  "id": "5b149a1d9eca",
+  "kind": "agenda",
+  "link_text": "December 2026",
+  "ocr": false,
+  "source_id": "wc-agendas",
+  "text_path": "docs/2026/wc-agendas/5b149a1d9eca.txt",
+  "url": "https://wildwoodcrest.org/uploadfiles/Planning%20Board%20agenda%2012-2-2026.pdf"
+ },
+ {
+  "bodies": [
+   "Board of County Commissioners",
+   "Planning Board",
+   "Development Review Committee",
+   "Agricultural Development Board (farmland)",
+   "Open Space Review Board"
+  ],
+  "bytes": 116957,
+  "chars": 983,
+  "context": "Dec 3, 2026 | Cape May County Development Review Committee Meeting Agenda - 12/3/2026",
+  "entity": "Cape May County",
+  "found_at": "2026-11-30T19:15:48+00:00",
+  "found_on": "https://www.capemaycountynj.gov/AgendaCenter",
+  "id": "029f4a700161",
+  "kind": "minutes",
+  "link_text": "Cape May County Development Review Committee Meeting Agenda - 12/3/2026",
+  "ocr": false,
+  "source_id": "county-agenda-center",
+  "text_path": "docs/2026/county-agenda-center/029f4a700161.txt",
+  "url": "https://www.capemaycountynj.gov/AgendaCenter/ViewFile/Agenda/_12032026-1642"
+ }
+]
