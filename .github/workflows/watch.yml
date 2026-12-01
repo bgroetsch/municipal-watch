@@ -2,9 +2,10 @@ name: Nightly municipal watch
 
 on:
   schedule:
-    # GitHub schedules run on UTC. 06:20 UTC = 1:20 AM EST / 2:20 AM EDT,
+    # 1:20 AM Eastern, year-round (adjusts for daylight saving);
     # finished well before the 6:05 AM Eastern brief.
-    - cron: "20 6 * * *"
+    - cron: "20 1 * * *"
+      timezone: "America/New_York"
   workflow_dispatch:
     inputs:
       only:
@@ -59,6 +60,35 @@ jobs:
           git add -A
           git diff --cached --quiet || git commit -m "Nightly watch $(date -u +%F)"
           git push
+
+      # Heartbeat: keep as the last normal step of every scheduled workflow. Runs only if
+      # every step above succeeded, and writes <WF>.txt on the "heartbeats" branch so the
+      # Automation health check can confirm the workflow actually ran.
+      - name: Heartbeat
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WF: watch
+        run: |
+          set -eu
+          stamp="$(TZ=America/New_York date -Iseconds) run ${{ github.run_id }} (${{ github.event_name }})"
+          for i in 1 2 3 4 5; do
+            rm -rf /tmp/hb && mkdir -p /tmp/hb && cd /tmp/hb
+            git init -q
+            git config user.name "heartbeat bot"
+            git config user.email "actions@users.noreply.github.com"
+            git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+            if git fetch -q --depth 1 origin heartbeats 2>/dev/null; then
+              git checkout -q -b heartbeats FETCH_HEAD
+            else
+              git checkout -q --orphan heartbeats
+            fi
+            echo "$stamp" > "$WF.txt"
+            git add "$WF.txt"
+            git commit -q -m "Heartbeat: $WF"
+            if git push -q origin heartbeats; then exit 0; fi
+            sleep $((i * 5))
+          done
+          echo "Heartbeat push failed"; exit 1
 
       # If anything above crashes, this issue (and GitHub's own failure email) tells Brian.
       - name: Open issue if the whole run failed
