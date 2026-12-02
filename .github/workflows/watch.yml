@@ -6,6 +6,9 @@ on:
     # finished well before the 6:05 AM Eastern brief.
     - cron: "20 1 * * *"
       timezone: "America/New_York"
+  push:   # the GitHub catch-up task starts a run by updating this file
+    branches: [main]
+    paths: ["triggers/watch.txt"]
   workflow_dispatch:
     inputs:
       only:
@@ -21,7 +24,97 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Gate: skips this run if the job already succeeded for the current scheduled slot
+  # (for example GitHub's late scheduled run arriving after the catch-up task already
+  # started it). Manual "Run workflow" always runs. If the check itself breaks, the job runs.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write   # writes the gate record on the heartbeats branch
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WF: watch
+      SLOT: "daily 01:20"
+      EVENT: ${{ github.event_name }}
+      REPO: ${{ github.repository }}
+      RUN_ID: ${{ github.run_id }}
+    steps:
+      - name: Already ran for this slot?
+        id: check
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, datetime as dt
+          from zoneinfo import ZoneInfo
+          ET = ZoneInfo("America/New_York")
+          now = dt.datetime.now(ET)
+          kind, hm = os.environ["SLOT"].split()
+          h, m = (int(x) for x in hm.split(":"))
+          slot = now.replace(hour=h, minute=m, second=0, microsecond=0)
+          if kind == "daily":
+              if slot > now:
+                  slot -= dt.timedelta(days=1)
+          elif kind == "weekly-mon":
+              slot -= dt.timedelta(days=slot.weekday())
+              if slot > now:
+                  slot -= dt.timedelta(days=7)
+          elif kind == "monthly-1":
+              slot = slot.replace(day=1)
+              if slot > now:
+                  slot = (slot - dt.timedelta(days=1)).replace(day=1)
+          last = None
+          try:
+              out = subprocess.run(
+                  ["gh", "api", "-H", "Accept: application/vnd.github.raw",
+                   f"repos/{os.environ['REPO']}/contents/{os.environ['WF']}.txt?ref=heartbeats"],
+                  capture_output=True, text=True, timeout=60)
+              if out.returncode == 0 and out.stdout.strip():
+                  last = dt.datetime.fromisoformat(out.stdout.split()[0])
+          except Exception as e:
+              print("heartbeat read failed:", e)
+          if os.environ["EVENT"] == "workflow_dispatch":
+              run, why = True, "manual run"
+          elif last is not None and last >= slot:
+              run, why = False, f"already succeeded at {last.isoformat()}"
+          else:
+              run, why = True, "no success yet for this slot"
+          line = (f"{now.isoformat(timespec='seconds')} run {os.environ['RUN_ID']} ({os.environ['EVENT']}) "
+                  f"slot={slot.isoformat(timespec='minutes')} decision={'run' if run else 'skip'}: {why}")
+          print(line)
+          with open("/tmp/gate.txt", "w") as f:
+              f.write(line + "\n")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"run={'true' if run else 'false'}\n")
+          PY
+      - name: Record gate decision
+        if: always()
+        run: |
+          [ -s /tmp/gate.txt ] || echo "$(TZ=America/New_York date -Iseconds) run $RUN_ID ($EVENT) decision=run: gate check errored" > /tmp/gate.txt
+          for i in 1 2 3 4 5; do
+            rm -rf /tmp/hb && mkdir -p /tmp/hb && cd /tmp/hb
+            git init -q
+            git config user.name "heartbeat bot"
+            git config user.email "actions@users.noreply.github.com"
+            git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+            if git fetch -q --depth 1 origin heartbeats 2>/dev/null; then
+              git checkout -q -b heartbeats FETCH_HEAD
+            else
+              git checkout -q --orphan heartbeats
+            fi
+            cp /tmp/gate.txt "$WF-gate.txt"
+            git add "$WF-gate.txt"
+            git commit -q -m "Gate: $WF"
+            if git push -q origin heartbeats; then exit 0; fi
+            sleep $((i * 5))
+          done
+          echo "Gate record push failed (not fatal)"; exit 0
+
   watch:
+    needs: gate
+    if: needs.gate.outputs.run != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
