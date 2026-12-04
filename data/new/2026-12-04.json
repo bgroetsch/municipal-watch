@@ -1,0 +1,78 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 218907,
+  "chars": 1225,
+  "context": "09/21/2026 Historic Preservation Commission Meeting 09/21/2026 @ 06:00PM\n2026-09-21\n20260921060000\nAll Day\n2026-09-21 06:00:00\nMonday September 21, 2026\nSeptember 21, 2026\n06:00 PM\n643 Washington St\n\n",
+  "entity": "Cape May City",
+  "found_at": "2026-12-04T09:44:48+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F20%2F2026&end_date=01%2F18%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "194ef21c039e",
+  "kind": "agenda",
+  "link_text": "PB Agenda 12-08-2026 - Cancelled.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/194ef21c039e.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42103/agendas/be751b6a26284a1294fd10148715f274.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 230484,
+  "chars": 1096,
+  "context": "View \u25bc | View document",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-04T09:44:48+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "2c8847a4b9ab",
+  "kind": "unknown",
+  "link_text": "View document",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/2c8847a4b9ab.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/Certificate%20of%20Compliance%20Application-2.pdf"
+ },
+ {
+  "bodies": [
+   "Township Council"
+  ],
+  "bytes": 2129183,
+  "chars": 24298,
+  "context": "December 7, 2026\u00a0- 5:00 | Agenda Packet",
+  "entity": "Lower Township",
+  "found_at": "2026-12-04T09:44:48+00:00",
+  "found_on": "https://townshipoflower.org/mayor.php",
+  "id": "a14150bca0f0",
+  "kind": "resolution",
+  "link_text": "Agenda Packet",
+  "ocr": true,
+  "source_id": "lt-council",
+  "text_path": "docs/2026/lt-council/a14150bca0f0.txt",
+  "url": "https://townshipoflower.org/uploadfiles/Agenda%20packet%20Dec%207%20revised.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 133950,
+  "chars": 3883,
+  "context": "Public Notices | Notice of Advertisement and Notice to Bidders for Otten's Harbor Flood Mitigation Project - Bulkhead Improvements - Posted 12/03/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-04T09:44:48+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "998a45958512",
+  "kind": "notice",
+  "link_text": "Notice of Advertisement and Notice to Bidders for Otten's Harbor Flood Mitigation Project - Bulkhead Improvements",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/998a45958512.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796304116_Notice%20of%20Advertisement%20and%20Notice%20to%20Bidders%20for%20Otten's%20Harbor%20Flood%20Mitigation%20Projecy%20-%20Bulkhead%20Improvements.pdf"
+ }
+]
