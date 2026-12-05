@@ -1,0 +1,192 @@
+[
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 225958,
+  "chars": 7069,
+  "context": "2026 (45) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "10dddb0dac42",
+  "kind": "unknown",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/10dddb0dac42.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/12-8-26.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 985866,
+  "chars": 1870,
+  "context": "2026 (19) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "c30eb098883f",
+  "kind": "unknown",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/c30eb098883f.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/MMP%202026%20Community%20Art%20Article%20(1).pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 115505,
+  "chars": 467,
+  "context": "CURRENT NOTICES | Tax Assessor Notice - Posted December 4th 2026",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://capemaypoint.org/publicnotices.php",
+  "id": "2569892094d9",
+  "kind": "notice",
+  "link_text": "Tax Assessor Notice",
+  "ocr": false,
+  "source_id": "cmp-notices",
+  "text_path": "docs/2026/cmp-notices/2569892094d9.txt",
+  "url": "https://capemaypoint.org/uploaded_files/publicnotices/Annual%20Assessor%20Notice.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 147145,
+  "chars": 17325,
+  "context": "2026 | Agenda Revised | Minutes | Decisions",
+  "entity": "Lower Township",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://townshipoflower.org/planning-zoning.php",
+  "id": "b685a8016c65",
+  "kind": "minutes",
+  "link_text": "Minutes",
+  "ocr": false,
+  "source_id": "lt-planning-zoning",
+  "text_path": "docs/2026/lt-planning-zoning/b685a8016c65.txt",
+  "url": "https://townshipoflower.org/uploadfiles/ZBA%20Min%20Nov%2026.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 90886,
+  "chars": 2980,
+  "context": "2026 | Agenda | Minutes | Decisions",
+  "entity": "Lower Township",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://townshipoflower.org/planning-zoning.php",
+  "id": "5ca031672da8",
+  "kind": "decision",
+  "link_text": "Decisions",
+  "ocr": false,
+  "source_id": "lt-planning-zoning",
+  "text_path": "docs/2026/lt-planning-zoning/5ca031672da8.txt",
+  "url": "https://townshipoflower.org/uploadfiles/ZBA%20December%2026%20NoD.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 79917,
+  "chars": 5144,
+  "context": "CANCELLED | December 7, 2026 12-7 Agenda Bill List A 12.07.2026 Bill List B 12.07.2026",
+  "entity": "Middle Township",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "e2e570aaab39",
+  "kind": "agenda",
+  "link_text": "12-7 Agenda",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/e2e570aaab39.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/12-7-Agenda.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 179560,
+  "chars": 185822,
+  "context": "CANCELLED | December 7, 2026 12-7 Agenda Bill List A 12.07.2026 Bill List B 12.07.2026",
+  "entity": "Middle Township",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "46727c937327",
+  "kind": "agenda",
+  "link_text": "Bill List A 12.07.2026",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/46727c937327.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/BILL-LIST-A-MEETING-12.07.2026.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 23379,
+  "chars": 2711,
+  "context": "CANCELLED | December 7, 2026 12-7 Agenda Bill List A 12.07.2026 Bill List B 12.07.2026",
+  "entity": "Middle Township",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "2ca70e9aa9ad",
+  "kind": "agenda",
+  "link_text": "Bill List B 12.07.2026",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/2ca70e9aa9ad.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/BILL-LIST-B-MEETING-12.07.2026.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 283792,
+  "chars": 6797,
+  "context": "2026 Mayor and Commissioners Agendas | December 8 2026 - Meeting Agenda",
+  "entity": "Wildwood Crest",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://wildwoodcrest.org/agendas.php",
+  "id": "c1a988b68754",
+  "kind": "agenda",
+  "link_text": "Meeting Agenda",
+  "ocr": false,
+  "source_id": "wc-agendas",
+  "text_path": "docs/2026/wc-agendas/c1a988b68754.txt",
+  "url": "https://wildwoodcrest.org/uploadfiles/Dec%208%20v2.pdf"
+ },
+ {
+  "bodies": [
+   "Board of County Commissioners",
+   "Planning Board",
+   "Development Review Committee",
+   "Agricultural Development Board (farmland)",
+   "Open Space Review Board"
+  ],
+  "bytes": 83337,
+  "chars": 10941,
+  "context": "Dec 8, 2026 | Board of County Commissioners Caucus and Regular Meetings Agenda 12-08-2026",
+  "entity": "Cape May County",
+  "found_at": "2026-12-05T09:44:38+00:00",
+  "found_on": "https://www.capemaycountynj.gov/AgendaCenter",
+  "id": "898204384453",
+  "kind": "resolution",
+  "link_text": "Board of County Commissioners Caucus and Regular Meetings Agenda 12-08-2026",
+  "ocr": false,
+  "source_id": "county-agenda-center",
+  "text_path": "docs/2026/county-agenda-center/898204384453.txt",
+  "url": "https://www.capemaycountynj.gov/AgendaCenter/ViewFile/Agenda/_12082026-1643"
+ }
+]
