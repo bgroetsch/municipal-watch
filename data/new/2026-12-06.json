@@ -1,0 +1,22 @@
+[
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 123574,
+  "chars": 8785,
+  "context": "Planning Board Minutes | November 2026",
+  "entity": "Wildwood Crest",
+  "found_at": "2026-12-06T09:44:53+00:00",
+  "found_on": "https://wildwoodcrest.org/minutes.php",
+  "id": "8b0fe7627ebc",
+  "kind": "minutes",
+  "link_text": "November 2026",
+  "ocr": false,
+  "source_id": "wc-minutes",
+  "text_path": "docs/2026/wc-minutes/8b0fe7627ebc.txt",
+  "url": "https://wildwoodcrest.org/uploadfiles/Planning%20Board%20mins%2011-4-2026.pdf"
+ }
+]
