@@ -21,8 +21,10 @@
   "https://www.capemaycity.com/meetingfiles/42175/minutes/00537237c3fd48b4a34feec45ae1eff7.pdf",
   "https://www.capemaycity.com/meetingfiles/42176/agendas/e0bf81f0f6ca4d37ad1dc95c4d84be01.pdf",
   "https://www.capemaycity.com/meetingfiles/42176/attachments/98da315f43a449b099dc949e6b790935.pdf",
+  "https://www.capemaycity.com/meetingfiles/42176/minutes/cd8add1d3a964a5e9c6091c608c91e42.pdf",
   "https://www.capemaycity.com/meetingfiles/42177/agendas/29713771a0b34393bebadaba03a6c8f3.pdf",
   "https://www.capemaycity.com/meetingfiles/42177/attachments/46642f20807c43d2ad0fe3a645309f39.pdf",
+  "https://www.capemaycity.com/meetingfiles/42177/minutes/0cf278eb4c714f75a46a0a6da8110a97.pdf",
   "https://www.capemaycity.com/meetingfiles/42178/agendas/7a4acbdee9934d02986d4f1e1db8c69b.pdf",
   "https://www.capemaycity.com/meetingfiles/42178/attachments/b1c2c7a61ae4447f8352c7aa367fbf4f.pdf",
   "https://www.capemaycity.com/meetingfiles/42179/agendas/e7fb236385c043dcb39623fe37ec2677.pdf",
@@ -35,6 +37,7 @@
   "https://www.capemaycity.com/meetingfiles/42348/agendas/81007e25f7d1468a8e038e82f098f6ab.pdf",
   "https://www.capemaycity.com/meetingfiles/42348/minutes/f4ea1003828b48daa4fa0b5b2d0ed46d.pdf",
   "https://www.capemaycity.com/meetingfiles/42349/agendas/ea827d57f1cb44f88f670409289a608a.pdf",
+  "https://www.capemaycity.com/meetingfiles/42350/agendas/80a013c95c1d44d9aec8b45a82b6cfda.pdf",
   "https://www.capemaycity.com/meetingfiles/42368/agendas/cc75e41a16764396a518c5cc6b83ac0b.pdf",
   "https://www.capemaycity.com/meetingfiles/42368/attachments/ec06ed9796e14f9e896b68a93072dacc.pdf",
   "https://www.capemaycity.com/meetingfiles/42368/minutes/6459de49934d4c67a47d43603fbd9b92.pdf",
@@ -56,6 +59,7 @@
   "https://www.capemaycity.com/meetingfiles/44649/minutes/2d1e5562b40c4e7ca00d99162031a96a.pdf",
   "https://www.capemaycity.com/meetingfiles/44838/agendas/c46cc8b1c9c54672827a950b36d66957.pdf",
   "https://www.capemaycity.com/meetingfiles/44838/attachments/0b5d18094408481fbc6e3093e28c6009.pdf",
+  "https://www.capemaycity.com/meetingfiles/44838/minutes/ba2553790b1e4dc39f830aea3d0592f1.pdf",
   "https://www.capemaycity.com/meetingfiles/45061/agendas/04266c59a8ff4595af4eb3abe7143995.pdf",
   "https://www.capemaycity.com/meetingfiles/45061/attachments/6b9fcab9b21a43128c8f155ca743b423.pdf",
   "https://www.capemaycity.com/meetingfiles/45426/agendas/fa10503d373e42ac85a664ba6c7025b9.pdf",
@@ -1161,6 +1165,7 @@
   "https://capemaypoint.org/uploaded_files/publicnotices/AWARD%20OF%20CONTRACTS%20--Bond%20Counsel-1.pdf",
   "https://capemaypoint.org/uploaded_files/publicnotices/AWARD%20OF%20CONTRACTS%20--Bond%20Counsel.pdf",
   "https://capemaypoint.org/uploaded_files/publicnotices/Annual%20Assessor%20Notice.pdf",
+  "https://capemaypoint.org/uploaded_files/publicnotices/BOROUGH%20OF%20CAPE%20MAY%20POINT%20ASSESSOR.pdf",
   "https://capemaypoint.org/uploaded_files/publicnotices/Bi-monthly%20notice.pdf",
   "https://capemaypoint.org/uploaded_files/publicnotices/Budget%20Advertisement%20-%20Cape%20May%20Point%20-%202026.pdf",
   "https://capemaypoint.org/uploaded_files/publicnotices/CMP-Meeting%20Cancellation%20notice-03-17-2026.pdf",
@@ -1690,6 +1695,7 @@
   "https://middletownship.com/wp-content/uploads/2026/11/11-2-Detailed-Agenda.pdf",
   "https://middletownship.com/wp-content/uploads/2026/11/BILL-LIST-MEETING-11.16.2026.pdf",
   "https://middletownship.com/wp-content/uploads/2026/12/12-7-Agenda.pdf",
+  "https://middletownship.com/wp-content/uploads/2026/12/12-7-Public-Agenda-1.pdf",
   "https://middletownship.com/wp-content/uploads/2026/12/BILL-LIST-A-MEETING-12.07.2026.pdf",
   "https://middletownship.com/wp-content/uploads/2026/12/BILL-LIST-B-MEETING-12.07.2026.pdf"
  ],
@@ -1898,6 +1904,7 @@
   "https://middletownship.com/wp-content/uploads/2026/07/PB-Agenda-8.11.26.pdf",
   "https://middletownship.com/wp-content/uploads/2026/10/PB-Agenda-10.13.26.pdf",
   "https://middletownship.com/wp-content/uploads/2026/11/PB-11.10.26.pdf",
+  "https://middletownship.com/wp-content/uploads/2026/12/PB-12.08.26-1.pdf",
   "https://middletownship.com/wp-content/uploads/2026/12/PB-12.08.26.pdf"
  ],
  "mt-pb-minutes": [
@@ -2911,7 +2918,9 @@
   "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-11-november-legal-notices/meeting-notices-agendas-10/2064-11-25-2026-boc-agenda/file.html",
   "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-11-november-legal-notices/meeting-notices-agendas-10/2069-12-01-2026-pzb-notice-of-board-action/file.html",
   "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2065-12-01-2026-pzb-agenda/file.html",
-  "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2066-12-02-2026-ec-agenda/file.html"
+  "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2066-12-02-2026-ec-agenda/file.html",
+  "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2073-12-08-2026-stc-agenda/file.html",
+  "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2074-12-09-2026-boc-agenda/file.html"
  ],
  "wcm-pzb": [
   "https://www.westcapemay.us/document-center/agendas-minutes/planning-zoning-board/2026-pzb-minutes/1890-01-06-2026-pzb-minutes-reorganization-meeting/file.html",
@@ -2977,7 +2986,9 @@
   "https://wildwoodnj.gov/uploads/documents/1793996378_Agenda.pdf",
   "https://wildwoodnj.gov/uploads/documents/1794497610_October%2028,%202026%20Regular%20Minutes.pdf",
   "https://wildwoodnj.gov/uploads/documents/1795207223_Agenda.pdf",
-  "https://wildwoodnj.gov/uploads/documents/1795612146_November%2010,%202026%20Regular%20Minutes.pdf"
+  "https://wildwoodnj.gov/uploads/documents/1795612146_November%2010,%202026%20Regular%20Minutes.pdf",
+  "https://wildwoodnj.gov/uploads/documents/1796675788_ABC%20Agenda.pdf",
+  "https://wildwoodnj.gov/uploads/documents/1796675893_Agenda.pdf"
  ],
  "ww-notices": [
   "https://wildwoodnj.gov/publicnotice/1773154489_Midtown%20Properties%20LLC%2035-25.pdf",
@@ -3237,7 +3248,8 @@
   "https://wildwoodnj.gov/uploads/documents/1785505454_08-10-2026.pdf",
   "https://wildwoodnj.gov/uploads/documents/1788871024_09-14-2026.pdf",
   "https://wildwoodnj.gov/uploads/documents/1791465090_10-15-2026.pdf",
-  "https://wildwoodnj.gov/uploads/documents/1793628339_11-09-2026.pdf"
+  "https://wildwoodnj.gov/uploads/documents/1793628339_11-09-2026.pdf",
+  "https://wildwoodnj.gov/uploads/documents/1796654857_12-14-2026.pdf"
  ],
  "ww-redevelopment": [
   "https://wildwoodnj.gov/uploadfiles/Mural-Artist-2023-Submission-Form.pdf",

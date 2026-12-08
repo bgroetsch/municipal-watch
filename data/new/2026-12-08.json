@@ -1,0 +1,236 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 348072,
+  "chars": 2199,
+  "context": "09/24/2026 Zoning Board Meeting 09/24/2026 @ 06:00PM\n2026-09-24\n20260924060000\nAll Day\n2026-09-24 06:00:00\nThursday September 24, 2026\nSeptember 24, 2026\n06:00 PM\n643 Washington St\n\nCape May\nNew Jerse",
+  "entity": "Cape May City",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F24%2F2026&end_date=01%2F22%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "a4b489514eb7",
+  "kind": "minutes",
+  "link_text": "10-20-2026 Special Meeting Minutes.pdf",
+  "ocr": true,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/a4b489514eb7.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/44838/minutes/ba2553790b1e4dc39f830aea3d0592f1.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 856242,
+  "chars": 6421,
+  "context": "09/24/2026 Zoning Board Meeting 09/24/2026 @ 06:00PM\n2026-09-24\n20260924060000\nAll Day\n2026-09-24 06:00:00\nThursday September 24, 2026\nSeptember 24, 2026\n06:00 PM\n643 Washington St\n\nCape May\nNew Jerse",
+  "entity": "Cape May City",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F24%2F2026&end_date=01%2F22%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "66afb5055852",
+  "kind": "minutes",
+  "link_text": "10-20-2026 Regular Meeting Minutes.pdf",
+  "ocr": true,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/66afb5055852.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42176/minutes/cd8add1d3a964a5e9c6091c608c91e42.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 735141,
+  "chars": 4926,
+  "context": "09/24/2026 Zoning Board Meeting 09/24/2026 @ 06:00PM\n2026-09-24\n20260924060000\nAll Day\n2026-09-24 06:00:00\nThursday September 24, 2026\nSeptember 24, 2026\n06:00 PM\n643 Washington St\n\nCape May\nNew Jerse",
+  "entity": "Cape May City",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F24%2F2026&end_date=01%2F22%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "b37281a13e1e",
+  "kind": "minutes",
+  "link_text": "11-02-2026 Regular Meeting Minutes.pdf",
+  "ocr": true,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/b37281a13e1e.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42177/minutes/0cf278eb4c714f75a46a0a6da8110a97.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 60116,
+  "chars": 1343,
+  "context": "09/24/2026 Zoning Board Meeting 09/24/2026 @ 06:00PM\n2026-09-24\n20260924060000\nAll Day\n2026-09-24 06:00:00\nThursday September 24, 2026\nSeptember 24, 2026\n06:00 PM\n643 Washington St\n\nCape May\nNew Jerse",
+  "entity": "Cape May City",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F24%2F2026&end_date=01%2F22%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "18d6dfdffd2f",
+  "kind": "agenda",
+  "link_text": "STC AGENDA December 9 2026.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/18d6dfdffd2f.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42350/agendas/80a013c95c1d44d9aec8b45a82b6cfda.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning/Zoning Board",
+   "Historic Preservation Commission",
+   "other boards"
+  ],
+  "bytes": 292957,
+  "chars": 1429,
+  "context": "Documents | Select an item pdf 12-09-2026 - BOC Agenda (\n                                                                                                            pdf,                                           ",
+  "entity": "West Cape May",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11.html",
+  "id": "ceb6444e9ed1",
+  "kind": "agenda",
+  "link_text": "pdf 12-09-2026 - BOC Agenda (\n                                                                                                            pdf,                                                          ",
+  "ocr": false,
+  "source_id": "wcm-legal-notices",
+  "text_path": "docs/2026/wcm-legal-notices/ceb6444e9ed1.txt",
+  "url": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2074-12-09-2026-boc-agenda/file.html"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning/Zoning Board",
+   "Historic Preservation Commission",
+   "other boards"
+  ],
+  "bytes": 253201,
+  "chars": 1748,
+  "context": "Documents | Select an item pdf 12-08-2026 - STC Agenda (\n                                                                                                            pdf,                                           ",
+  "entity": "West Cape May",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11.html",
+  "id": "a747c806c769",
+  "kind": "agenda",
+  "link_text": "pdf 12-08-2026 - STC Agenda (\n                                                                                                            pdf,                                                          ",
+  "ocr": false,
+  "source_id": "wcm-legal-notices",
+  "text_path": "docs/2026/wcm-legal-notices/a747c806c769.txt",
+  "url": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2073-12-08-2026-stc-agenda/file.html"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 115706,
+  "chars": 468,
+  "context": "CURRENT NOTICES | Tax Assessor Notice - Posted December 4th 2026",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://capemaypoint.org/publicnotices.php",
+  "id": "44e619f3d671",
+  "kind": "notice",
+  "link_text": "Tax Assessor Notice",
+  "ocr": false,
+  "source_id": "cmp-notices",
+  "text_path": "docs/2026/cmp-notices/44e619f3d671.txt",
+  "url": "https://capemaypoint.org/uploaded_files/publicnotices/BOROUGH%20OF%20CAPE%20MAY%20POINT%20ASSESSOR.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 208024,
+  "chars": 31477,
+  "context": "CANCELLED | December 7, 2026 Detailed Agenda Bill List A 12.07.2026 Bill List B 12.07.2026",
+  "entity": "Middle Township",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "7d4c174f165b",
+  "kind": "agenda",
+  "link_text": "Detailed Agenda",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/7d4c174f165b.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/12-7-Public-Agenda-1.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board"
+  ],
+  "bytes": 68099,
+  "chars": 2243,
+  "context": ", | Tuesday December 8, 2026 PB Agenda 12.08.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://middletownship.com/departments/zoning-office/planning/planning-board-meeting-dates/",
+  "id": "e375f1dc7d5e",
+  "kind": "agenda",
+  "link_text": "PB Agenda 12.08.26",
+  "ocr": false,
+  "source_id": "mt-pb-agendas",
+  "text_path": "docs/2026/mt-pb-agendas/e375f1dc7d5e.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/PB-12.08.26-1.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners"
+  ],
+  "bytes": 135954,
+  "chars": 815,
+  "context": "commissionersmeetings >\n            2026 | December 9, 2026 | Agenda / ABC Meeting - 12/7/26",
+  "entity": "Wildwood",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2026",
+  "id": "8b159716a140",
+  "kind": "agenda",
+  "link_text": "December 9, 2026 | Agenda / ABC Meeting",
+  "ocr": false,
+  "source_id": "ww-commissioners",
+  "text_path": "docs/2026/ww-commissioners/8b159716a140.txt",
+  "url": "https://wildwoodnj.gov/uploads/documents/1796675788_ABC%20Agenda.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners"
+  ],
+  "bytes": 83032,
+  "chars": 6363,
+  "context": "commissionersmeetings >\n            2026 | December 9, 2026 | Agenda | Board of Commissioners - 12/7/26",
+  "entity": "Wildwood",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2026",
+  "id": "ab1187f1d110",
+  "kind": "agenda",
+  "link_text": "December 9, 2026 | Agenda | Board of Commissioners",
+  "ocr": false,
+  "source_id": "ww-commissioners",
+  "text_path": "docs/2026/ww-commissioners/ab1187f1d110.txt",
+  "url": "https://wildwoodnj.gov/uploads/documents/1796675893_Agenda.pdf"
+ },
+ {
+  "bodies": [
+   "Planning/Zoning Board"
+  ],
+  "bytes": 145538,
+  "chars": 913,
+  "context": "planningzoningboardofadjustment >\n            2026 | P/Z Board Agenda-December 14, 2026 - 12/7/26",
+  "entity": "Wildwood",
+  "found_at": "2026-12-08T09:44:48+00:00",
+  "found_on": "https://wildwoodnj.gov/documentcenter/23/planningzoningboardofadjustment/2026",
+  "id": "50489a044192",
+  "kind": "agenda",
+  "link_text": "P/Z Board Agenda-December 14, 2026",
+  "ocr": false,
+  "source_id": "ww-planning-zoning",
+  "text_path": "docs/2026/ww-planning-zoning/50489a044192.txt",
+  "url": "https://wildwoodnj.gov/uploads/documents/1796654857_12-14-2026.pdf"
+ }
+]
