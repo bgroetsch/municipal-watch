@@ -1,0 +1,189 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 60623,
+  "chars": 1413,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F25%2F2026&end_date=01%2F23%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "2a4a8d23f88c",
+  "kind": "agenda",
+  "link_text": "STC AGENDA December 9 2026 - Revised.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/2a4a8d23f88c.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42350/agendas/3301401fc1f240979f142b9a9a8e1e43.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning/Zoning Board",
+   "Historic Preservation Commission",
+   "other boards"
+  ],
+  "bytes": 513968,
+  "chars": 2321,
+  "context": "Documents | Select an item pdf 12-10-2026 - HPC Agenda (\n                                                                                                            pdf,                                           ",
+  "entity": "West Cape May",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11.html",
+  "id": "fd67b0cb4d6c",
+  "kind": "agenda",
+  "link_text": "pdf 12-10-2026 - HPC Agenda (\n                                                                                                            pdf,                                                          ",
+  "ocr": false,
+  "source_id": "wcm-legal-notices",
+  "text_path": "docs/2026/wcm-legal-notices/fd67b0cb4d6c.txt",
+  "url": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2075-12-10-2026-hpc-agenda/file.html"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 116912,
+  "chars": 2604,
+  "context": "2026 (17) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "8df503ced379",
+  "kind": "agenda",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/8df503ced379.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/Agenda%2012-15-2026.pdf"
+ },
+ {
+  "bodies": [
+   "Township Council"
+  ],
+  "bytes": 108096,
+  "chars": 5390,
+  "context": "Resolutions | Minutes",
+  "entity": "Lower Township",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://townshipoflower.org/mayor.php",
+  "id": "9f7c5a263347",
+  "kind": "minutes",
+  "link_text": "Minutes",
+  "ocr": true,
+  "source_id": "lt-council",
+  "text_path": "docs/2026/lt-council/9f7c5a263347.txt",
+  "url": "https://townshipoflower.org/uploadfiles/1116%20minutes.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 48125,
+  "chars": 901,
+  "context": "PUBLIC NOTICES | Notice of Meeting Cancellation \u2013 12/21 Work Session",
+  "entity": "Middle Township",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "e5e8cbb26721",
+  "kind": "notice",
+  "link_text": "Notice of Meeting Cancellation \u2013 12/21 Work Session",
+  "ocr": false,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/e5e8cbb26721.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/MEETING-CANCELLATION-NOTICE-TO-PAPERS.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 366354,
+  "chars": 1800,
+  "context": "PUBLIC NOTICES | 508-26 Amending Resolution 06-26 \u2013 Redevelopment Counsel Services \u2013 Maley Givens Counsellors at Law \u2013 Posted 12.8.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "456670da88b2",
+  "kind": "resolution",
+  "link_text": "508-26 Amending Resolution 06-26 \u2013 Redevelopment Counsel Services \u2013 Maley Givens Counsellors at Law \u2013 Posted 12.8.26",
+  "ocr": true,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/456670da88b2.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/508-26-Amending-Resolution-06-26-Redevelopment-Counsel-Services-Maley-Givens-Counsellors-at-Law-Posted-12.8.26.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 297778,
+  "chars": 1400,
+  "context": "PUBLIC NOTICES | 513-26 Ratify Shared Services Agreement with the County of Cape May Department of Health \u2013 Posted 12.8.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "58af6ad33647",
+  "kind": "resolution",
+  "link_text": "513-26 Ratify Shared Services Agreement with the County of Cape May Department of Health \u2013 Posted 12.8.26",
+  "ocr": true,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/58af6ad33647.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/513-26-Ratify-Shared-Services-Agreement-with-the-County-of-Cape-May-Department-of-Health-Posted-12.8.26.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 421754,
+  "chars": 2294,
+  "context": "PUBLIC NOTICES | 517-26 Award of Contract \u2013 Lead Paint Inspector \u2013 LEw Environmental, LLC \u2013 Posted 12.8.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "931a527a3c5c",
+  "kind": "resolution",
+  "link_text": "517-26 Award of Contract \u2013 Lead Paint Inspector \u2013 LEw Environmental, LLC \u2013 Posted 12.8.26",
+  "ocr": true,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/931a527a3c5c.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/517-26-Award-of-Contract-Lead-Paint-Inspector-LEw-Environmental-LLC-Posted-12.8.26.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 440063,
+  "chars": 2423,
+  "context": "PUBLIC NOTICES | 518-26 Award of Contract \u2013 Off-Duty Police Admin Services \u2013 Off-Duty Management \u2013 Posted 12.8.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "53b830a54067",
+  "kind": "resolution",
+  "link_text": "518-26 Award of Contract \u2013 Off-Duty Police Admin Services \u2013 Off-Duty Management \u2013 Posted 12.8.26",
+  "ocr": true,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/53b830a54067.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/518-26-Award-of-Contract-Off-Duty-Police-Admin-Services-Off-Duty-Management-Posted-12.8.26.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 438644,
+  "chars": 2420,
+  "context": "PUBLIC NOTICES | 519-26 Award of Bid \u2013 Snow & Debris Removal \u2013 H4 Enterprises, LLC \u2013 Posted 12.8.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-09T09:44:41+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "b1e2b87ed63c",
+  "kind": "resolution",
+  "link_text": "519-26 Award of Bid \u2013 Snow & Debris Removal \u2013 H4 Enterprises, LLC \u2013 Posted 12.8.26",
+  "ocr": true,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/b1e2b87ed63c.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/519-26-Award-of-Bid-Snow-Debris-Removal-H4-Enterprises-LLC-Posted-12.8.26.pdf"
+ }
+]
