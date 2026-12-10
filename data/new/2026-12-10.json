@@ -1,0 +1,177 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 250440,
+  "chars": 19338,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F26%2F2026&end_date=01%2F24%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "e2079f52a091",
+  "kind": "minutes",
+  "link_text": "Zoning Board Minutes 10-22-2026.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/e2079f52a091.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42369/minutes/d3d80c1dac444c9aa58e162802d9af17.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning/Zoning Board",
+   "Historic Preservation Commission",
+   "other boards"
+  ],
+  "bytes": 261132,
+  "chars": 1101,
+  "context": "Documents | Select an item pdf 12-15-2026 - PZB Notice of Cancellation (\n                                                                                                            pdf,                           ",
+  "entity": "West Cape May",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11.html",
+  "id": "e1761ad158c0",
+  "kind": "notice",
+  "link_text": "pdf 12-15-2026 - PZB Notice of Cancellation (\n                                                                                                            pdf,                                          ",
+  "ocr": false,
+  "source_id": "wcm-legal-notices",
+  "text_path": "docs/2026/wcm-legal-notices/e1761ad158c0.txt",
+  "url": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2076-12-15-2026-pzb-notice-of-cancellation/file.html"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 110083,
+  "chars": 3439,
+  "context": "View \u25bc | View document",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "62aa55761cea",
+  "kind": "notice",
+  "link_text": "View document",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/62aa55761cea.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/17-2026%20Salary%20Ordinance-2.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 133452,
+  "chars": 14801,
+  "context": "View \u25bc | View document",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "6193adc46c55",
+  "kind": "notice",
+  "link_text": "View document",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/6193adc46c55.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/16-2026%20Amend%20Ch%20150%20Zoning%20re%20signs%20and%20lighting-1.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 89775,
+  "chars": 3287,
+  "context": "View \u25bc | View document",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "47d33a327681",
+  "kind": "notice",
+  "link_text": "View document",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/47d33a327681.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/15-2026%20Amend%20Ch%2058%20Beaches%20re%20groups%20between%2010%20pm%20and%205%20am-2.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 77493,
+  "chars": 1970,
+  "context": "CURRENT NOTICES | Notice of Pending Ordinances 12.9.26 - Posted December 9th 2026",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://capemaypoint.org/publicnotices.php",
+  "id": "88b1c31caa1a",
+  "kind": "notice",
+  "link_text": "Notice of Pending Ordinances 12.9.26",
+  "ocr": false,
+  "source_id": "cmp-notices",
+  "text_path": "docs/2026/cmp-notices/88b1c31caa1a.txt",
+  "url": "https://capemaypoint.org/uploaded_files/publicnotices/PENDING%20ORDINANCE%20NOTICE-4.pdf"
+ },
+ {
+  "bodies": [
+   "Zoning Board"
+  ],
+  "bytes": 71952,
+  "chars": 2910,
+  "context": "Meetings are held on the 2 nd Thursday of the month | Thursday December 10, 2026 ZB Agenda 12.10.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://middletownship.com/departments/zoning-office/zoning/zoning-board-meeting-dates/",
+  "id": "db03416433d7",
+  "kind": "agenda",
+  "link_text": "ZB Agenda 12.10.26",
+  "ocr": false,
+  "source_id": "mt-zb-agendas",
+  "text_path": "docs/2026/mt-zb-agendas/db03416433d7.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/ZB-12.10.26.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 8005,
+  "chars": 380,
+  "context": "PUBLIC NOTICES | ADVERTISEMENT FOR REORGANIZATION 2027 Posted 12.9.26",
+  "entity": "Middle Township",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "3f6b55500ca5",
+  "kind": "notice",
+  "link_text": "ADVERTISEMENT FOR REORGANIZATION 2027 Posted 12.9.26",
+  "ocr": false,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/3f6b55500ca5.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/ADVERTISEMENT-FOR-REORGANIZATION-2027-Posted-12.9.26-2.pdf"
+ },
+ {
+  "bodies": [
+   "Board of County Commissioners",
+   "Planning Board",
+   "Development Review Committee",
+   "Agricultural Development Board (farmland)",
+   "Open Space Review Board"
+  ],
+  "bytes": 156906,
+  "chars": 18242,
+  "context": "Nov 24, 2026 | Nov 24, 2026 \u2014\u2009Amended Nov 25, 2026 10:26 AM Board of County Commissioners Regular Meeting Agenda 11-24-2026 Download\u00a0\u25bc Agenda Previous Versions",
+  "entity": "Cape May County",
+  "found_at": "2026-12-10T09:45:09+00:00",
+  "found_on": "https://www.capemaycountynj.gov/AgendaCenter",
+  "id": "12a31ea8970b",
+  "kind": "minutes",
+  "link_text": "",
+  "ocr": false,
+  "source_id": "county-agenda-center",
+  "text_path": "docs/2026/county-agenda-center/12a31ea8970b.txt",
+  "url": "https://www.capemaycountynj.gov/AgendaCenter/ViewFile/Minutes/_11242026-1640"
+ }
+]
