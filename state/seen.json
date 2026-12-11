@@ -880,6 +880,7 @@
   "https://capemaypoint.org/uploaded_files/document/2026/11%20EC%20AGENDA%20November%202026.docx-2.pdf",
   "https://capemaypoint.org/uploaded_files/document/2026/11-10-26-1.pdf",
   "https://capemaypoint.org/uploaded_files/document/2026/11-10-26.pdf",
+  "https://capemaypoint.org/uploaded_files/document/2026/11-24-26-1.pdf",
   "https://capemaypoint.org/uploaded_files/document/2026/11-24-26.pdf",
   "https://capemaypoint.org/uploaded_files/document/2026/12-8-26.pdf",
   "https://capemaypoint.org/uploaded_files/document/2026/2%20EC%20AGENDA%20February%202026.docx.pdf",
@@ -1596,6 +1597,7 @@
   "https://townshipoflower.org/uploadfiles/PB%20DRAFT%20Feb%2026.docx",
   "https://townshipoflower.org/uploadfiles/PB%20DRAFT%20Jan%2026.docx",
   "https://townshipoflower.org/uploadfiles/PB%20DRAFT%20Mar%2026.docx",
+  "https://townshipoflower.org/uploadfiles/PB%20December%2026%20Agenda%20Revised.pdf",
   "https://townshipoflower.org/uploadfiles/PB%20December%2026%20Agenda.pdf",
   "https://townshipoflower.org/uploadfiles/PB%20July%2026%20NoD%20Revised.pdf",
   "https://townshipoflower.org/uploadfiles/PB%20July%2026.pdf",
@@ -1892,6 +1894,7 @@
   "https://middletownship.com/wp-content/uploads/2026/11/Notice-of-Re-Intro-Ordinance-1751-26-Date-posted-11-19-2026.pdf",
   "https://middletownship.com/wp-content/uploads/2026/11/Tax-Notice.pdf",
   "https://middletownship.com/wp-content/uploads/2026/11/Tax-Sale-List-11_17.pdf",
+  "https://middletownship.com/wp-content/uploads/2026/12/12.08.26-Action-Taken.pdf",
   "https://middletownship.com/wp-content/uploads/2026/12/508-26-Amending-Resolution-06-26-Redevelopment-Counsel-Services-Maley-Givens-Counsellors-at-Law-Posted-12.8.26.pdf",
   "https://middletownship.com/wp-content/uploads/2026/12/513-26-Ratify-Shared-Services-Agreement-with-the-County-of-Cape-May-Department-of-Health-Posted-12.8.26.pdf",
   "https://middletownship.com/wp-content/uploads/2026/12/517-26-Award-of-Contract-Lead-Paint-Inspector-LEw-Environmental-LLC-Posted-12.8.26.pdf",
@@ -2153,7 +2156,8 @@
   "https://northwildwood.com/wp-content/uploads/2026/09/PB-June-2026-Meeting-minutes.pdf",
   "https://northwildwood.com/wp-content/uploads/2026/09/pb_agenda_September_2026.pdf",
   "https://northwildwood.com/wp-content/uploads/2026/11/PB-Oct-2026-Meeting-minutes.pdf",
-  "https://northwildwood.com/wp-content/uploads/2026/11/pb_agenda_November2026.pdf"
+  "https://northwildwood.com/wp-content/uploads/2026/11/pb_agenda_November2026.pdf",
+  "https://northwildwood.com/wp-content/uploads/2026/12/pb_agenda_December2026.pdf"
  ],
  "wc-agendas": [
   "https://wildwoodcrest.org/announcements/planningboard/1-10-18-agenda.pdf",
@@ -3007,7 +3011,9 @@
   "https://wildwoodnj.gov/uploads/documents/1795207223_Agenda.pdf",
   "https://wildwoodnj.gov/uploads/documents/1795612146_November%2010,%202026%20Regular%20Minutes.pdf",
   "https://wildwoodnj.gov/uploads/documents/1796675788_ABC%20Agenda.pdf",
-  "https://wildwoodnj.gov/uploads/documents/1796675893_Agenda.pdf"
+  "https://wildwoodnj.gov/uploads/documents/1796675893_Agenda.pdf",
+  "https://wildwoodnj.gov/uploads/documents/1796907605_November%2024,%202026%20Regular%20Minutes.pdf",
+  "https://wildwoodnj.gov/uploads/documents/1796907792_October%2014,%202026%20ABC%20Minutes.pdf"
  ],
  "ww-notices": [
   "https://wildwoodnj.gov/publicnotice/1773154489_Midtown%20Properties%20LLC%2035-25.pdf",
@@ -3242,6 +3248,18 @@
   "https://wildwoodnj.gov/publicnotice/1795614481_Resolution%20No.%20465-11-26%20-%20Authorizing%20Professional%20Services%20Agreement%20with%20DeBlasio%20&%20Associates%20for%20the%20development%20of%20the%20Back%20Bay%20Roadway.pdf",
   "https://wildwoodnj.gov/publicnotice/1795614597_Resolution%20No.%20473-11-26%20-%20Awarding%20Bid%20Contract%20to%20Badger%20Meter%20Inc.,%20for%20the%20Water%20Meters%20and%20Parts.pdf",
   "https://wildwoodnj.gov/publicnotice/1796304116_Notice%20of%20Advertisement%20and%20Notice%20to%20Bidders%20for%20Otten's%20Harbor%20Flood%20Mitigation%20Projecy%20-%20Bulkhead%20Improvements.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796909361_Ordinance%20No.%201369-26,%20Amedning%20the%20General%20Ordiance%20Establishing%20No%20Wake%20Restrictions%20for%20Motor%20Vehicles%20on%20Flooded%20Roadways%20-%20Pending.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796909619_Ordinance%20No.%201370-26,%20Establishing%20Titles%20and%20Salary%20Ranges%20for%20Officers%20and%20Employees%20of%20the%20City%20of%20Wildwood%20-%20Pending.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796909829_Resolution%20No.%20477-12-26%20-%20Awarding%20Emergency%20Repair%20Contract%20to%20Perna%20Finnigan,%20Inc.%20for%20Sewer%20Repairs%20at%20Wildwood%20Avenue.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796909930_Resolution%20No.%20478-12-26%20-%20Awarding%20Emergency%20Reapir%20Contract%20to%20Perna%20Finnigan,%20Inc.%20for%20Sewer%20Repairs%20at%20Pine%20and%20Pacific%20Avenue.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796910096_Resolution%20No.%20481-12-26%20-%20Awarding%20Bid%20Contract%20to%20Carla%20Lewis%20for%20Concession%20Contract%20to%20provide%20Fitness%20Yoga%20Classes%20on%20the%20City%20Beach%20-%202027-2030.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796910199_Resolution%20No.%20482-12-26%20-%20Awarding%20Bid%20Contract%20to%20Billy's%20Beach%20Services%20for%20Concession%20Contract%20to%20provided%20Chairs%20and%20Umbrella%20Rentals%20on%20the%20City%20Beach%202027%20-%202030.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796910358_Notice%20of%20Advertisement%20and%20Notice%20to%20Bidders%20for%20Conession%20Contract%20to%20Sell%20Ice%20Cream%20on%20the%20City%20Beach.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796910477_Notice%20of%20Advertisement%20and%20Notice%20to%20Bidders%20for%20Concession%20Contract%20to%20sell%20Iced%20Coffee%20on%20the%20City%20Beach.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796910755_Resolution%20No.%20487-12-26%20-%20Approving%20Change%20Order%20No.%203,%20Fed%20M.%20Schiavone%20Construction,%20Inc,%20Landfill%20Closure%20Plan%20Critical%20Wildlife%20Habitat%20Plantings%20and%20Pathway.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796910889_Resolution%20NO.%20488-12-26%20-%20Amending%20Contract%20wit%20Core%20and%20Main%20for%20the%20purchase%20of%20Water%20Works%20Service%20Goods,%20%20Meter%20Settings,%20Curb%20Stops,%20Repair%20Clamps.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796911053_Resolution%20NO.%20492-12-26%20-%20Authorizing%20Emergency%20Contract%20with%20Anzelone%20Electric%20Company%20for%20Emergency%20Damaged%20Electrical%20Main%20Service%20at%20the%20Recreation%20Center.pdf",
+  "https://wildwoodnj.gov/publicnotice/1796911102_Notice%20of%20Change%20in%20Public%20Notice%20Procedure.pdf",
   "https://wildwoodnj.gov/uploadfiles/Bond-Ordinance-No-1348-26-Pending.pdf",
   "https://wildwoodnj.gov/uploadfiles/FY2026-Small-Cities-FH-Program-Notice-Publication.pdf",
   "https://wildwoodnj.gov/uploadfiles/Ordinance-No-1346-26-Final.pdf",

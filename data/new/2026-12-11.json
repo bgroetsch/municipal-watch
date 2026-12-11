@@ -1,0 +1,328 @@
+[
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 109041,
+  "chars": 4487,
+  "context": "2026 (46) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "828ec6cfb073",
+  "kind": "minutes",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/828ec6cfb073.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/11-24-26-1.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 184016,
+  "chars": 2655,
+  "context": "2026 | Revised Agenda | Minutes | Decisions",
+  "entity": "Lower Township",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://townshipoflower.org/planning-zoning.php",
+  "id": "d70b3a09de46",
+  "kind": "agenda",
+  "link_text": "Revised Agenda",
+  "ocr": false,
+  "source_id": "lt-planning-zoning",
+  "text_path": "docs/2026/lt-planning-zoning/d70b3a09de46.txt",
+  "url": "https://townshipoflower.org/uploadfiles/PB%20December%2026%20Agenda%20Revised.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 141016,
+  "chars": 1469,
+  "context": "PUBLIC NOTICES | 12.08.26 Action Taken Middle Township Planning Board",
+  "entity": "Middle Township",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "ba02c45feb1c",
+  "kind": "notice",
+  "link_text": "12.08.26 Action Taken Middle Township Planning Board",
+  "ocr": false,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/ba02c45feb1c.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/12.08.26-Action-Taken.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners"
+  ],
+  "bytes": 138025,
+  "chars": 7634,
+  "context": "commissionersmeetings >\n            2026 | November 24, 2026 | Minutes | Board of Commissioners - 12/10/26",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2026",
+  "id": "2ec475ca7885",
+  "kind": "minutes",
+  "link_text": "November 24, 2026 | Minutes | Board of Commissioners",
+  "ocr": false,
+  "source_id": "ww-commissioners",
+  "text_path": "docs/2026/ww-commissioners/2ec475ca7885.txt",
+  "url": "https://wildwoodnj.gov/uploads/documents/1796907605_November%2024,%202026%20Regular%20Minutes.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners"
+  ],
+  "bytes": 91698,
+  "chars": 2220,
+  "context": "commissionersmeetings >\n            2026 | October 14, 2026 | ABC Minutes | Local ABC Issuing Authority | Board of Commissioners - 12/10/26",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2026",
+  "id": "34ac814eb416",
+  "kind": "minutes",
+  "link_text": "October 14, 2026 | ABC Minutes | Local ABC Issuing Authority | Board of Commissioners",
+  "ocr": false,
+  "source_id": "ww-commissioners",
+  "text_path": "docs/2026/ww-commissioners/34ac814eb416.txt",
+  "url": "https://wildwoodnj.gov/uploads/documents/1796907792_October%2014,%202026%20ABC%20Minutes.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 94154,
+  "chars": 892,
+  "context": "Public Notices | Notice of Change in Public Notice Procedure - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "8466717f94d0",
+  "kind": "notice",
+  "link_text": "Notice of Change in Public Notice Procedure",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/8466717f94d0.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796911102_Notice%20of%20Change%20in%20Public%20Notice%20Procedure.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 126169,
+  "chars": 3777,
+  "context": "Public Notices | Resolution No. 492-12-26 -  Authorizing Emergency Contract with Anzelone Electric Company for Emergency Damaged Electrical Main Service at the Recreation Center - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "62b0cc685220",
+  "kind": "resolution",
+  "link_text": "Resolution No. 492-12-26 -  Authorizing Emergency Contract with Anzelone Electric Company for Emergency Damaged Electrical Main Service at the Recreation Center",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/62b0cc685220.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796911053_Resolution%20NO.%20492-12-26%20-%20Authorizing%20Emergency%20Contract%20with%20Anzelone%20Electric%20Company%20for%20Emergency%20Damaged%20Electrical%20Main%20Service%20at%20the%20Recreation%20Center.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 96591,
+  "chars": 2558,
+  "context": "Public Notices | Resolution No. 488-12-26 -  Amending Contract with Core & Main for the purchase of Water Works Service Goods, Meter Setters, Curb Stops, Repair Clamps, and other various related parts - Posted 12/10/2",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "b643733d5eeb",
+  "kind": "resolution",
+  "link_text": "Resolution No. 488-12-26 -  Amending Contract with Core & Main for the purchase of Water Works Service Goods, Meter Setters, Curb Stops, Repair Clamps, and other various related parts",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/b643733d5eeb.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796910889_Resolution%20NO.%20488-12-26%20-%20Amending%20Contract%20wit%20Core%20and%20Main%20for%20the%20purchase%20of%20Water%20Works%20Service%20Goods,%20%20Meter%20Settings,%20Curb%20Stops,%20Repair%20Clamps.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 118048,
+  "chars": 4195,
+  "context": "Public Notices | Resolution No. 487-12-26, Change Order No 3 as submitted by Fred M Schiavone, LCP Critical Wildlife Habitat Plantings & Pathway/Walkway Final Surfacing - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "edcb20606170",
+  "kind": "resolution",
+  "link_text": "Resolution No. 487-12-26, Change Order No 3 as submitted by Fred M Schiavone, LCP Critical Wildlife Habitat Plantings & Pathway/Walkway Final Surfacing",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/edcb20606170.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796910755_Resolution%20No.%20487-12-26%20-%20Approving%20Change%20Order%20No.%203,%20Fed%20M.%20Schiavone%20Construction,%20Inc,%20Landfill%20Closure%20Plan%20Critical%20Wildlife%20Habitat%20Plantings%20and%20Pathway.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 87719,
+  "chars": 859,
+  "context": "Public Notices | Notice of Advertisement and Notice to Bidders for Concession Contract to Sell Iced Coffee on the City Beach - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "97d0b23eafd1",
+  "kind": "notice",
+  "link_text": "Notice of Advertisement and Notice to Bidders for Concession Contract to Sell Iced Coffee on the City Beach",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/97d0b23eafd1.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796910477_Notice%20of%20Advertisement%20and%20Notice%20to%20Bidders%20for%20Concession%20Contract%20to%20sell%20Iced%20Coffee%20on%20the%20City%20Beach.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 87798,
+  "chars": 858,
+  "context": "Public Notices | Notice of Advertisement and Notice to Bidders for Concession Contract to Sell Ice Cream on the City Beach - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "c912964374da",
+  "kind": "notice",
+  "link_text": "Notice of Advertisement and Notice to Bidders for Concession Contract to Sell Ice Cream on the City Beach",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/c912964374da.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796910358_Notice%20of%20Advertisement%20and%20Notice%20to%20Bidders%20for%20Conession%20Contract%20to%20Sell%20Ice%20Cream%20on%20the%20City%20Beach.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 134935,
+  "chars": 4034,
+  "context": "Public Notices | Resolution No. 482-12-26 - Awarding Bid Contract to Billy's Beach Service for Concession Contract to provided Chair and Umbrella Rentals on the City Beach (2027-2030) - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "96a80905fcf8",
+  "kind": "resolution",
+  "link_text": "Resolution No. 482-12-26 - Awarding Bid Contract to Billy's Beach Service for Concession Contract to provided Chair and Umbrella Rentals on the City Beach (2027-2030)",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/96a80905fcf8.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796910199_Resolution%20No.%20482-12-26%20-%20Awarding%20Bid%20Contract%20to%20Billy's%20Beach%20Services%20for%20Concession%20Contract%20to%20provided%20Chairs%20and%20Umbrella%20Rentals%20on%20the%20City%20Beach%202027%20-%202030.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 115663,
+  "chars": 3718,
+  "context": "Public Notices | Resolution No. 481-12-26 - Awarding Bid Contract to Charla Lewis for Concession Contract to provided Fitness/Yoga Classes on the City Beach (2027-2030) - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "edc67ad8fa44",
+  "kind": "resolution",
+  "link_text": "Resolution No. 481-12-26 - Awarding Bid Contract to Charla Lewis for Concession Contract to provided Fitness/Yoga Classes on the City Beach (2027-2030)",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/edc67ad8fa44.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796910096_Resolution%20No.%20481-12-26%20-%20Awarding%20Bid%20Contract%20to%20Carla%20Lewis%20for%20Concession%20Contract%20to%20provide%20Fitness%20Yoga%20Classes%20on%20the%20City%20Beach%20-%202027-2030.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 115722,
+  "chars": 3810,
+  "context": "Public Notices | Resolution No. 478-12-26 - Awarding Emergency Repairs Contract to Perna Finnigan, Inc. for Sewer Repairs at Pine  and Pacific Avenues - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "11b148bcbf5a",
+  "kind": "resolution",
+  "link_text": "Resolution No. 478-12-26 - Awarding Emergency Repairs Contract to Perna Finnigan, Inc. for Sewer Repairs at Pine  and Pacific Avenues",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/11b148bcbf5a.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796909930_Resolution%20No.%20478-12-26%20-%20Awarding%20Emergency%20Reapir%20Contract%20to%20Perna%20Finnigan,%20Inc.%20for%20Sewer%20Repairs%20at%20Pine%20and%20Pacific%20Avenue.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 116761,
+  "chars": 3954,
+  "context": "Public Notices | Resolution No. 477-12-26 -  Awarding Emergency Repair Contract to Perna Finnigan, Inc. for Sewer Repairs at Wildwood Avenue - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "350daca813fa",
+  "kind": "resolution",
+  "link_text": "Resolution No. 477-12-26 -  Awarding Emergency Repair Contract to Perna Finnigan, Inc. for Sewer Repairs at Wildwood Avenue",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/350daca813fa.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796909829_Resolution%20No.%20477-12-26%20-%20Awarding%20Emergency%20Repair%20Contract%20to%20Perna%20Finnigan,%20Inc.%20for%20Sewer%20Repairs%20at%20Wildwood%20Avenue.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 85214,
+  "chars": 1386,
+  "context": "Public Notices | Ordinance No. 1370-26, Establishing Titles and Salary Ranges for Officers and Employees of the City of Wildwood - Pending - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "5a0c1c7a057a",
+  "kind": "notice",
+  "link_text": "Ordinance No. 1370-26, Establishing Titles and Salary Ranges for Officers and Employees of the City of Wildwood - Pending",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/5a0c1c7a057a.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796909619_Ordinance%20No.%201370-26,%20Establishing%20Titles%20and%20Salary%20Ranges%20for%20Officers%20and%20Employees%20of%20the%20City%20of%20Wildwood%20-%20Pending.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 85449,
+  "chars": 1355,
+  "context": "Public Notices | Ordinance No. 1369-26, Amending the General Ordinances Establishing No-Wake Restrictions for Motor Vehicles on Flooded Roadways - Pending - Posted 12/10/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "e04054aabdcc",
+  "kind": "notice",
+  "link_text": "Ordinance No. 1369-26, Amending the General Ordinances Establishing No-Wake Restrictions for Motor Vehicles on Flooded Roadways - Pending",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/e04054aabdcc.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1796909361_Ordinance%20No.%201369-26,%20Amedning%20the%20General%20Ordiance%20Establishing%20No%20Wake%20Restrictions%20for%20Motor%20Vehicles%20on%20Flooded%20Roadways%20-%20Pending.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board"
+  ],
+  "bytes": 150540,
+  "chars": 3379,
+  "context": "2026 Planning Board Agendas | December 16, 2026 Planning Board Agenda",
+  "entity": "North Wildwood",
+  "found_at": "2026-12-11T09:45:05+00:00",
+  "found_on": "https://northwildwood.com/departments/zoningplanning-board/planning-board-agendas-minutes/",
+  "id": "feac801c6b3f",
+  "kind": "decision",
+  "link_text": "December 16, 2026 Planning Board Agenda",
+  "ocr": false,
+  "source_id": "nw-planning",
+  "text_path": "docs/2026/nw-planning/feac801c6b3f.txt",
+  "url": "https://northwildwood.com/wp-content/uploads/2026/12/pb_agenda_December2026.pdf"
+ }
+]
