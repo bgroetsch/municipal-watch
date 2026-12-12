@@ -1,0 +1,66 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 163744,
+  "chars": 6149,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-12T09:46:17+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F28%2F2026&end_date=01%2F26%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "4cf85694fd61",
+  "kind": "agenda",
+  "link_text": "12-15-2026 Regular Meeting Agenda.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/4cf85694fd61.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42180/agendas/b8fa8321024b42569c7bde6ef39a7bc4.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 41284722,
+  "chars": 45889,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-12T09:46:17+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=09%2F28%2F2026&end_date=01%2F26%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "98f2f6436818",
+  "kind": "unknown",
+  "link_text": "12-15-2026 Website Attachments.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/98f2f6436818.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42180/attachments/81abec4085234f779ac823dfc2a93e9b.pdf"
+ },
+ {
+  "bodies": [
+   "Board of County Commissioners",
+   "Planning Board",
+   "Development Review Committee",
+   "Agricultural Development Board (farmland)",
+   "Open Space Review Board"
+  ],
+  "bytes": 149192,
+  "chars": 9032,
+  "context": "Dec 15, 2026 | Board of County Commissioners Regular Meeting Agenda 12-15-2026",
+  "entity": "Cape May County",
+  "found_at": "2026-12-12T09:46:17+00:00",
+  "found_on": "https://www.capemaycountynj.gov/AgendaCenter",
+  "id": "9b124f61c5dd",
+  "kind": "minutes",
+  "link_text": "Board of County Commissioners Regular Meeting Agenda 12-15-2026",
+  "ocr": false,
+  "source_id": "county-agenda-center",
+  "text_path": "docs/2026/county-agenda-center/9b124f61c5dd.txt",
+  "url": "https://www.capemaycountynj.gov/AgendaCenter/ViewFile/Agenda/_12152026-1644"
+ }
+]

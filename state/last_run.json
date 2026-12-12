@@ -1,6 +1,27 @@
 {
- "failing": [],
- "finished": "2026-12-11T09:45:05+00:00",
- "new_documents": 18,
+ "failing": [
+  "cmp-documents",
+  "cmp-notices",
+  "lt-council",
+  "lt-notices",
+  "lt-planning-zoning",
+  "mt-committee-agendas",
+  "mt-committee-minutes",
+  "mt-notices",
+  "mt-pb-agendas",
+  "mt-pb-minutes",
+  "mt-zb-agendas",
+  "mt-zb-minutes",
+  "nw-council",
+  "nw-planning",
+  "wc-agendas",
+  "wc-minutes",
+  "ww-commissioners",
+  "ww-notices",
+  "ww-planning-zoning",
+  "ww-redevelopment"
+ ],
+ "finished": "2026-12-12T09:46:17+00:00",
+ "new_documents": 3,
  "sources": 25
 }
