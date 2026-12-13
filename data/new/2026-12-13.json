@@ -1,0 +1,77 @@
+[
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 5517964,
+  "chars": 14881,
+  "context": "2025 (9) | View document",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-13T09:46:15+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "8f1389d8c40e",
+  "kind": "unknown",
+  "link_text": "View document",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/8f1389d8c40e.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/Shade%20Trees,%20Evergreens%20and%20Small%20Trees%20Pamphlet.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 188933,
+  "chars": 30344,
+  "context": "2026 | Revised Agenda | Minutes | Decisions",
+  "entity": "Lower Township",
+  "found_at": "2026-12-13T09:46:15+00:00",
+  "found_on": "https://townshipoflower.org/planning-zoning.php",
+  "id": "f0183feddf7f",
+  "kind": "minutes",
+  "link_text": "Minutes",
+  "ocr": false,
+  "source_id": "lt-planning-zoning",
+  "text_path": "docs/2026/lt-planning-zoning/f0183feddf7f.txt",
+  "url": "https://townshipoflower.org/uploadfiles/PB%20NOV%2026%20Minutes.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 97169,
+  "chars": 2524,
+  "context": "2026 | Revised Agenda | Minutes | Decisions",
+  "entity": "Lower Township",
+  "found_at": "2026-12-13T09:46:15+00:00",
+  "found_on": "https://townshipoflower.org/planning-zoning.php",
+  "id": "1c52fed81328",
+  "kind": "decision",
+  "link_text": "Decisions",
+  "ocr": false,
+  "source_id": "lt-planning-zoning",
+  "text_path": "docs/2026/lt-planning-zoning/1c52fed81328.txt",
+  "url": "https://townshipoflower.org/uploadfiles/PB%20December%2026%20NoD.pdf"
+ },
+ {
+  "bodies": [
+   "City Council"
+  ],
+  "bytes": 4369739,
+  "chars": 172523,
+  "context": "2026 Council Agendas | December 15, 2026 Council Agenda",
+  "entity": "North Wildwood",
+  "found_at": "2026-12-13T09:46:15+00:00",
+  "found_on": "https://northwildwood.com/departments/city-clerk/council-schedule-agenda-and-minutes/",
+  "id": "4bb68c937c66",
+  "kind": "minutes",
+  "link_text": "December 15, 2026 Council Agenda",
+  "ocr": false,
+  "source_id": "nw-council",
+  "text_path": "docs/2026/nw-council/4bb68c937c66.txt",
+  "url": "https://northwildwood.com/wp-content/uploads/2026/12/AgendaPacket.pdf"
+ }
+]

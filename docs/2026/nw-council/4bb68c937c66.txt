@@ -1,0 +1,2478 @@
+SOURCE: https://northwildwood.com/wp-content/uploads/2026/12/AgendaPacket.pdf
+ENTITY: North Wildwood
+LINK TEXT: December 15, 2026 Council Agenda
+CONTEXT: 2026 Council Agendas | December 15, 2026 Council Agenda
+FOUND: 2026-12-13T09:46:15+00:00
+
+CITY OF NORTH WILDWOOD 
+ 
+NOTICE OF PROPOSED AGENDA OF COUNCIL MEETING  
+DECEMBER 15, 2026  
+REGULAR MEETING AT 10:00 AM 
+This is a proposed agenda which is subject to change by Mayor and Council without further notice. 
+ 
+ROLL CALL……..FLAG SALUTE……..MOMENT OF SILENCE. 
+ 
+MINUTES: APPROVAL OF MINUTES OF REGULAR MEETING OF DECEMBER 1, 2026  
+ 
+COMMUNICATIONS:   
+Receive & File: 
+COMCAST, RE: Fall 2026 Price Adjustments 
+NJMELJIF, RE: Community Risk Management Toolbox 
+CMCMUA, RE: Regional Pump Station Report (October)  
+THOMAS FLOUNDERS, RE: Objection to Tax Interest/Penalties 
+ 
+APPOINTMENTS: 
+272-26 Appointment of Municipal Judge (3-year Term beginning Jan. 1, 2027) 
+Recreation Dept.  
+ 
+REPORTS: 
+Various Depts. 
+ 
+RESOLUTIONS: 
+273-26 Authorizing Cancellation of Outstanding Checks 
+274-26 Appropriation Transfers during last 2 Months of Fiscal Year 
+275-26 Authorizing Return of Balance of Escrow Deposit 
+276-26 Authorizing Return of Balance of Escrow Deposit 
+277-26 Approving Shared Services Agreement w/ County for Health Dept. Services 
+278-26 Approving Shared Services Agreement w/ County for Senior Center at NW Rec 
+279-26 Awarding Contract – Public Works Buildings Site Preparation 
+280-26 Awarding Contract – Veteran’s Park Safety Improvements 
+281-26 Appointing Governing Body Representative to Boardwalk SID Board for Year 2027 
+282-26 Approving Submission of 2027 Lighthouse Management Plan to NJDEP 
+283-26 Designating Date and Time of 2027 Reorganization Meeting 
+ 
+VOUCHER LIST/FINANCE: Authorizing payment of all approved vouchers    
+    
+COUNCIL: 
+PUBLIC: 
+ADJOURNMENT:  
+ 
+Reorganization Meeting:  Tuesday, January 5, 2027 @ 10:00 a.m. 
+Next Regular Meeting:  Tuesday, January 19, 2027 @ 10:00 a.m. 
+
+
+
+
+
+
+
+
+
+Joseph V. Rizzuto, Executive Director  George W. Betts, Chair 
+      Barbara Prettyman, Vice Chair 
+      William G. Burns, Jr. 
+   Patricia A. Callinan 
+   Zeth Matalucci 
+   Tomaso Rotondi 
+  Salvatore Zampirri, Sr. 
+  
+Cape May County Municipal Utilities Authority 
+1523 Route 9 North, Cape May Court House, NJ 08210 
+Telephone: (609) 465-9026 ● Telefax: (609) 465-9025 
+www.cmcmua.com 
+       December 8, 2026 
+Mr. William Hanson, Director 
+CAPE MAY COUNTY PLANNING BOARD 
+County Administration Building 
+4 Moore Road 
+Cape May Court House, NJ  08210 
+ 
+RE: Regional Pump Station Flows – October 2026 
+Dear Mr. Hanson: 
+Enclosed please find the monthly meter and pump station flow calculation sheets for the Ocean City, Seven Mile Beach/Middle, 
+Wildwood/Lower and Cape May Regional System. 
+In addition to the flow meter details that have been provided in the past flow reports, a flow summary has been added to the first page 
+of the report.  The flow summary consists of two (2) tables which provide data in the form of the flow as a percentage of the total 
+received by the Authority.  The first table groups all flow meters associated with a billing party.  The second table provides the same 
+data with reference to each location to which the billing meter is associated.  The tables have been sorted to show highest to lowest 
+percent of total flow.  Future reports will contain these tables as well as an additional table for Quarter 1 combined flow percentage, 
+Quarters 1 and 2 combined flow percentage, Quarters 1, 2, and 3 combined flow percentage and then a year-end total flow percentage 
+table.  
+The Authority will continue to send out an estimated reallocation of user charges letter after the Quarter 3 flows have been issued in 
+October/November.   
+Please do not hesitate to call if you have any questions about this data. 
+ 
+       Very truly yours, 
+       CAPE MAY COUNTY 
+            MUNICIPAL UTILITIES AUTHORITY 
+                                                                                      
+ 
+       Joshua Palombo 
+       Wastewater Program Manager/Deputy Director 
+JP:amm 
+Attachments  
+cc: Ms. Patty Haigh 
+ Mr. John Feariheller 
+ Mr. Nicolas Mancuso, NJ American Water Company 
+ Mr. Andrew Previti – Maser Consulting P.A. 
+ Mr. Ralph Petrella, Jr., V.P. - Van Note Harvey Associates 
+ Mr. James MacLaren, Operator/Consultant- NJ Turnpike Authority 
+ Ms. Lauren Purdom – County of Cape May 
+The Public Works Departments of Avalon, Middle Township, North Wildwood, Sea Isle City, Stone Harbor, West Cape May and 
+Wildwood 
+The Administrators of Avalon, North Wildwood, Sea Isle City, Stone Harbor, West Wildwood and Wildwood 
+The CFOs of Cape May, Middle Township and Wildwood Crest 
+Mr. Ike Gandy, Committeeman – Township of Middle  
+Mr. James Norris, Committeeman – Township of Middle  
+Mr. Steven Mills, Superintendent, Middle Township Water & Sewer Dept. 
+Ms. Christine Gundersen, Finance Department – City of Ocean City 
+Mr. Mike Allegretto, City of Ocean City 
+Mr. Don Teefy, Asst. Superintendent - Water and Sewer Dept. – City of Sea Isle City  
+Mr. Bill Isaac, Supervisor – Water and Sewer Dept. – Borough of West Cape May 
+Mr. Keith Lamb – Director of Utilities for Water/Wastewater – City of Wildwood 
+Mr. Robert Christman – Deputy Director of Utilities for Water/Wastewater – City of Wildwood 
+Mr. Chris D’Amico – Sewer Supervisor – City of Wildwood 
+Mr. Brian Howard – Sewer Assistant Supervisor – City of Wildwood 
+The Mayors and Clerks of: 
+ Ocean City Avalon  Sea Isle City 
+ Stone Harbor North Wildwood Wildwood 
+ West Wildwood Wildwood Crest Cape May 
+ West Cape May Cape May Point Middle Township 
+Oct 2026
+Billing Party Million Gallons % of Total
+New Jersey American Water 83.772 27.51%
+City of Cape May 34.323 11.27%
+City of Wildwood 29.876 9.81%
+City of North Wildwood 27.301 8.97%
+Middle Township 27.005 8.87%
+City of Sea Isle City 26.239 8.62%
+Borough of Wildwood Crest 25.704 8.44%
+Borough Avalon 24.036 7.89%
+Borough of Stone Harbor 9.857 3.24%
+Borough of West Wildwood 6.010 1.97%
+Borough of West Cape May 3.729 1.22%
+Borough of Cape May Point 2.285 0.75%
+Lower Township MUA 2.253 0.74%
+Board of County Commissioners 2.068 0.68%
+New Jersey Turnpike Authority 0.044 0.01%
+Total 304.502 100.00%
+5
+Location Million Gallons % of Total
+Ocean City 83.772 27.51%
+Cape May City 34.323 11.27%
+Wildwood 29.876 9.81%
+North Wildwood 27.301 8.97%
+Sea Isle 26.239 8.62%
+Wildwood Crest 25.704 8.44%
+Avalon 24.036 7.89%
+Cape May Court House 11.745 3.86%
+Stone Harbor 9.857 3.24%
+Rio Grande 9.846 3.23%
+West Wildwood 6.010 1.97%
+West Cape May 3.729 1.22%
+Court House South 3.538 1.16%
+Cape May Point 2.285 0.75%
+Shawcrest 2.253 0.74%
+Crest Haven 2.068 0.68%
+Avalon Manor 0.949 0.31%
+Stone Harbor Blvd 0.876 0.29%
+Harbor Bay Center 0.051 0.02%
+Oceanview Service Area 0.044 0.01%
+Total 304.502 100.00%
+CAPE MAY COUNTY MUNICIPAL UTILITIES AUTHORITY
+REGIONAL MONTHLY FLOW SUMMARY AND DETAILS REPORT
+1
+Oct 2026
+Billing Party YTD MG YTD % of Total
+New Jersey American Water 848.235 26.53%
+City of Wildwood 338.008 10.57%
+City of North Wildwood 317.027 9.92%
+City of Sea Isle City 309.571 9.68%
+City of Cape May 294.446 9.21%
+Borough of Wildwood Crest 280.649 8.78%
+Middle Township 276.924 8.66%
+Borough Avalon 272.290 8.52%
+Borough of Stone Harbor 100.226 3.14%
+Borough of West Wildwood 53.259 1.67%
+Borough of West Cape May 42.688 1.34%
+Board of County Commissioners 21.211 0.66%
+Borough of Cape May Point 21.014 0.66%
+Lower Township MUA 20.541 0.64%
+New Jersey Turnpike Authority 0.618 0.02%
+Total 3196.706 100.00%
+Location YTD MG YTD % of Total
+Ocean City 848.235 26.53%
+Wildwood 338.008 10.57%
+North Wildwood 317.027 9.92%
+Sea Isle 309.571 9.68%
+Cape May City 294.446 9.21%
+Wildwood Crest 280.649 8.78%
+Avalon 272.290 8.52%
+Cape May Court House 114.533 3.58%
+Rio Grande 103.683 3.24%
+Stone Harbor 100.226 3.14%
+West Wildwood 53.259 1.67%
+West Cape May 42.688 1.34%
+Court House South 39.864 1.25%
+Crest Haven 21.211 0.66%
+Cape May Point 21.014 0.66%
+Shawcrest 20.541 0.64%
+Stone Harbor Blvd 9.770 0.31%
+Avalon Manor 8.526 0.27%
+Oceanview Service Area 0.618 0.02%
+Harbor Bay Center 0.548 0.02%
+Total 3196.706 100.00%
+CAPE MAY COUNTY MUNICIPAL UTILITIES AUTHORITY
+YEAR TO DATE SUMMARY
+2
+Report Mont Oct Oct 2026
+Year 2026 AUTHORITY FLOW REPORT DETAIL FOR OCEAN CITY WTF
+Date 32nd Totalizer 32nd  Flow in MG 46th Totalizer 46th Flow in MG OC WTF TOTAL FLOW in MG 32nd % of Flow 46th % of Flow
+10/1/2026 4732441000 2.020 1609148 0.450 2.47 81.8% 18.2%
+10/2/2026 4734461287 2.705 1609598 0.448 3.15 85.8% 14.2%
+10/3/2026 4737166007 2.776 1610046 0.671 3.45 80.5% 19.5%
+10/4/2026 4739941665 2.853 1610717 0.697 3.55 80.4% 19.6%
+10/5/2026 4742794614 2.236 1611414 0.426 2.66 84.0% 16.0%
+10/6/2026 4745030399 2.195 1611840 0.428 2.62 83.7% 16.3%
+10/7/2026 4747225605 1.963 1612268 0.376 2.34 83.9% 16.1%
+10/8/2026 4749188699 1.903 1612644 0.390 2.29 83.0% 17.0%
+10/9/2026 4751091577 2.041 1613034 0.433 2.47 82.5% 17.5%
+10/10/2026 4753132980 2.478 1613467 0.513 2.99 82.8% 17.2%
+10/11/2026 4755610659 3.217 1613980 0.732 3.95 81.5% 18.5%
+10/12/2026 4758827325 3.228 1614712 0.695 3.92 82.3% 17.7%
+10/13/2026 4762055726 2.494 1615407 0.523 3.02 82.7% 17.3%
+10/14/2026 4764549877 2.400 1615930 0.437 2.84 84.6% 15.4%
+10/15/2026 4766950319 2.003 1616367 0.424 2.43 82.5% 17.5%
+10/16/2026 4768953566 2.298 1616791 0.422 2.72 84.5% 15.5%
+10/17/2026 4771251537 2.863 1617213 0.447 3.31 86.5% 13.5%
+10/18/2026 4774114210 2.689 1617660 0.415 3.10 86.6% 13.4%
+10/19/2026 4776803265 2.306 1618075 0.400 2.71 85.2% 14.8%
+10/20/2026 4779108813 1.973 1618475 0.596 2.57 76.8% 23.2%
+10/21/2026 4781082259 2.271 1619071 0.837 3.11 73.1% 26.9%
+10/22/2026 4783353708 1.952 1619908 0.764 2.72 71.9% 28.1%
+10/23/2026 4785305327 1.801 1620672 0.668 2.47 72.9% 27.1%
+10/24/2026 4787106172 1.978 1621340 0.530 2.51 78.9% 21.1%
+10/25/2026 4789084652 1.871 1621870 0.420 2.29 81.7% 18.3%
+10/26/2026 4790955431 1.723 1622290 0.372 2.10 82.2% 17.8%
+10/27/2026 4792678329 1.624 1622662 0.428 2.05 79.1% 20.9%
+10/28/2026 4794302624 1.692 1623090 0.429 2.12 79.8% 20.2%
+10/29/2026 4795994128 1.517 1623519 0.000 1.52 100.0% 0.0%
+10/30/2026 4797510971 1.417 1623519 0.724 2.14 66.2% 33.8%
+10/31/2026 4798927654 1.815 1624243 0.375 2.19 82.9% 17.1%
+Min 1.417 1.517
+Max 3.228 3.949
+Avg 2.216 2.719
+Total 68.302 83.772
+3
+Comments
+No Comments
+4
+Report Month Oct Oct 2026
+Year 2026 AUTHORITY FLOW REPORT DETAIL FOR CAPE MAY WTF
+Date Madison 
+Totalizer
+Madison 
+Flow in 
+MG
+Claghorn 
+Totalizer
+Claghorn 
+Flow in MG
+West Cape 
+May Totalizer
+West Cape May 
+Flow in MG
+Coral 
+Totalizer
+Coral Flow in 
+MG
+Cape May City 
+Flow in MG
+CM WTF TOTAL 
+FLOW in MG
+Madison % of 
+Flow
+Claghorn % of 
+Flow
+West Cape 
+May % of Flow
+Cape May 
+Point % of 
+Flow
+10/1/2026 714196 0.808 1336868 0.398 2106533 0.105 120144 0.095 1.101 1.301 62.1% 22.5% 8.1% 7.3%
+10/2/2026 715004 0.924 1337266 0.460 2106638 0.115 120239 0.095 1.269 1.479 62.5% 23.3% 7.8% 6.4%
+10/3/2026 715928 0.964 1337726 0.462 2106753 0.113 120334 0.091 1.313 1.517 63.5% 23.0% 7.4% 6.0%
+10/4/2026 716892 1.271 1338188 0.553 2106866 0.143 120425 0.112 1.681 1.936 65.7% 21.2% 7.4% 5.8%
+10/5/2026 718163 0.719 1338741 0.316 2107009 0.089 120537 0.066 0.946 1.101 65.3% 20.6% 8.1% 6.0%
+10/6/2026 718882 0.856 1339057 0.372 2107098 0.103 120603 0.078 1.125 1.306 65.5% 20.6% 7.9% 6.0%
+10/7/2026 719738 0.773 1339429 0.337 2107201 0.098 120681 0.070 1.012 1.180 65.5% 20.3% 8.3% 5.9%
+10/8/2026 720511 0.789 1339766 0.341 2107299 0.102 120751 0.068 1.028 1.198 65.9% 19.9% 8.5% 5.7%
+10/9/2026 721300 0.845 1340107 0.395 2107401 0.113 120819 0.073 1.127 1.313 64.4% 21.5% 8.6% 5.6%
+10/10/2026 722145 0.835 1340502 0.389 2107514 0.109 120892 0.069 1.115 1.293 64.6% 21.7% 8.4% 5.3%
+10/11/2026 722980 1.219 1340891 0.523 2107623 0.186 120961 0.100 1.556 1.842 66.2% 18.3% 10.1% 5.4%
+10/12/2026 724199 1.269 1341414 0.505 2107809 0.168 121061 0.095 1.606 1.869 67.9% 18.0% 9.0% 5.1%
+10/13/2026 725468 1.046 1341919 0.414 2107977 0.133 121156 0.094 1.327 1.554 67.3% 18.1% 8.6% 6.0%
+10/14/2026 726514 0.883 1342333 0.378 2108110 0.114 121250 0.081 1.147 1.342 65.8% 19.7% 8.5% 6.0%
+10/15/2026 727397 0.886 1342711 0.376 2108224 0.119 121331 0.072 1.143 1.334 66.4% 19.3% 8.9% 5.4%
+10/16/2026 728283 0.942 1343087 0.412 2108343 0.127 121403 0.076 1.227 1.430 65.9% 19.9% 8.9% 5.3%
+10/17/2026 729225 1.000 1343499 0.454 2108470 0.146 121479 0.083 1.308 1.537 65.1% 20.0% 9.5% 5.4%
+10/18/2026 730225 0.778 1343953 0.372 2108616 0.127 121562 0.067 1.023 1.217 63.9% 20.1% 10.4% 5.5%
+10/19/2026 731003 0.724 1344325 0.326 2108743 0.108 121629 0.058 0.942 1.108 65.3% 19.7% 9.7% 5.2%
+10/20/2026 731727 0.951 1344651 0.372 2108851 0.127 121687 0.068 1.196 1.391 68.4% 17.6% 9.1% 4.9%
+10/21/2026 732678 0.859 1345023 0.317 2108978 0.103 121755 0.062 1.073 1.238 69.4% 17.3% 8.3% 5.0%
+10/22/2026 733537 0.786 1345340 0.303 2109081 0.097 121817 0.063 0.992 1.152 68.2% 17.9% 8.4% 5.5%
+10/23/2026 734323 0.933 1345643 0.354 2109178 0.116 121880 0.079 1.171 1.366 68.3% 17.4% 8.5% 5.8%
+10/24/2026 735256 0.831 1345997 0.347 2109294 0.124 121959 0.070 1.054 1.248 66.6% 17.9% 9.9% 5.6%
+10/25/2026 736087 0.717 1346344 0.388 2109418 0.118 122029 0.071 0.987 1.176 61.0% 23.0% 10.0% 6.0%
+10/26/2026 736804 0.639 1346732 0.281 2109536 0.111 122100 0.062 0.809 0.982 65.1% 17.3% 11.3% 6.3%
+10/27/2026 737443 0.731 1347013 0.287 2109647 0.119 122162 0.059 0.899 1.077 67.9% 15.6% 11.0% 5.5%
+10/28/2026 738174 0.597 1347300 0.260 2109766 0.159 122221 0.049 0.698 0.906 65.9% 11.1% 17.5% 5.4%
+10/29/2026 738771 0.634 1347560 0.289 2109925 0.113 122270 0.053 0.810 0.976 65.0% 18.0% 11.6% 5.4%
+10/30/2026 739405 0.629 1347849 0.316 2110038 0.112 122323 0.053 0.833 0.998 63.0% 20.4% 11.2% 5.3%
+10/31/2026 740034 0.597 1348165 0.320 2110150 0.112 122376 0.053 0.805 0.970 61.5% 21.4% 11.5% 5.5%
+Min 0.597 0.260 0.089 0.049 0.698 0.906
+Max 1.271 0.553 0.186 0.112 1.681 1.936
+Avg 0.853 0.375 0.120 0.074 1.107 1.301
+Total 26.435 11.617 3.729 2.285 34.323 40.337
+5
+Oct 2026 AUTHORITY FLOW REPORT DETAIL FOR CAPE MAY WTF
+No Comments
+6
+Report Month Oct Oct 2026
+Year 2026 AUTHORITY FLOW REPORT DETAIL FOR SEVEN MILE/MIDDLE WTF
+Date
+69th Totalizer Sea Isle Flow 
+in MG
+81st Totalizer Stone Harbor 
+Flow in MG
+39th Totalizer 39th Flow in 
+MG
+15th Totalizer 15th Flow in 
+MG
+Avalon City 
+Flow in MG
+Avalon Manor 
+Totalizer
+Avalon Manor 
+Flow in MG
+Stone Harbor 
+Manor 
+Totalizer
+Stone Harbor 
+Manor Flow in 
+MG
+10/1/2026 3876448 1.020 220704 0.433 91233 0.577 527367 0.383 0.960 68249 0.037 54276 0.010
+10/2/2026 3877468 1.102 221136 0.461 91810 0.711 527750 0.650 1.361 68286 0.036 54286 0.011
+10/3/2026 3878570 0.082 221597 0.492 92521 0.692 528400 0.522 1.214 68322 0.033 54297 0.013
+10/4/2026 3878652 2.111 222089 0.496 93213 0.701 528922 0.000 0.701 68354 0.039 54310 0.012
+10/5/2026 3880763 0.874 222585 0.431 93914 0.576 528922 0.997 1.573 68393 0.032 54322 0.008
+10/6/2026 3881637 0.854 223016 0.277 94490 0.434 529919 0.423 0.857 68425 0.036 54330 0.007
+10/7/2026 3882491 0.784 223294 0.354 94924 0.455 530342 0.389 0.844 68461 0.026 54337 0.009
+10/8/2026 3883275 0.815 223648 0.316 95379 0.430 530731 0.376 0.806 68488 0.030 54346 0.008
+10/9/2026 3884090 0.848 223965 0.293 95808 0.464 531107 0.382 0.846 68518 0.031 54354 0.008
+10/10/2026 3884938 0.883 224257 0.332 96273 0.441 531489 0.395 0.836 68548 0.031 54362 0.008
+10/11/2026 3885820 1.169 224590 0.506 96714 0.758 531884 0.603 1.361 68579 0.043 54369 0.011
+10/12/2026 3886989 1.042 225096 0.419 97472 0.643 532487 0.569 1.212 68622 0.039 54380 0.008
+10/13/2026 3888031 0.832 225515 0.386 98115 0.512 533056 0.438 0.950 68660 0.032 54388 0.009
+10/14/2026 3888863 0.865 225901 0.358 98628 0.442 533494 0.409 0.851 68692 0.031 54397 0.011
+10/15/2026 3889728 0.832 226259 0.320 99070 0.366 533903 0.403 0.769 68724 0.030 54407 0.008
+10/16/2026 3890559 0.965 226579 0.359 99436 0.484 534306 0.441 0.925 68754 0.034 54415 0.010
+10/17/2026 3891524 0.882 226938 0.346 99920 0.438 534747 0.401 0.839 68788 0.027 54425 0.008
+10/18/2026 3892406 0.895 227284 0.278 100358 0.351 535148 0.414 0.765 68815 0.033 54433 0.009
+10/19/2026 3893302 0.762 227563 0.292 100709 0.345 535562 0.363 0.708 68848 0.028 54442 0.009
+10/20/2026 3894064 0.751 227855 0.260 101054 0.240 535925 0.331 0.571 68876 0.027 54450 0.008
+10/21/2026 3894815 0.959 228115 0.317 101294 0.235 536256 0.414 0.649 68902 0.033 54458 0.009
+10/22/2026 3895773 0.766 228432 0.290 101529 0.260 536670 0.327 0.587 68936 0.027 54466 0.010
+10/23/2026 3896539 0.756 228723 0.268 101789 0.248 536997 0.324 0.572 68962 0.026 54476 0.007
+10/24/2026 3897295 0.770 228991 0.239 102037 0.199 537321 0.296 0.495 68988 0.028 54483 0.008
+10/25/2026 3898065 0.749 229230 0.218 102237 0.232 537617 0.309 0.541 69016 0.030 54491 0.008
+10/26/2026 3898814 0.664 229448 0.232 102469 0.128 537926 0.289 0.417 69046 0.028 54499 0.007
+10/27/2026 3899478 0.634 229680 0.179 102597 0.109 538215 0.262 0.371 69073 0.023 54506 0.013
+10/28/2026 3900112 0.658 229859 0.160 102706 0.079 538477 0.285 0.364 69096 0.027 54519 0.008
+10/29/2026 3900769 0.648 230019 0.187 102785 0.119 538762 0.256 0.375 69123 0.025 54527 0.009
+10/30/2026 3901417 0.640 230206 0.194 102904 0.119 539018 0.261 0.380 69148 0.024 54536 0.011
+10/31/2026 3902057 0.627 230400 0.164 103023 0.083 539279 0.253 0.336 69172 0.026 54547 0.008
+Min 0.082 0.160 0.079 0.000 0.336 0.023 0.007
+Max 2.111 0.506 0.758 0.997 1.573 0.043 0.013
+Avg 0.846 0.318 0.383 0.392 0.775 0.031 0.009
+Total 26.239 9.857 11.871 12.165 24.036 0.949 0.279
+7
+Oct 2026
+AUTHORITY FLOW REPORT DETAIL FOR SEVEN MILE/MIDDLE WTF
+Stone Harbor 
+Blvd Totalizer
+Stone Harbor 
+Blvd Flow in 
+MG
+CMCH Totalizer CMCH Flow in 
+MG
+Crest Haven 
+Totalizer
+Crest Haven 
+Flow in MG
+Burleigh 
+Totalizer
+Burleigh Flow 
+in MG
+Mayville 
+Totalizer
+Mayville Flow 
+in MG
+GSP Totalizer GSP Flow in 
+MG
+Harbor Bay 
+Totalizer
+Harbor Bay 
+Flow in MG
+SM WTF TOTAL 
+FLOW in MG
+106636 0.035 1411901 0.387 192603 0.079 275474 0.028 76108 0.131 6804644 0.001 3117700 0.0012 3.085
+106671 0.034 1412289 0.392 192682 0.066 275501 0.027 76239 0.129 6806124 0.004 3118890 0.0026 3.588
+106705 0.035 1412681 0.382 192748 0.042 275529 0.023 76368 0.114 6810110 0.001 3121500 0.0015 2.396
+106739 0.030 1413063 0.378 192790 0.050 275552 0.024 76482 0.114 6811591 0.001 3123040 0.0017 3.922
+106770 0.029 1413441 0.400 192840 0.068 275575 0.023 76596 0.117 6812926 0.001 3124739 0.0014 3.527
+106799 0.029 1413841 0.386 192907 0.078 275598 0.019 76713 0.116 6814317 0.002 3126148 0.0021 2.636
+106828 0.026 1414227 0.394 192985 0.100 275617 0.021 76829 0.117 6816304 0.001 3128230 0.0015 2.648
+106854 0.027 1414621 0.368 193085 0.060 275638 0.018 76946 0.108 6817549 0.001 3129769 0.0017 2.533
+106881 0.026 1414989 0.365 193145 0.070 275655 0.017 77054 0.119 6818944 0.001 3131509 0.0021 2.601
+106907 0.026 1415354 0.350 193215 0.059 275672 0.017 77173 0.097 6820214 0.000 3133639 0.0010 2.615
+106933 0.031 1415704 0.415 193274 0.079 275690 0.021 77270 0.111 6820214 0.003 3134589 0.0023 3.720
+106964 0.033 1416119 0.428 193353 0.067 275711 0.022 77381 0.117 6823189 0.001 3136839 0.0015 3.359
+106997 0.029 1416547 0.406 193420 0.069 275733 0.020 77498 0.111 6824658 0.001 3138320 0.0020 2.818
+107026 0.031 1416953 0.421 193489 0.069 275753 0.020 77609 0.116 6825992 0.001 3140350 0.0013 2.744
+107056 0.027 1417374 0.396 193558 0.070 275773 0.021 77725 0.115 6827214 0.001 3141639 0.0017 2.561
+107083 0.028 1417770 0.393 193628 0.085 275794 0.024 77840 0.120 6827892 0.002 3143349 0.0015 2.913
+107111 0.026 1418163 0.350 193713 0.035 275818 0.022 77960 0.103 6829739 0.001 3144869 0.0016 2.611
+107137 0.028 1418512 0.372 193748 0.045 275840 0.019 78063 0.112 6831065 0.001 3146460 0.0015 2.531
+107165 0.027 1418884 0.390 193793 0.072 275858 0.040 78175 0.116 6832303 0.001 3147939 0.0008 2.396
+107192 0.025 1419275 0.379 193864 0.078 275898 0.003 78291 0.114 6833668 0.001 3148689 0.0021 2.208
+107217 0.027 1419654 0.375 193942 0.076 275901 0.021 78405 0.115 6834991 0.000 3150779 0.0015 2.553
+107245 0.028 1420029 0.386 194018 0.081 275923 0.021 78520 0.116 6835462 0.001 3152250 0.0018 2.284
+107273 0.027 1420415 0.365 194099 0.072 275944 0.018 78636 0.104 6836935 0.001 3154029 0.0015 2.192
+107299 0.026 1420780 0.345 194170 0.061 275962 0.017 78740 0.111 6838266 0.001 3155500 0.0008 2.076
+107325 0.026 1421125 0.363 194231 0.056 275979 0.018 78851 0.116 6839595 0.001 3156250 0.0015 2.101
+107351 0.027 1421487 0.369 194287 0.076 275997 0.018 78967 0.117 6840741 0.001 3157730 0.0024 1.933
+107378 0.024 1421856 0.369 194363 0.068 276015 0.020 79084 0.112 6841783 0.002 3160109 0.0013 1.783
+107402 0.032 1422225 0.362 194431 0.067 276035 0.023 79196 0.114 6843704 0.001 3161428 0.0025 1.788
+107434 0.026 1422587 0.365 194498 0.079 276058 0.020 79310 0.113 6845190 0.001 3163900 0.0004 1.818
+107459 0.028 1422952 0.357 194577 0.046 276077 0.021 79423 0.111 6845975 0.002 3164308 0.0032 1.785
+107487 0.025 1423309 0.337 194623 0.048 276098 0.022 79534 0.112 6847502 0.001 3167520 0.0010 1.677
+Min 0.024 0.337 0.035 0.003 0.097 0.000 0.000 1.677
+Max 0.035 0.428 0.100 0.040 0.131 0.004 0.003 3.922
+Avg 0.028 0.379 0.067 0.021 0.114 0.001 0.002 2.561
+Total 0.876 11.745 2.068 0.647 3.538 0.044 0.051 79.403
+8
+Oct 2026
+AUTHORITY FLOW REPORT DETAIL FOR SEVEN MILE/MIDDLE WTF
+69th % of Flow 81st % of Flow 39th % of Flow 15th % of Flow Avalon Manor 
+% of Flow
+Stone Harbor 
+Manor % of 
+Flow
+Stone Harbor 
+Blvd % of Flow
+CMCH % of 
+Flow
+Crest Haven % 
+of Flow
+Burleigh % of 
+Flow
+Mayville % of 
+Flow
+Harbor Bay % of 
+Flow
+GSP % of Flow
+33.1% 14.0% 18.7% 12.4% 1.2% 0.3% 0.8% 12.5% 2.6% 0.9% 3.4% 0.04% 0.05%
+30.7% 12.8% 19.8% 18.1% 1.0% 0.3% 0.6% 10.9% 1.8% 0.8% 2.8% 0.07% 0.11%
+3.4% 20.5% 28.9% 21.8% 1.4% 0.6% 0.9% 15.9% 1.7% 0.9% 3.8% 0.06% 0.06%
+53.8% 12.6% 17.9% 0.0% 1.0% 0.3% 0.5% 9.6% 1.3% 0.6% 2.3% 0.04% 0.03%
+24.8% 12.2% 16.3% 28.3% 0.9% 0.2% 0.6% 11.3% 1.9% 0.6% 2.7% 0.04% 0.04%
+32.4% 10.5% 16.5% 16.0% 1.4% 0.3% 0.8% 14.6% 3.0% 0.7% 3.7% 0.08% 0.08%
+29.6% 13.4% 17.2% 14.7% 1.0% 0.3% 0.6% 14.9% 3.8% 0.8% 3.6% 0.06% 0.05%
+32.2% 12.5% 17.0% 14.8% 1.2% 0.3% 0.7% 14.5% 2.4% 0.7% 3.6% 0.07% 0.06%
+32.6% 11.3% 17.8% 14.7% 1.2% 0.3% 0.7% 14.0% 2.7% 0.7% 3.9% 0.08% 0.05%
+33.8% 12.7% 16.9% 15.1% 1.2% 0.3% 0.7% 13.4% 2.3% 0.7% 3.1% 0.04% 0.00%
+31.4% 13.6% 20.4% 16.2% 1.1% 0.3% 0.6% 11.2% 2.1% 0.6% 2.4% 0.06% 0.08%
+31.0% 12.5% 19.1% 16.9% 1.1% 0.2% 0.8% 12.7% 2.0% 0.7% 2.8% 0.04% 0.04%
+29.5% 13.7% 18.2% 15.5% 1.1% 0.3% 0.7% 14.4% 2.4% 0.7% 3.2% 0.07% 0.05%
+31.5% 13.0% 16.1% 14.9% 1.1% 0.4% 0.7% 15.3% 2.5% 0.7% 3.5% 0.05% 0.04%
+32.5% 12.5% 14.3% 15.7% 1.2% 0.3% 0.7% 15.5% 2.7% 0.8% 3.7% 0.07% 0.03%
+33.1% 12.3% 16.6% 15.1% 1.2% 0.3% 0.6% 13.5% 2.9% 0.8% 3.3% 0.05% 0.06%
+33.8% 13.3% 16.8% 15.4% 1.0% 0.3% 0.7% 13.4% 1.3% 0.8% 3.1% 0.06% 0.05%
+35.4% 11.0% 13.9% 16.4% 1.3% 0.3% 0.8% 14.7% 1.8% 0.7% 3.7% 0.06% 0.05%
+31.8% 12.2% 14.4% 15.2% 1.1% 0.4% 0.7% 16.3% 3.0% 1.7% 3.2% 0.03% 0.06%
+34.0% 11.8% 10.9% 15.0% 1.2% 0.3% 0.8% 17.2% 3.5% 0.1% 5.0% 0.09% 0.06%
+37.6% 12.4% 9.2% 16.2% 1.3% 0.3% 0.7% 14.7% 3.0% 0.8% 3.7% 0.06% 0.02%
+33.5% 12.7% 11.4% 14.3% 1.2% 0.4% 0.8% 16.9% 3.5% 0.9% 4.1% 0.08% 0.06%
+34.5% 12.2% 11.3% 14.8% 1.2% 0.3% 0.9% 16.6% 3.3% 0.8% 3.9% 0.07% 0.06%
+37.1% 11.5% 9.6% 14.3% 1.3% 0.4% 0.9% 16.6% 2.9% 0.8% 4.5% 0.04% 0.06%
+35.7% 10.4% 11.0% 14.7% 1.4% 0.4% 0.8% 17.3% 2.7% 0.9% 4.7% 0.07% 0.05%
+34.3% 12.0% 6.6% 14.9% 1.4% 0.4% 1.1% 19.1% 3.9% 0.9% 5.1% 0.12% 0.05%
+35.6% 10.0% 6.1% 14.7% 1.3% 0.7% 0.6% 20.7% 3.8% 1.1% 5.2% 0.07% 0.11%
+36.8% 9.0% 4.4% 15.9% 1.5% 0.4% 1.3% 20.2% 3.8% 1.3% 5.1% 0.14% 0.08%
+35.6% 10.3% 6.5% 14.1% 1.4% 0.5% 0.9% 20.1% 4.3% 1.1% 5.1% 0.02% 0.04%
+35.9% 10.9% 6.7% 14.6% 1.3% 0.6% 1.0% 20.0% 2.6% 1.2% 5.0% 0.18% 0.09%
+37.4% 9.8% 5.0% 15.1% 1.6% 0.5% 1.0% 20.1% 2.9% 1.3% 5.3% 0.06% 0.07%
+9
+Oct 2026 AUTHORITY FLOW REPORT DETAIL FOR SEVEN MILE/MIDDLE WTF
+Comments
+No Comments
+10
+Report Month Oct Oct 2026
+Year 2026 AUTHORITY FLOW REPORT DETAIL FOR WILDWOOD/LOWER WTF
+Date Oak Totalizer Oak Flow in 
+MG
+10th Totalizer 10th Flow in 
+MG
+North 
+Wildwood 
+Flow in MG
+Neptune 
+Totalizer
+West 
+Wildwood 
+Flow in MG
+Spicer Totalizer Wildwood Flow 
+in MG
+Rosemary Totalizer Wildwood 
+Crest Flow in 
+MG
+10/1/2026 605967 0.322 1297317 0.766 1.088 651638000 0.252 2047495 1.227 2653792 1.102
+10/2/2026 606289 0.335 1298083 0.891 1.226 651890000 0.240 2048722 1.370 2654894 1.108
+10/3/2026 606624 0.420 1298974 0.970 1.390 652130000 0.296 2050092 1.533 2656002 1.234
+10/4/2026 607044 0.441 1299944 1.036 1.477 652426000 0.319 2051625 1.563 2657236 1.276
+10/5/2026 607485 0.398 1300980 0.730 1.128 652745000 0.218 2053188 1.148 2658512 1.109
+10/6/2026 607883 0.260 1301710 0.576 0.836 652963000 0.184 2054336 0.987 2659621 0.976
+10/7/2026 608143 0.288 1302286 0.500 0.788 653147000 0.166 2055323 0.892 2660597 0.792
+10/8/2026 608431 0.273 1302786 0.506 0.779 653313000 0.158 2056215 0.891 2661389 0.792
+10/9/2026 608704 0.255 1303292 0.503 0.758 653471000 0.141 2057106 0.839 2662181 0.796
+10/10/2026 608959 0.314 1303795 0.645 0.959 653612000 0.174 2057945 1.064 2662977 1.033
+10/11/2026 609273 0.497 1304440 1.130 1.627 653786000 0.355 2059009 1.524 2664010 1.139
+10/12/2026 609770 0.487 1305570 0.958 1.445 654141000 0.315 2060533 1.351 2665149 1.319
+10/13/2026 610257 0.363 1306528 0.677 1.040 654456000 0.209 2061884 1.031 2666468 1.100
+10/14/2026 610620 0.319 1307205 0.577 0.896 654665000 0.188 2062915 1.013 2667568 0.903
+10/15/2026 610939 0.283 1307782 0.487 0.770 654853000 0.169 2063928 0.899 2668471 0.796
+10/16/2026 611222 0.273 1308269 0.501 0.774 655022000 0.152 2064827 0.889 2669267 0.753
+10/17/2026 611495 0.405 1308770 0.790 1.195 655174000 0.239 2065716 1.219 2670020 1.049
+10/18/2026 611900 0.306 1309560 0.501 0.807 655413000 0.175 2066935 0.979 2671069 0.780
+10/19/2026 612206 0.270 1310061 0.443 0.713 655588000 0.158 2067914 0.799 2671849 0.747
+10/20/2026 612476 0.262 1310504 0.490 0.752 655746000 0.169 2068713 0.807 2672596 0.773
+10/21/2026 612738 0.286 1310994 0.440 0.726 655915000 0.249 2069520 0.816 2673369 0.684
+10/22/2026 613024 0.267 1311434 0.391 0.658 656164000 0.203 2070336 0.766 2674053 0.641
+10/23/2026 613291 0.242 1311825 0.305 0.547 656367000 0.155 2071102 0.724 2674694 0.520
+10/24/2026 613533 0.289 1312130 0.448 0.737 656522000 0.178 2071826 0.833 2675214 0.656
+10/25/2026 613822 0.255 1312578 0.397 0.652 656700000 0.150 2072659 0.750 2675870 0.556
+10/26/2026 614077 0.248 1312975 0.415 0.663 656850000 0.161 2073409 0.833 2676426 0.655
+10/27/2026 614325 0.204 1313390 0.434 0.638 657011000 0.111 2074242 0.556 2677081 0.540
+10/28/2026 614529 0.227 1313824 0.351 0.578 657122000 0.147 2074798 0.652 2677621 0.505
+10/29/2026 614756 0.218 1314175 0.297 0.515 657269000 0.127 2075450 0.631 2678126 0.423
+10/30/2026 614974 0.229 1314472 0.338 0.567 657396000 0.132 2076081 0.686 2678549 0.534
+10/31/2026 615203 0.225 1314810 0.347 0.572 657528000 0.120 2076767 0.604 2679083 0.413
+Min 0.204 0.297 0.515 0.111 0.556 0.413
+Max 0.497 1.130 1.627 0.355 1.563 1.319
+Avg 0.305 0.575 0.881 0.194 0.964 0.829
+Total 9.461 17.840 27.301 6.010 29.876 25.704
+11
+Oct 2026
+AUTHORITY FLOW REPORT DETAIL FOR WILDWOOD/LOWER WTF
+Shawcrest 
+Totalizer
+Shawcrest Flow 
+in MG
+Rio Grande 
+Totalizer
+Rio Grande Flow 
+in MG
+WW WWTF 
+TOTAL FLOW 
+in MG
+Oak % of 
+Flow
+10th % of 
+Flow
+Neptune % of 
+Flow
+Spicer % of 
+Flow
+Rosemary % of 
+Flow
+Shawcrest % of 
+Flow
+Rio Grande % 
+of Flow
+3008277 0.073 1462145 0.330 4.072 7.9% 18.8% 6.2% 30.1% 27.1% 1.8% 8.1%
+3009008 0.064 1462475 0.324 4.332 7.7% 20.6% 5.5% 31.6% 25.6% 1.5% 7.5%
+3009653 0.104 1462799 0.325 4.882 8.6% 19.9% 6.1% 31.4% 25.3% 2.1% 6.7%
+3010696 0.146 1463124 0.327 5.108 8.6% 20.3% 6.2% 30.6% 25.0% 2.9% 6.4%
+3012159 0.051 1463451 0.308 3.962 10.0% 18.4% 5.5% 29.0% 28.0% 1.3% 7.8%
+3012669 0.042 1463759 0.324 3.349 7.8% 17.2% 5.5% 29.5% 29.1% 1.3% 9.7%
+3013087 0.045 1464083 0.307 2.990 9.6% 16.7% 5.6% 29.8% 26.5% 1.5% 10.3%
+3013534 0.042 1464390 0.309 2.971 9.2% 17.0% 5.3% 30.0% 26.7% 1.4% 10.4%
+3013957 0.038 1464699 0.296 2.868 8.9% 17.5% 4.9% 29.3% 27.8% 1.3% 10.3%
+3014336 0.046 1464995 0.305 3.581 8.8% 18.0% 4.9% 29.7% 28.8% 1.3% 8.5%
+3014795 0.164 1465300 0.282 5.091 9.8% 22.2% 7.0% 29.9% 22.4% 3.2% 5.5%
+3016436 0.124 1465582 0.357 4.911 9.9% 19.5% 6.4% 27.5% 26.9% 2.5% 7.3%
+3017678 0.075 1465939 0.314 3.769 9.6% 18.0% 5.5% 27.4% 29.2% 2.0% 8.3%
+3018426 0.054 1466253 0.338 3.392 9.4% 17.0% 5.5% 29.9% 26.6% 1.6% 10.0%
+3018963 0.058 1466591 0.309 3.001 9.4% 16.2% 5.6% 30.0% 26.5% 1.9% 10.3%
+3019545 0.043 1466900 0.287 2.898 9.4% 17.3% 5.2% 30.7% 26.0% 1.5% 9.9%
+3019971 0.074 1467187 0.364 4.140 9.8% 19.1% 5.8% 29.4% 25.3% 1.8% 8.8%
+3020709 0.044 1467551 0.326 3.111 9.8% 16.1% 5.6% 31.5% 25.1% 1.4% 10.5%
+3021144 0.035 1467877 0.322 2.774 9.7% 16.0% 5.7% 28.8% 26.9% 1.3% 11.6%
+3021498 0.103 1468199 0.316 2.920 9.0% 16.8% 5.8% 27.6% 26.5% 3.5% 10.8%
+3022526 0.180 1468515 0.330 2.985 9.6% 14.7% 8.3% 27.3% 22.9% 6.0% 11.1%
+3024330 0.123 1468845 0.411 2.802 9.5% 14.0% 7.2% 27.3% 22.9% 4.4% 14.7%
+3025558 0.066 1469256 0.201 2.213 10.9% 13.8% 7.0% 32.7% 23.5% 3.0% 9.1%
+3026223 0.074 1469457 0.344 2.822 10.2% 15.9% 6.3% 29.5% 23.2% 2.6% 12.2%
+3026962 0.054 1469801 0.330 2.492 10.2% 15.9% 6.0% 30.1% 22.3% 2.2% 13.2%
+3027505 0.041 1470131 0.327 2.680 9.3% 15.5% 6.0% 31.1% 24.4% 1.5% 12.2%
+3027912 0.072 1470458 0.334 2.251 9.1% 19.3% 4.9% 24.7% 24.0% 3.2% 14.8%
+3028633 0.081 1470792 0.277 2.240 10.1% 15.7% 6.6% 29.1% 22.5% 3.6% 12.4%
+3029444 0.065 1471069 0.303 2.064 10.6% 14.4% 6.2% 30.6% 20.5% 3.1% 14.7%
+3030096 0.044 1471372 0.370 2.333 9.8% 14.5% 5.7% 29.4% 22.9% 1.9% 15.9%
+3030534 0.028 1471742 0.249 1.986 11.3% 17.5% 6.0% 30.4% 20.8% 1.4% 12.5%
+Min 0.028 0.201 1.986
+Max 0.180 0.411 5.108
+Avg 0.073 0.318 3.258
+Total 2.253 9.846 100.990
+12
+Oct 2026
+AUTHORITY FLOW REPORT DETAIL FOR WILDWOOD/LOWER WTF
+Comments  
+No Comments
+13
+Thomas H. Flounders Sr.
+418 W. Mulberry ave
+North Wildwood, N.J. 08260
+thf212@protonmail.com
+ 
+Monday, December 7, 2026
+Salvatore T. Zampirri Sr and Members of City Council
+901 Atlantic Avenue  
+North Wildwood, N.J. 08260 
+ 
+ Re: Unreasonable Assessment of Interest and Penalties on Tax Payment Submitted Before Due Date – 
+Account # 1037
+Dear Mayor  Zampirri and Members of Council:
+ I am writing to formally object to a recent decision issued by Todd Burley Tax Collector. The determination in 
+question – denies a request to refund said penalties and interest costs, dated November 23, 2026 rec. email 
+11-24-2026.
+The tax was due on November 11, 2026. I submitted payment by check on November 6, 2026 — ﬁve days 
+before the due date. The City cashed the check on November 13, 2026. Despite the payment having been made 
+and submitted prior to the due date, interest and penalties were still assessed.
+This outcome is unreasonable for the following reasons:
+1. The payment was tendered in good faith and well before the due date of November 11, 2026. The date 
+the City chose to process or deposit the check (November 13) should not determine whether the payment 
+was timely when the taxpayer had already fulﬁlled their obligation days earlier.
+2. Assessing interest and penalties under these circumstances is inconsistent with basic principles of fair 
+tax administration. Taxpayers should not be penalized for the timing of the City’s internal processing of 
+a check that was submitted before the deadline.
+3. A 10-day grace period, if applicable, further supports that no interest or penalties should have been 
+charged, as the check was cashed only two days after the due date.
+I respectfully request that the Mayor and City Commission:
+• Direct the responsible department to immediately review the process;
+• Waive and reverse all interest and penalties assessed on this payment; and
+• Conﬁrm in writing that the account has been corrected and no further charges will accrue related to this 
+payment.
+• Extend a gesture of Good Faith as the numbers here are low but could be important to a retired City of 
+North Wildwood employee in this economically challenged environment. 
+I am prepared to provide a copy of the cancelled check, bank records showing the issuance and clearing dates, 
+and any other supporting documentation. Please acknowledge receipt of this letter and advise me of the 
+expected timeline for resolution.
+Thank you for your prompt attention to this matter.
+Sincerely,
+Thomas H. Flounders Sr.
+Acct. #1037
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+ 
+RESOLUTION 
+ 
+APPOINTMENT OF MUNICIPAL COURT JUDGE 
+ 
+ 
+WHEREAS, the most recent appointment of Andrew J. Cafiero, Esquire, as the 
+Municipal Court Judge of the City of North Wildwood is for a term that will expire on 
+December 31, 2026; and 
+ 
+WHEREAS, it is deemed to be in the best interest of the City of North 
+Wildwood that said Andrew J. Cafiero, Esquire, be reappointed for a term of three 
+years, beginning on January 1, 2027 and ending on December 31, 2029. 
+ 
+NOW, THEREFORE BE IT RESOLVED by the Governing Body of the City 
+of North Wildwood, in the County of Cape May, State of New Jersey, that Andrew J. 
+Cafiero, Esquire be and he is hereby appointed Municipal Court Judge of the City of 
+North Wildwood, pursuant to N.J.S.A. 2A:8-5, for a term which shall expire on 
+December 31, 2029. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+****************************************************************************** 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, State of New 
+Jersey, do hereby certify that the foregoing is a correct and true copy of a Resolution adopted by the 
+Council of the City of North Wildwood at a meeting duly held on the 15th day of December, 2026. 
+ 
+Dated:   December 15, 2026       
+Signed: _____________________________ 
+                             W. Scott Jett, City Clerk 
+ 
+Approved: __________________________ 
+            Salvatore Zampirri, Mayor 
+ 
+ Motion Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+272-26 
+ 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+CANCELLING OUTSTANDING CHECKS 
+            
+WHEREAS, the following checks issued from City of North Wildwood bank 
+account have been outstanding for more than one year and are now outdated; and  
+            
+WHEREAS, it is necessary to formally cancel the outstanding checks. 
+            
+NOW, THEREFORE BE IT RESOLVED, by the Mayor and Council of the 
+City of North Wildwood that the following outstanding checks issued from City of North 
+Wildwood bank accounts be cancelled and the funds represented thereby be credited to 
+the appropriate fund balance. 
+ 
+ACCOUNT 
+ACCOUNT 
+NUMBER 
+CHECK 
+NUMBER DATE AMOUNT 
+Disbursement 990250508 57693 1/21/2025 
+    
+2,160.00  
+Disbursement 990250508 57711 1/21/2025 
+       
+150.50  
+Disbursement 990250508 57943 2/18/2025 
+          
+56.29  
+Disbursement 990250508 59087 8/6/2025 
+          
+10.25  
+Disbursement 990250508 59218 9/2/2025 
+       
+540.50  
+Disbursement 990250508 59499 10/21/2025 
+       
+450.00  
+Disbursement 990250508 59680 11/18/2025 
+    
+2,361.69  
+ 
+           5,729.23 
+************************************************************************************ 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, State of New 
+Jersey, do hereby certify that the foregoing is a correct and true copy of a Resolution adopted by the 
+Mayor and Council of the City of North Wildwood at a meeting duly held on the 15th day of December, 
+2026. 
+ 
+Dated: ______December 15, 2026______                           Signed: ___________________________ 
+                           W. Scott Jett, City Clerk 
+ 
+ 
+                        APPROVED: ____________________________ 
+               Salvatore Zampirri, Mayor 
+ 
+ Motion Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+273-26 
+
+
+
+
+ 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+APPROPRIATION TRANSFERS DURING LAST 2 MONTHS OF FISCAL YEAR 
+ACCORDING TO 40A:4-58 
+ 
+BE IT RESOLVED by the Mayor and Council of the City of North Wildwood, in the 
+County of Cape May, that the following appropriation transfers be approved: 
+ 
+From: To: 
+Police  SW                             
+                    
+18,751.00  Insurance Waivers        500.00 
+Employee Group Health      500.00  Electricity Costs   12,000.00
+  CMCMUA Sewer       6,751.00
+       
+     
+      
+     
+     
+     
+     
+    
+ 19,251.00  19,251.00 
+ 
+ 
+************************************************************************************ 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, State of New Jersey, do 
+hereby certify that the foregoing is a correct and true copy of a Resolution adopted by the Mayor and Council of 
+the City of North Wildwood at a meeting duly held on the 15th day of December, 2026. 
+ 
+Dated: _____December 15, 2026_______                                       Signed: ___________________________ 
+                           W. Scott Jett, City Clerk 
+ 
+                        APPROVED: ____________________________ 
+               Salvatore Zampirri, Mayor 
+ 
+ Motion Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+274-26 
+ 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+AUTHORIZING RETURN OF BALANCE OF ESCROW DEPOSIT 
+ 
+WHEREAS, The Application (P-24-12-2) for minor subdivision submitted by Yellow Door 
+Development, LLC proposes to demolish an existing motel (aka Chateau Blue Motel) in order to subdivide an 
+existing parcel of land to create three (3) proposed lots suitable for the development of single-family dwellings 
+at the property located at 911 Surf Avenue, Block: 304, Lot: 1, in the City’s R-1.5 Zoning District.   
+ 
+WHEREAS, the application required funds to be escrowed in accordance with the provisions of 
+Chapter 276 of the Code of the City of North Wildwood in order to pay for the costs of professional services 
+incurred in connection with review of the application; and  
+ 
+WHEREAS, the application was reviewed by the Planning Board & the Board’s professionals on 
+March 19, 2025; and 
+ 
+WHEREAS, §276-67(E)(2) provides that unused escrow balances may be returned to the Applicant 
+within 90 days upon written request by the applicant & as authorized by City Council; and 
+ 
+WHEREAS, the amount of funds submitted and escrowed was $ 3,600.00 & Applicant has made 
+written request for return of the unused balance, after Board professionals’ fees have been paid, which amount 
+the Chief Financial Officer of the City of North Wildwood has calculated to be $1,997.75. 
+ 
+NOW, THEREFORE, BE IT RESOLVED by the Members of Council of the City of North 
+Wildwood, in the County of Cape May and State of New Jersey as follows: 
+ 
+1. All of the allegations of the preamble are incorporated herein by this reference thereto as though the 
+same were set forth at length. 
+ 
+2. The Chief Financial Officer be and hereby is authorized to return the unused escrow balance as aforesaid 
+to the Applicant. 
+ 
+3. The Chief Financial Officer and such other officials as are necessary be and they hereby are authorized 
+to take such actions that are necessary and proper in order to effectuate the purposes and intent of this 
+resolution. 
+ 
+********************************************************************************* 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, State of New 
+Jersey, do hereby certify that the foregoing is a correct and true copy of a Resolution adopted by the 
+Mayor and Council of the City of North Wildwood at a meeting duly held on the 15th day of December, 
+2026. 
+ 
+      Dated: ___December 15, 2026_______                  Signed: ___________________________ 
+        W. Scott Jett, City Clerk                      
+    
+                 
+       Approved: __________________________        
+                                   Salvatore Zampirri, Mayor 
+ 
+ Motion     Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+276-26 
+ 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+AUTHORIZING RETURN OF BALANCE OF ESCROW DEPOSIT 
+ 
+WHEREAS, The application (Z-26-5-3) submitted by Dartmouth Group2, LLC at 510 East 13th 
+Avenue, seeks preliminary & final major siteplan review, a D(1) Use variance & “C” variance relief to 
+construct a 32-unit mixed use structure consisting of hotel rooms & residential units at the property located in 
+the Oceanside (OS) Zoning District. 
+ 
+WHEREAS, the application required funds to be escrowed in accordance with the provisions of 
+Chapter 276 of the Code of the City of North Wildwood in order to pay for the costs of professional services 
+incurred in connection with review of the application; and  
+ 
+WHEREAS, the application was formally withdrawn upon request of the Applicant’s attorney on 
+March 23, 2026; and 
+ 
+WHEREAS, §276-67(E)(2) provides that unused escrow balances may be returned to the Applicant 
+within 90 days upon written request by the applicant & as authorized by City Council; and 
+ 
+WHEREAS, the amount of funds submitted and escrowed was $4,800.00 & Applicant has made written 
+request for return of the unused balance, after Board professionals’ fees have been paid, which amount the 
+Chief Financial Officer of the City of North Wildwood has calculated to be $2,902.00. 
+ 
+NOW, THEREFORE, BE IT RESOLVED by the Members of Council of the City of North 
+Wildwood, in the County of Cape May and State of New Jersey as follows: 
+ 
+1. All of the allegations of the preamble are incorporated herein by this reference thereto as though the 
+same were set forth at length. 
+ 
+2. The Chief Financial Officer be and hereby is authorized to return the unused escrow balance as aforesaid 
+to the Applicant. 
+ 
+3. The Chief Financial Officer and such other officials as are necessary be and they hereby are authorized 
+to take such actions that are necessary and proper in order to effectuate the purposes and intent of this 
+resolution. 
+ 
+********************************************************************************* 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, State of New 
+Jersey, do hereby certify that the foregoing is a correct and true copy of a Resolution adopted by the 
+Mayor and Council of the City of North Wildwood at a meeting duly held on the 15th day of December, 
+2026. 
+ 
+      Dated: ___December 15, 2026_______                  Signed: ___________________________ 
+        W. Scott Jett, City Clerk                      
+    
+                 
+       Approved: __________________________        
+                                   Salvatore Zampirri, Mayor 
+ 
+ Motion     Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+275-26 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+ 
+DESIGNATION OF DATE AND TIME OF 2027 COUNCIL 
+REORGANIZATION MEETING 
+        
+BE IT RESOLVED, by the Mayor and Council of the City of North 
+Wildwood, in the County of Cape May and State of New Jersey, that the 2027 
+Reorganization Meeting of the Council of the City of North Wildwood shall be 
+held on Tuesday, January 5, 2027 at 10:00 a.m. 
+ 
+BE IT FURTHER RESOLVED, since the resolution designating the 
+employee Holidays to be observed by the City of North Wildwood during the year 
+2027 will not be adopted until the Reorganization Meeting on Tuesday, January 5, 
+2027, that Friday, January 1, 2027 shall be an employee Holiday.   
+ 
+ 
+ 
+ 
+ 
+************************************************************************************ 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, 
+State of New Jersey, do hereby certify that the foregoing is a correct and true copy of a 
+Resolution adopted by the Council of the City of North Wildwood at a meeting duly held 
+on the 15th day of December, 2026. 
+ 
+ 
+Dated: _____December 15, 2026_______           Signed: ________________________ 
+                W. Scott Jett, City Clerk 
+ 
+ 
+     APPROVED: ____________________________ 
+       Salvatore Zampirri, Mayor 
+ 
+ 
+ Motion Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+ 
+283-26 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+AWARDING CONTRACT TO FRED M. SCHIAVONE CONSTRUCTION  
+FOR PUBLIC WORKS BUILDINGS SITE PREPARATION 
+ 
+WHEREAS, bids were received by the City of North Wildwood on December 2, 2026 in 
+connection with a contract for Public Works Buildings Site Preparation; and 
+ 
+WHEREAS, three bids were received, with the apparent low bidder being Fred M. 
+Schiavone Construction; and 
+ 
+WHEREAS, the project Engineer and City Solicitor have reviewed the bid of Fred M. 
+Schiavone Construction and are satisfied that the bidder complied with the Instructions to 
+Bidders and conditions of contract award; and 
+ 
+WHEREAS, the project Engineer is satisfied that Fred M. Schiavone Construction is a 
+qualified bidder and contractor; and 
+ 
+WHEREAS, the Mayor and City Administrator have recommended award of the subject 
+contract to Fred M. Schiavone Construction. 
+ 
+NOW, THEREFORE, BE IT RESOLVED, by the Members of Council of the City of 
+North Wildwood, in the County of Cape May and State of New Jersey as follows: 
+ 
+1)  All of the statements of the preamble are repeated and are incorporated herein by this 
+reference thereto as though the same were set forth at length. 
+ 
+3)  The contract for Public Works Buildings Site Preparation hereby is awarded to Fred M. 
+Schiavone Construction for a cost not to exceed $537,661.00.   
+ 
+4)  On behalf of the City of North Wildwood, the Mayor and City Clerk be and they hereby are 
+authorized and directed to sign the contract that was included with the contract bidding materials 
+and to deliver same to Fred M. Schiavone Construction for execution and return. 
+ 
+5)  This award of contract is contingent upon receipt of a certification of funds from the City’s 
+Chief Financial Officer. 
+ 
+6) The City Clerk shall return to all bidders whose bid has been rejected and any bid security that 
+was posted. 
+ 
+7) The City Clerk shall provide copies of this resolution to all bidders whose bids have been 
+rejected hereby.  
+********************************************************************************************************************* 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, State of 
+New Jersey, do hereby certify that the foregoing is a correct and true copy of a Resolution 
+adopted by the Mayor and Council of the City of North Wildwood at a meeting duly held on the 
+15th day of December, 2026. 
+ 
+Dated: _____December 15, 2026________               Signed: ___________________________ 
+                   W. Scott Jett, City Clerk                    
+ 
+      APPROVED: ____________________________ 
+          Salvatore Zampirri, Mayor 
+ 
+ Motion Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+279-26 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+ 
+APPOINTING GOVERNING BODY MEMBER TO BOARDWALK 
+SPECIAL IMPROVEMENT DISTRICT BOARD OF DIRECTORS FOR 
+YEAR 2027  
+ 
+WHEREAS, §270-17B(1) states that the governing body of the City of North 
+Wildwood shall designate, on an annual basis, one member of said governing body to be 
+its representative on the Board of Directors of the Boardwalk Special Improvement 
+Management Corporation; and 
+WHEREAS, Council deems it prudent that Salvatore Zampirri be designated as the 
+governing body’s representative on the Board of Directors of the Boardwalk Special 
+Improvement Management Corporation for the year 2027.  
+NOW, THEREFORE, BE IT RESOLVED, by the Members of Council of the City 
+of North Wildwood, in the County of Cape May and State of New Jersey as follows: 
+1)  All of the statements of the preamble are incorporated herein by this reference thereto 
+as though the same were set forth at length. 
+ 
+2)  The appointment of Salvatore Zampirri as governing body’s representative on the 
+Board of Directors of the Boardwalk Special Improvement Management Corporation for 
+the year 2027 be and it hereby is approved. 
+ 
+3)  The City Clerk shall forward a certified copy of this Resolution to the Boardwalk 
+Special Improvement Management Corporation. 
+ 
+ 
+ 
+ 
+ 
+************************************************************************************ 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, State of New 
+Jersey, do hereby certify that the foregoing is a correct and true copy of a Resolution adopted by the 
+Mayor and Council of the City of North Wildwood at a meeting duly held on the 15th day of December, 
+2026. 
+ 
+      Dated: ___December 15, 2026______                                       Signed: ___________________________ 
+                          W. Scott Jett, City Clerk 
+ 
+ 
+ 
+                        APPROVED: ____________________________ 
+                 Kellyann Tolomeo, President pro tempore of Council 
+ 
+ Motion Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+281-26 
+
+
+
+
+
+
+
+ 
+ 
+CITY OF NORTH WILDWOOD 
+Cape May County, New Jersey 
+ 
+RESOLUTION 
+ 
+ 
+DESIGNATION OF DATE AND TIME OF 2027 COUNCIL 
+REORGANIZATION MEETING 
+        
+BE IT RESOLVED, by the Mayor and Council of the City of North 
+Wildwood, in the County of Cape May and State of New Jersey, that the 2027 
+Reorganization Meeting of the Council of the City of North Wildwood shall be 
+held on Tuesday, January 5, 2027 at 10:00 a.m. 
+ 
+BE IT FURTHER RESOLVED, since the resolution designating the 
+employee Holidays to be observed by the City of North Wildwood during the year 
+2027 will not be adopted until the Reorganization Meeting on Tuesday, January 5, 
+2027, that Friday, January 1, 2027 shall be an employee Holiday.   
+ 
+ 
+ 
+ 
+ 
+************************************************************************************ 
+I, W. Scott Jett, City Clerk of the City of North Wildwood, in the County of Cape May, 
+State of New Jersey, do hereby certify that the foregoing is a correct and true copy of a 
+Resolution adopted by the Council of the City of North Wildwood at a meeting duly held 
+on the 15th day of December, 2026. 
+ 
+ 
+Dated: _____December 15, 2026_______           Signed: ________________________ 
+                W. Scott Jett, City Clerk 
+ 
+ 
+     APPROVED: ____________________________ 
+       Salvatore Zampirri, Mayor 
+ 
+ 
+ Motion Second Aye Nay Abstain Absent 
+Tolomeo       
+Simone       
+Kane       
+Del Conte       
+Crowe       
+Bishop       
+Rullo       
+ 
+ 
+283-26 
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 1    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Batch Id: RB1       Batch Type: C   Batch Date: 12/15/26  Checking Account: CREST            G/L Credit: Budget G/L Credit
+Generate Direct Deposit: N
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+            12/15/26   01625    ADVANCED ENVIRO SYSTEMS                1515 HADDON AVE                                              
+26-02208 09/03/26   1 Repair Trash Compactor                7,304.32   6-01-26-290-026             Budget        Aprv     7     1
+                                                                       PUB WKS-MAINT OF EQUIPT OVER 1 TON      
+                                                            7,304.32 
+ 
+            12/15/26   01964    AMERIFLEX                              PO BOX 871655                                                
+26-03008 12/09/26   1 Flex/HRA Admin Fee - Dec 2026           570.00   6-01-23-220-096             Budget        Aprv    68     1
+                                                                       AMERIFLEX FEES                          
+                                                              570.00 
+ 
+            12/15/26   02011    BILLY BOB'S CAR WASH                   901 RTE 9 SOUTH                                              
+26-03034 12/10/26   1 sept/oct car wash                        91.00   6-01-25-240-026             Budget        Aprv   102     1
+                                                                       POLICE - MAINT OF OTHER EQUIP           
+                                                               91.00 
+ 
+            12/15/26   02039    COOPER ELECTRIC / BILLOWS ELEC         PO BOX 415925                                                
+26-03104 12/11/26   1 Irish Fest                            2,409.19   6-01-26-310-054             Budget        Aprv   233     1
+                                                                       BLDGS & GRNDS-ELEC LTG/EQUIP            
+                                                            2,409.19 
+ 
+            12/15/26   02213    Birch's Communications, LLC            88 Tuckahoe Road                                             
+26-03038 12/10/26   1 siren in 208                            115.00   6-01-25-240-026             Budget        Aprv   105     1
+                                                                       POLICE - MAINT OF OTHER EQUIP           
+                                                              115.00 
+ 
+            12/15/26   02324    BARBER CONSULTING SERVICES             32 CENTRAL AVENUE                                            
+26-02958 12/02/26   1 SSL VPNs                                400.00   G-02-40-100-272             Budget        Aprv    39     1
+                                                                       2023 FEMA BRIC GRANT-EQUIPMENT&SOFTWARE 
+26-03012 12/09/26   1 MIS OT - 12/1/2026                       90.00   6-01-20-100-028             Budget        Aprv    78     1
+                                                                       GEN ADM - PROF/ CONSULTANT              
+26-03012 12/09/26   2 MIS OT - 12/1/2026                       45.00   6-01-20-145-028             Budget        Aprv    79     1
+                                                                       TAX COL-OTHER PROF/ CONSULT             
+26-03012 12/09/26   3 MIS OT - 12/1/2026                       67.50   6-01-22-195-059             Budget        Aprv    80     1
+                                                                       INSP OF CONSTR-DATA PROCESSING          
+26-03012 12/09/26   4 MIS OT - 12/1/2026                      765.00   6-01-25-240-059             Budget        Aprv    81     1
+                                                                       POLICE - DATA PROCESSING EQUIP          
+                                                            1,367.50 
+ 
+            12/15/26   02335    BELLA TERRA PUBLISHING, LLC            P.O. BOX 731                                                 
+26-02995 12/07/26   1 LIGHTHOUSE SUPPLIES                     128.83   T-03-56-195-011             Budget        Aprv    56     1
+                                                                       HEREFORD LIGHTHOUSE TRUST               
+                                                              128.83 
+ 
+            12/15/26   02644    The Belasco Law Firm, LLC              111 East 17th Avenue                                         
+26-03045 12/10/26   1 PB Solictor escrow                      112.00   P-26-10-2                   Project       Aprv   106     1
+                                                                       421 W 19TH AVENUE             
+26-03045 12/10/26   2                                         112.00   Z-26-10-1                   Project       Aprv   107     1
+                                                                       121 E 18TH AVENUE             
+26-03045 12/10/26   3                                          48.00   P-26-8-1                    Project       Aprv   108     1
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 2    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+                                                                       222 E 2ND AVENUE              
+26-03046 12/10/26   1 PB Solictor escrow                       80.00   P-26-11-1                   Project       Aprv   109     1
+                                                                       2406 NEW YORK AVE             
+26-03046 12/10/26   2 PB Solictor escrow                       96.00   P-25-9-2                    Project       Aprv   110     1
+                                                                       1113 HOFFMAN CANAL            
+26-03047 12/10/26   1 PB Solictor dues                      1,362.00   6-01-21-185-028             Budget        Aprv   111     1
+                                                                       PLANNING & ZONING- LEGAL/PROF SERVICES  
+26-03101 12/11/26   1 Litigation - Foley                      144.00   6-01-20-155-027             Budget        Aprv   228     1
+                                                                       LEGAL SERV-PROF SERVICES                
+26-03101 12/11/26   2 Litigation - Foley                      806.25   6-01-20-155-027             Budget        Aprv   229     1
+                                                                       LEGAL SERV-PROF SERVICES                
+                                                            2,760.25 
+ 
+            12/15/26   02720    Blaney, Weinberg & Curio, PC           2123 Dune Drive, Suite 11                                    
+26-03097 12/11/26   1 Legal Counsel                         1,275.00   6-01-20-155-027             Budget        Aprv   226     1
+                                                                       LEGAL SERV-PROF SERVICES                
+                                                            1,275.00 
+ 
+            12/15/26   030018   COTALITY REFUNDS DEPT                  3001 HACKBERRY ROAD                                          
+26-03002 12/08/26   1 Refund of Tax Overpayment             1,783.32   6-01-55-100-002             Budget        Aprv    63     1
+                                                                       REAL ESTATE TAX REFUNDS                 
+                                                            1,783.32 
+ 
+            12/15/26   03042    The Carlsen Group Inc                  PO Box 1144                                                  
+26-03031 12/09/26   1 SHORESCAN MONTHLY                        95.00   6-01-20-120-033             Budget        Aprv    99     1
+                                                                       MUN CLK - BOOKS AND PUB                 
+                                                               95.00 
+ 
+            12/15/26   03050    C.M.C.M.U.A.                           1523 ROUTE 9 NORTH                                           
+26-03000 12/07/26   1 Tipping Fees - Oct/Nov 2026          21,645.14   6-01-31-467-099             Budget        Aprv    58     1
+                                                                       CMC TIPPING FEES                        
+26-03000 12/07/26   2 Tipping Fees - Oct/Nov 2026           4,696.24   6-01-26-310-066             Budget        Aprv    59     1
+                                                                       BLDGS & GRNDS LANDSCAPING               
+26-03000 12/07/26   3 Tipping Fees - Oct/Nov 2026          15,470.11   6-01-31-467-099             Budget        Aprv    60     1
+                                                                       CMC TIPPING FEES                        
+26-03000 12/07/26   4 Tipping Fees - Oct/Nov 2026           1,159.49   6-01-26-310-066             Budget        Aprv    61     1
+                                                                       BLDGS & GRNDS LANDSCAPING               
+                                                           42,970.98 
+ 
+            12/15/26   03084    CALIBRE PRESS, INC.                    P.O. BOX 3476                                                
+26-03025 12/09/26   1 street survival training              1,196.00   6-01-25-240-042             Budget        Aprv    94     1
+                                                                       POLICE - EDUCATION & TRAINING           
+                                                            1,196.00 
+ 
+            12/15/26   03361    COMCAST                                P.O. BOX 70219                                               
+26-02942 11/25/26   1 849905013017107                         327.89   6-01-25-240-036             Budget        Aprv    26     1
+                                                                       POLICE - OFFICE SUPPLIES                
+26-02942 11/25/26   2 8499050130035690                        356.84   6-01-25-265-036             Budget        Aprv    27     1
+                                                                       FIRE - OFFICE SUPPLIES                  
+26-02942 11/25/26   3 8499050130148675                        793.58   6-01-25-240-036             Budget        Aprv    28     1
+                                                                       POLICE - OFFICE SUPPLIES                
+26-03011 12/09/26   1 8499050130112879                        104.85   6-01-25-252-036             Budget        Aprv    70     1
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 3    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+                                                                       EM MGT- OFFICE SUPPLIES                 
+26-03011 12/09/26   2 849999999130116193                      292.89   6-01-28-370-036             Budget        Aprv    71     1
+                                                                       REC CTR - OFFICE SUPPLIES               
+26-03011 12/09/26   3 8499050130389022                        362.89   6-01-25-240-036             Budget        Aprv    72     1
+                                                                       POLICE - OFFICE SUPPLIES                
+26-03011 12/09/26   4 8499050130137710                        292.89   6-01-28-370-036             Budget        Aprv    73     1
+                                                                       REC CTR - OFFICE SUPPLIES               
+26-03011 12/09/26   5 8499050120278607                        447.47   6-01-26-290-036             Budget        Aprv    74     1
+                                                                       PUB WKS - OFFICE SUPPLIES               
+26-03011 12/09/26   6 8499050130148337                        322.38   T-03-56-195-011             Budget        Aprv    75     1
+                                                                       HEREFORD LIGHTHOUSE TRUST               
+26-03011 12/09/26   7 8499050130074012                         28.08   6-01-20-100-036             Budget        Aprv    76     1
+                                                                       GEN ADM - OFFICE SUPPLIES               
+26-03011 12/09/26   8 8499050130005552                         28.08   6-01-25-240-036             Budget        Aprv    77     1
+                                                                       POLICE - OFFICE SUPPLIES                
+                                                            3,357.84 
+ 
+            12/15/26   03383    ATLANTIC CITY ELECTRIC                 P.O. BOX 13610                                               
+26-03006 12/08/26   1 ELECTRIC DEC 2026 STREETS            19,958.20   6-01-31-435-010             Budget        Aprv    65     1
+                                                                       STREET LIGHTING COSTS                   
+26-03006 12/08/26   2 ELECTRIC DEC 2026 TRAFFIC               907.11   6-01-31-436-010             Budget        Aprv    66     1
+                                                                       TRAFFIC LIGHT COSTS                     
+26-03006 12/08/26   3 ELECTRIC DEC 2026 STREETS            14,311.96   6-01-31-430-010             Budget        Aprv    67     1
+                                                                       ELECTRICITY COSTS                       
+                                                           35,177.27 
+ 
+            12/15/26   03635    Cape May Star and Wave                 P.O. Box 2427                                                
+26-03001 12/07/26   1 PB Legal ad                              83.50   6-01-21-185-021             Budget        Aprv    62     1
+                                                                       PLANNING & ZONING - LEGAL ADVERTISING   
+                                                               83.50 
+ 
+            12/15/26   04027    DIAMOND M LUMBER CO.                   1883 ROUTE 38                                                
+26-02797 11/10/26   1 Lumber for B&G & NWBP                 1,630.72   6-01-26-310-058             Budget        Aprv    24     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-02797 11/10/26   2 Lumber for B&G & NWBP                 1,428.80   6-01-28-380-058             Budget        Aprv    25     1
+                                                                       LFGDS - OTHER EQUIP & SUPPLIES          
+                                                            3,059.52 
+ 
+            12/15/26   04182    Dell Marketing L.P.                    C/O Dell USA L.P.                                            
+26-02192 09/02/26   1 Computer - Tax Office                 2,129.17   6-01-20-130-036             Budget        Aprv     6     1
+                                                                       FIN ADM - OFFICE SUPPLIES               
+26-02240 09/08/26   1 Laptops for PD                        6,248.46   6-01-25-240-059             Budget        Aprv     8     1
+                                                                       POLICE - DATA PROCESSING EQUIP          
+26-02241 09/08/26   1 Booking Room Computers                3,801.92   6-01-25-240-059             Budget        Aprv     9     1
+                                                                       POLICE - DATA PROCESSING EQUIP          
+                                                           12,179.55 
+ 
+            12/15/26   04991    Dias Creek Diesel                      307 N Railroad Ave                                           
+26-02973 12/03/26   1 REPAIR LADDER 2 HYDRAULIC LEAK        2,144.43   6-01-25-265-025             Budget        Aprv    44     1
+                                                                       FIRE - MAINTENANCE OF VEHICLES          
+                                                            2,144.43 
+ 
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 4    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+            12/15/26   05743    ENTERPRISE FM TRUST                    PO BOX 800089                                                
+26-03106 12/11/26   1 Lease Payments - Nov/Dec 2026        32,214.95   6-01-26-315-025             Budget        Aprv   235     1
+                                                                       FLEET MAINT - LEASE PAYMENTS            
+26-03106 12/11/26   2 Lease Payments - Nov/Dec 2026        27,865.65   6-01-26-315-025             Budget        Aprv   236     1
+                                                                       FLEET MAINT - LEASE PAYMENTS            
+                                                           60,080.60 
+ 
+            12/15/26   06125    Fabulous Fitness by Lynne, LLC         5910 Seaview Avenue                                          
+26-02971 12/03/26   1 CHAIR YOGA INSTRUCTOR                    40.00   T-03-56-190-011             Budget        Aprv    42     1
+                                                                       RECREATION CENTER                       
+                                                               40.00 
+ 
+            12/15/26   06194    FRED M. SCHIAVONE CONSTRUCTION         P.O. BOX 416                                                 
+26-03010 08/19/25   1 Boardwalk Phase 1 - Pay 10          135,480.50   G-02-40-100-266             Budget        Aprv    69     1
+                                                                       2024 NJ UEZ Boardwalk Rehab Phase III   
+                                                          135,480.50 
+ 
+            12/15/26   06505    Treasurer, State of New Jersey         Admin Office of the Courts                                   
+26-03048 12/10/26   1 Court admin fees                         50.00   6-01-43-490-044             Budget        Aprv   112     1
+                                                                       MUN CT - PROF ASSN DUES                 
+                                                               50.00 
+ 
+            12/15/26   07046    GENERAL CODE, LLC                      P.O. Box 772512                                              
+26-03032 12/09/26   1 ECODE 360 ANNUAL MAINT.               1,295.00   6-01-20-120-105             Budget        Aprv   100     1
+                                                                       MUN CLK - CODIF. OF ORDS                
+                                                            1,295.00 
+ 
+            12/15/26   07074    GENTILINI FORD, INC.                   555 JOHN S. PENN BOULEVARD                                   
+26-02699 10/30/26   1 102D1 Kit 5C3Z 3249 BA                  112.64   6-01-26-290-025             Budget        Aprv    20     1
+                                                                       PUB WKS-MAINT OF VEHICLES UNDER 1 TON   
+26-03091 12/11/26   1 RB5Z*7862187*AA Sheild                  184.40   6-01-26-290-025             Budget        Aprv   224     1
+                                                                       PUB WKS-MAINT OF VEHICLES UNDER 1 TON   
+                                                              297.04 
+ 
+            12/15/26   07087    Gellyball South Jersey                 400 Sycamore Avenue                                          
+26-01053 05/01/26   1 Gellyball 2 Hour Event 7/23/26          950.00   T-03-56-190-011             Budget        Aprv     4     1
+                                                                       RECREATION CENTER                       
+                                                              950.00 
+ 
+            12/15/26   07242    GLOCK PROFESSIONAL, INC                PO BOX 1254                                                  
+26-03037 12/10/26   1 armorer course                          300.00   6-01-25-240-042             Budget        Aprv   103     1
+                                                                       POLICE - EDUCATION & TRAINING           
+26-03037 12/10/26   2 armorer course                          300.00   6-01-25-240-042             Budget        Aprv   104     1
+                                                                       POLICE - EDUCATION & TRAINING           
+                                                              600.00 
+ 
+            12/15/26   07317    GreatAmerica                           PO BOX 660831                                                
+26-03030 12/09/26   1 POSTAGE MACHINE LEASE                   252.00   6-01-20-120-022             Budget        Aprv    98     1
+                                                                       MUN CLK - POSTAGE                       
+                                                              252.00 
+ 
+            12/15/26   08013    CAPE MAY COUNTY HERALD                 1508 ROUTE 47 SOUTH                                          
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 5    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-00477 02/26/26   1 PB Legal ad                              80.97   6-01-21-185-021             Budget        Aprv     1     1
+                                                                       PLANNING & ZONING - LEGAL ADVERTISING   
+26-02719 10/30/26   1 PB legal ad                              58.97   P-26-2-4                    Project       Aprv    22     1
+                                                                       121 W 4TH AVENUE              
+26-02970 12/03/26   1 PB Legal ad                             107.25   6-01-21-185-021             Budget        Aprv    41     1
+                                                                       PLANNING & ZONING - LEGAL ADVERTISING   
+                                                              247.19 
+ 
+            12/15/26   09116    ISLAND TECH SERVICES                   980 S. 2ND ST                                                
+26-00683 03/13/26   1 install graphics on vehicle           2,185.00   6-01-25-240-051             Budget        Aprv     3     1
+                                                                       POLICE - PURCH OF VEHICLES              
+                                                            2,185.00 
+ 
+            12/15/26   10077    JOYCEMEDIA                             41 PARK DRIVE                                                
+26-02945 11/30/26   1 Lighthouse Website                       29.95   T-03-56-195-011             Budget        Aprv    33     1
+                                                                       HEREFORD LIGHTHOUSE TRUST               
+26-02990 12/07/26   1 Large Site Hosting                      444.45   6-01-20-100-028             Budget        Aprv    55     1
+                                                                       GEN ADM - PROF/ CONSULTANT              
+                                                              474.40 
+ 
+            12/15/26   10205    J. BYRNE AGENCY, INC.                  5200 NEW JERSEY AVENUE                                       
+26-02944 11/25/26   1 Supplemental Flood Invoice              757.00   6-01-23-210-093             Budget        Aprv    31     1
+                                                                       INSURANCE-FLOOD/ ACCIDENT               
+26-02944 11/25/26   2 Supplemental Flood Invoice              394.00   6-01-23-210-093             Budget        Aprv    32     1
+                                                                       INSURANCE-FLOOD/ ACCIDENT               
+                                                            1,151.00 
+ 
+            12/15/26   11002    KINDLE AUTO PLAZA                      P.O. BOX 730                                                 
+26-02953 11/30/26   1 1 BAGM 49H8 battery                     284.95   6-01-26-290-027             Budget        Aprv    35     1
+                                                                       PUB WKS MAINT CITY FLEET UNDER 1 TON    
+26-02953 11/30/26   2 CF                                       80.00   6-01-26-290-027             Budget        Aprv    36     1
+                                                                       PUB WKS MAINT CITY FLEET UNDER 1 TON    
+26-02953 11/30/26   3 Misc charge                              12.00   6-01-26-290-027             Budget        Aprv    37     1
+                                                                       PUB WKS MAINT CITY FLEET UNDER 1 TON    
+26-02953 11/30/26   4 Aux1 Batter                             169.95   6-01-26-290-027             Budget        Aprv    38     1
+                                                                       PUB WKS MAINT CITY FLEET UNDER 1 TON    
+                                                              546.90 
+ 
+            12/15/26   11048    K.O. SPORTS                            2001 E. MOYAMENSING AVE                                      
+26-02987 12/04/26   1 STAFF UNIFORMS                          927.00   6-01-28-370-043             Budget        Aprv    51     1
+                                                                       REC CTR - UNIFORMS                      
+                                                              927.00 
+ 
+            12/15/26   12287    L. FEROZZI CONCRETE COMPANY            3010 SUNSET AVENUE                                           
+26-03033 01/01/26   1 Boardwalk Phase 1A Pay 15           235,079.71   C-04-55-967-010             Budget        Aprv   101     1
+                                                                       1967 - STREETS, ROADS, & BULKHEADS      
+                                                          235,079.71 
+ 
+            12/15/26   12732    Lg Genesis Cleaning Services           2405 Delaware Ave                                            
+26-02523 10/14/26   1 September cleaning                    2,290.00   6-01-25-240-026             Budget        Aprv    14     1
+                                                                       POLICE - MAINT OF OTHER EQUIP           
+26-02523 10/14/26   2 September cleaning                      350.00   6-01-25-240-026             Budget        Aprv    15     1
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 6    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+                                                                       POLICE - MAINT OF OTHER EQUIP           
+                                                            2,640.00 
+ 
+            12/15/26   13076    Cape May MAC                           P.O. BOX 340                                                 
+26-02998 12/07/26   1 2027 LIGHTHOUSE AD                      450.00   T-03-56-195-011             Budget        Aprv    57     1
+                                                                       HEREFORD LIGHTHOUSE TRUST               
+                                                              450.00 
+ 
+            12/15/26   13691    MC MASTER-CARR SUPPLY CO.              P.O. BOX 7690                                                
+26-03086 12/11/26   1 Set Screws                               26.30   6-01-26-290-038             Budget        Aprv   212     1
+                                                                       PUB WKS-GEN HDWR & MINOR TOOLS          
+26-03086 12/11/26   2 Set Screws                               24.86   6-01-26-290-038             Budget        Aprv   213     1
+                                                                       PUB WKS-GEN HDWR & MINOR TOOLS          
+26-03086 12/11/26   3 Shipping                                 11.99   6-01-26-290-038             Budget        Aprv   214     1
+                                                                       PUB WKS-GEN HDWR & MINOR TOOLS          
+                                                               63.15 
+ 
+            12/15/26   13880    Mike Zyndorf Const. Equipment          6481 Harding Highway                                         
+26-02151 08/26/26   1 Caterpillar 313FL-GC                  5,250.00   C-04-55-902-010             Budget        Aprv     5     1
+                                                                       ORD. 1902 - BUILDINGS, BEACHES, GROUNDS 
+26-02504 10/08/26   3 new contract                          1,025.00   C-04-56-007-002             Budget        Aprv    13     1
+                                                                       2007 - BUILDINGS, GROUNDS, & BEACHES    
+26-03084 12/11/26   1 Fuel charge 7 Gall diesel                59.50   6-01-26-290-054             Budget        Aprv   209     1
+                                                                       PUB WKS-ELEC, LTG & EQUIP               
+26-03088 12/11/26   1 Lighting Bonfire-Delivery Only          550.00   6-01-26-290-054             Budget        Aprv   219     1
+                                                                       PUB WKS-ELEC, LTG & EQUIP               
+                                                            6,884.50 
+ 
+            12/15/26   13886    Mosca Design, Inc.                     355 Park Avenue                                              
+26-02717 10/30/26   1 Holly decor NJ Ave pole lights        1,670.43   6-01-26-310-058             Budget        Aprv    21     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+                                                            1,670.43 
+ 
+            12/15/26   13920    MARGARET MACE HOME & SCHOOL            ASSOCIATION                                                  
+26-03099 12/11/26   1 Pizza with Santa Donation               250.00   6-01-31-420-200             Budget        Aprv   227     1
+                                                                       CEL OF PE - EVENTS                      
+                                                              250.00 
+ 
+            12/15/26   14030    NW FIRE CO. #1                         1409 CENTRAL AVENUE                                          
+26-02959 12/02/26   1 Clothing Allowance - 2026             2,000.00   6-01-25-255-099             Budget        Aprv    40     1
+                                                                       AID TO VOLUNTEER FIRE DEPTS             
+                                                            2,000.00 
+ 
+            12/15/26   14721    Northeast Sweepers & Rentals           20 Montesano Road                                            
+26-03090 12/11/26   1 36" Gutter Broom x12                  2,640.00   6-01-26-290-026             Budget        Aprv   221     1
+                                                                       PUB WKS-MAINT OF EQUIPT OVER 1 TON      
+26-03090 12/11/26   2 Clamping Strip                          116.10   6-01-26-290-026             Budget        Aprv   222     1
+                                                                       PUB WKS-MAINT OF EQUIPT OVER 1 TON      
+26-03090 12/11/26   3 36" Gutter Broom x12 shipping           398.14   6-01-26-290-026             Budget        Aprv   223     1
+                                                                       PUB WKS-MAINT OF EQUIPT OVER 1 TON      
+                                                            3,154.24 
+ 
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 7    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+            12/15/26   18006    R&R RADAR, INC.                        762 WHITE HORSE PIKE                                         
+26-02540 10/14/26   1 service and software                    125.00   6-01-25-240-058             Budget        Aprv    17     1
+                                                                       POLICE-OTHER EQUIP & SUPPLIES           
+26-02540 10/14/26   2 service and software                    300.00   6-01-25-240-029             Budget        Aprv    18     1
+                                                                       POLICE-CONTRACTUAL SERVICES             
+                                                              425.00 
+ 
+            12/15/26   18011    V.E. RALPH & SON, INC.                 P.O. BOX 633                                                 
+26-02972 12/03/26   1 EMS SUPPLIES                            599.38   6-01-25-265-094             Budget        Aprv    43     1
+                                                                       FIRE - MEDICAL SUPPLIES                 
+                                                              599.38 
+ 
+            12/15/26   18014    Eagle Leasing                          PO Box 671556                                                
+26-03085 12/11/26   1 Container rental 11.25-12.22            199.00   6-01-26-290-060             Budget        Aprv   210     1
+                                                                       PUB WRKS- VEHICLE STORAGE & MAINTENANCE 
+26-03085 12/11/26   2 supp admin fee                            9.95   6-01-26-290-060             Budget        Aprv   211     1
+                                                                       PUB WRKS- VEHICLE STORAGE & MAINTENANCE 
+                                                              208.95 
+ 
+            12/15/26   18951    Reading Fire Equipment Inc.            2200 Perkiomen Ave                                           
+26-00652 03/11/26   1 T/O GEAR ALESANDRINI/COLE             2,211.53   6-01-25-265-032             Budget        Aprv     2     1
+                                                                       FIRE - CLOTHING & UNIFORMS              
+                                                            2,211.53 
+ 
+            12/15/26   190009   SHORE COUNSELING, LLC                  701 West Ave                                                 
+26-02724 01/06/26   1 Counseling Program-4th Qtr 26         1,030.00   6-01-20-100-028             Budget        Aprv    23     1
+                                                                       GEN ADM - PROF/ CONSULTANT              
+                                                            1,030.00 
+ 
+            12/15/26   19026    SNAP-ON INDUSTRIAL                     21755 NETWORK PLACE                                          
+26-02373 09/17/26   1 PROLINK+ & 1YR TRADE 2YR             10,441.20   6-01-26-290-028             Budget        Aprv    10     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+26-02373 09/25/26   2 Ball Joint Press Master Set             488.43   6-01-26-290-028             Budget        Aprv    11     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+                                                           10,929.63 
+ 
+            12/15/26   19051    SUNBELT RENTALS, INC                   PO Box 409211                                                
+26-02454 10/01/26   1 Light Tower Rental                      216.35   6-01-26-290-054             Budget        Aprv    12     1
+                                                                       PUB WKS-ELEC, LTG & EQUIP               
+                                                              216.35 
+ 
+            12/15/26   19090    SMELTZER & SONS                        1139 ROUTE 9 SOUTH                                           
+26-02947 11/30/26   1 15 STRAW BAILS (BONFIRE)                135.00   6-01-26-290-058             Budget        Aprv    34     1
+                                                                       PUB WKS - OTHER EQUIP & SUPPL           
+                                                              135.00 
+ 
+            12/15/26   19216    SOUTH JERSEY GAS CO                    P.O. BOX 6091                                                
+26-03013 12/09/26   1 2118040000                              235.48   6-01-31-446-010             Budget        Aprv    82     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   2 4338040000                              305.33   6-01-31-446-010             Budget        Aprv    83     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   3 4630140000                              305.35   6-01-31-446-010             Budget        Aprv    84     1
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 8    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   4 1920140000                              276.65   6-01-31-446-010             Budget        Aprv    85     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   5 3478040000                               51.02   6-01-31-446-010             Budget        Aprv    86     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   6 1340140000                              588.30   6-01-31-446-010             Budget        Aprv    87     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   7 4139040000                            1,145.28   6-01-31-446-010             Budget        Aprv    88     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   8 9379040000                              126.25   6-01-31-446-010             Budget        Aprv    89     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/09/26   9 2118040000                              627.65   6-01-31-446-010             Budget        Aprv    90     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/10/26  10 7283140000                              470.12   6-01-31-446-010             Budget        Aprv    91     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/10/26  11 3899040000                               52.85   6-01-31-446-010             Budget        Aprv    92     1
+                                                                       NATURAL GAS COSTS                       
+26-03013 12/10/26  12 2951140000                              208.63   6-01-31-446-010             Budget        Aprv    93     1
+                                                                       NATURAL GAS COSTS                       
+                                                            4,392.91 
+ 
+            12/15/26   19335    STATE TOXICOLOGY LABORATORY            DIVISION OF CRIMINAL JUSTICE                                 
+26-03027 12/09/26   1 applicant tests                         495.00   6-01-25-240-093             Budget        Aprv    95     1
+                                                                       POLICE - MEDICAL EXPENSES               
+                                                              495.00 
+ 
+            12/15/26   19754    STTC TIRE SERVICE                      716 WADE BLVD                                                
+26-03087 12/11/26   1 DRS road service                        320.00   6-01-26-290-028             Budget        Aprv   215     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+26-03087 12/11/26   2 DRSFSM Fuel charge                       20.00   6-01-26-290-028             Budget        Aprv   216     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+26-03087 12/11/26   3 DRSMILE mileage                          86.40   6-01-26-290-028             Budget        Aprv   217     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+26-03087 12/11/26   4 173001001 M21575R175 RDMSTR RM          247.00   6-01-26-290-028             Budget        Aprv   218     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+                                                              673.40 
+ 
+            12/15/26   19983    Riverside Shells, Inc.                 PO Box 634                                                   
+26-03092 12/11/26   1 2 loads for Greek church              1,512.00   6-01-26-290-094             Budget        Aprv   225     1
+                                                                       PUB WKS-PAVING & REP OF STS             
+                                                            1,512.00 
+ 
+            12/15/26   20101    TRIAD ASSOCIATES                       1301 WEST FOREST GROVE ROAD                                  
+26-03102 12/11/26   1 AA Housing Rehab Manual                  46.25   T-03-56-152-011             Budget        Aprv   230     1
+                                                                       AFFORDABLE HOUSING TRUST                
+26-03102 12/11/26   2 AA Housing Rehab Manual                 365.00   T-03-56-152-011             Budget        Aprv   231     1
+                                                                       AFFORDABLE HOUSING TRUST                
+26-03102 12/11/26   3 AA Housing Rehab Manual                  92.50   T-03-56-152-011             Budget        Aprv   232     1
+                                                                       AFFORDABLE HOUSING TRUST                
+                                                              503.75 
+ 
+            12/15/26   20179    TRIUS, INC.                            PO BOX 158                                                   
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 9    
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-02943 11/25/26   1 PTO PUMP                              2,966.93   6-01-26-290-028             Budget        Aprv    29     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+26-02943 11/30/26   2 Freight                                  48.82   6-01-26-290-028             Budget        Aprv    30     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+                                                            3,015.75 
+ 
+            12/15/26   20250    TAYLOR OIL COMPANY                     P.O. BOX 974                                                 
+26-02979 12/04/26   1 No Lead Gasoline - 12/1/26            5,340.87   6-01-31-460-010             Budget        Aprv    46     1
+                                                                       GASOLINE COSTS                          
+26-03005 12/08/26   1 640014                                3,540.83   6-01-31-460-010             Budget        Aprv    64     1
+                                                                       GASOLINE COSTS                          
+                                                            8,881.70 
+ 
+            12/15/26   20273    TRINITY CODE INSPECTIONS LLC           735 SHUNPIKE ROAD                                            
+26-03029 12/09/26   1 November 2026 Electrical Fees         5,623.00   T-03-56-150-011             Budget        Aprv    96     1
+                                                                       UCC-THIRD PARTY                         
+26-03029 12/09/26   2 November 2026 Plumbing fees           5,654.00   T-03-56-150-011             Budget        Aprv    97     1
+                                                                       UCC-THIRD PARTY                         
+                                                           11,277.00 
+ 
+            12/15/26   20874    Twin Rocks Water                       1985 Swarthmore Ave                                          
+26-02527 10/14/26   1 water                                    89.91   6-01-25-240-036             Budget        Aprv    16     1
+                                                                       POLICE - OFFICE SUPPLIES                
+26-02541 10/14/26   1 water                                   189.82   6-01-25-240-036             Budget        Aprv    19     1
+                                                                       POLICE - OFFICE SUPPLIES                
+                                                              279.73 
+ 
+            12/15/26   20976    PRE-EMPLOYMENT SCREENING               PO Box 1241                                                  
+26-02978 12/03/26   1 Employee Background Verif.               28.00   6-01-20-100-028             Budget        Aprv    45     1
+                                                                       GEN ADM - PROF/ CONSULTANT              
+26-02989 12/07/26   1 Employee Background Verif.              143.00   6-01-20-100-028             Budget        Aprv    52     1
+                                                                       GEN ADM - PROF/ CONSULTANT              
+26-02989 12/07/26   2 Employee Background Verif.              168.00   6-01-20-100-028             Budget        Aprv    53     1
+                                                                       GEN ADM - PROF/ CONSULTANT              
+26-02989 12/07/26   3 Employee Background Verif.              436.00   6-01-20-100-028             Budget        Aprv    54     1
+                                                                       GEN ADM - PROF/ CONSULTANT              
+                                                              775.00 
+ 
+            12/15/26   22054    NAPA Auto Parts                        GENUINE PARTS COMPANY - DEL161                               
+26-02982 12/04/26   1 Parts/Service                           337.97   6-01-26-290-025             Budget        Aprv    47     1
+                                                                       PUB WKS-MAINT OF VEHICLES UNDER 1 TON   
+26-02982 12/04/26   2 Parts/Service                           337.97   6-01-26-290-026             Budget        Aprv    48     1
+                                                                       PUB WKS-MAINT OF EQUIPT OVER 1 TON      
+26-02982 12/04/26   3 Parts/Service                           337.97   6-01-26-290-027             Budget        Aprv    49     1
+                                                                       PUB WKS MAINT CITY FLEET UNDER 1 TON    
+26-02982 12/04/26   4 Parts/Service                           337.96   6-01-26-290-028             Budget        Aprv    50     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+                                                            1,351.87 
+ 
+            12/15/26   23001    THOMSON REUTERS                        PO BOX 6292                                                  
+26-03049 12/10/26   1 2026 Criminal and MV Law                570.00   6-01-43-490-033             Budget        Aprv   113     1
+                                                                       MUN CT - BOOKS & PUBLICATIONS           
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 10   
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-03105 12/11/26   1 WEST ONLINE                             249.60   6-01-20-120-033             Budget        Aprv   234     1
+                                                                       MUN CLK - BOOKS AND PUB                 
+                                                              819.60 
+ 
+            12/15/26   27267    GENTILINI CHEVROLET, LLC               500 John S. Penn Boulevard                                   
+26-03089 12/11/26   1 Ret1c Switch 84514420                    65.08   6-01-26-290-027             Budget        Aprv   220     1
+                                                                       PUB WKS MAINT CITY FLEET UNDER 1 TON    
+                                                               65.08 
+ 
+            12/15/26   02188    BANK OF AMERICA                        P.O. BOX 15731                                               
+26-03050 11/04/26   1 Claude Monthly Subscription             125.00   6-01-20-100-036             Budget        Aprv   114     1
+                                                                       GEN ADM - OFFICE SUPPLIES               
+26-03051 11/24/26   1 00283800200992611241343  BOTTL           38.94   6-01-25-265-056             Budget        Aprv   115     1
+                                                                       FIRE - FIRE & SAFETY EQUIPMENT          
+26-03052 11/02/26   1 American Coastal Coalition Ann          500.00   6-01-20-100-044             Budget        Aprv   116     1
+                                                                       GEN ADM - PROF ASSOC DUES               
+26-03053 10/30/26   1 AMAZON MKTPL Traffic cone conn           16.78   6-01-26-310-058             Budget        Aprv   117     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03053 11/08/26   2 amazon cables                            26.54   6-01-26-290-096             Budget        Aprv   118     1
+                                                                       PUB WKS - STREET SIGNS                  
+26-03053 11/08/26   3 AMAZON MKTPL office supplies a          153.31   6-01-26-310-058             Budget        Aprv   119     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03053 11/07/26   4 AMAZON MKTPL 246Z13QZ3 - Purch          161.48   6-01-25-267-036             Budget        Aprv   120     1
+                                                                       FIRE SFTY/BUR-OFFICE SUPPLIES           
+26-03053 11/12/26   5 113-8572509-4481817 WADERS              111.49   6-01-25-265-032             Budget        Aprv   121     1
+                                                                       FIRE - CLOTHING & UNIFORMS              
+26-03053 11/11/26   6 Amazon.com Lighthouse decor ba           89.92   6-01-26-310-058             Budget        Aprv   122     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03053 11/12/26   7 Amazon Network Switch                 1,299.95   6-01-20-100-036             Budget        Aprv   123     1
+                                                                       GEN ADM - OFFICE SUPPLIES               
+26-03053 11/14/26   8 113-3819113-1293018 ABSORBENT            96.80   6-01-25-265-056             Budget        Aprv   124     1
+                                                                       FIRE - FIRE & SAFETY EQUIPMENT          
+26-03053 11/14/26   9 Amazon Ribbon                            29.97   6-01-20-100-036             Budget        Aprv   125     1
+                                                                       GEN ADM - OFFICE SUPPLIES               
+26-03053 11/15/26  10 113-0065806-6557864 CAUTION TA           29.73   6-01-25-265-056             Budget        Aprv   126     1
+                                                                       FIRE - FIRE & SAFETY EQUIPMENT          
+26-03053 11/13/26  11 113-5615870-0434612 TRUFUEL              49.00   6-01-25-265-025             Budget        Aprv   127     1
+                                                                       FIRE - MAINTENANCE OF VEHICLES          
+26-03053 11/17/26  12 113-5615870-0434612 TRUFUEL              27.49   6-01-25-265-024             Budget        Aprv   128     1
+                                                                       FIRE - MAINT & REPAIRS                  
+26-03053 11/18/26  13 amazon paint rollers                     41.99   6-01-26-290-096             Budget        Aprv   129     1
+                                                                       PUB WKS - STREET SIGNS                  
+26-03053 11/18/26  14 amazon paint roller                      83.92   6-01-26-290-096             Budget        Aprv   130     1
+                                                                       PUB WKS - STREET SIGNS                  
+26-03053 11/19/26  15 113-6015699-4593801 WADERS            1,356.20   6-01-25-265-032             Budget        Aprv   131     1
+                                                                       FIRE - CLOTHING & UNIFORMS              
+26-03053 11/19/26  16 amazon faucet hose                       32.46   6-01-26-290-055             Budget        Aprv   132     1
+                                                                       PUB WKS-PLBING/AC/HTG EQUIP             
+26-03053 11/22/26  17 binders, paper clips, folders           109.27   6-01-25-240-036             Budget        Aprv   133     1
+                                                                       POLICE - OFFICE SUPPLIES                
+26-03053 11/20/26  18 amazon wheels                           100.69   6-01-26-290-026             Budget        Aprv   134     1
+                                                                       PUB WKS-MAINT OF EQUIPT OVER 1 TON      
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 11   
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-03053 11/21/26  19 113-7785932-4337834 PAPER TOWE           56.80   6-01-28-370-035             Budget        Aprv   135     1
+                                                                       REC CTR - JANITORIAL SUPPLIES           
+26-03053 11/21/26  20 113-7785932-4337934 THERMOSTAT           33.98   6-01-28-370-058             Budget        Aprv   136     1
+                                                                       REC CTR-OTHER EQUIP & SUPPLIES          
+26-03053 11/23/26  21 Amazon Network Switch                   759.95   6-01-20-100-036             Budget        Aprv   137     1
+                                                                       GEN ADM - OFFICE SUPPLIES               
+26-03053 11/23/26  22 113-1004324-3747403 REPLACEMEN            6.99   6-01-28-370-058             Budget        Aprv   138     1
+                                                                       REC CTR-OTHER EQUIP & SUPPLIES          
+26-03054 11/19/26   1 ANJR SIMS - Purchase                    450.00   6-01-26-290-044             Budget        Aprv   139     1
+                                                                       PUB WKS - PROF ASSN DUES                
+26-03055 11/02/26   1 BILLOWS ELECTRIC SUPPLY suplie          522.02   6-01-26-310-054             Budget        Aprv   140     1
+                                                                       BLDGS & GRNDS-ELEC LTG/EQUIP            
+26-03055 11/16/26   2 BILLOWS ELECTRIC SUPPLY Lighth          561.33   6-01-26-310-054             Budget        Aprv   141     1
+                                                                       BLDGS & GRNDS-ELEC LTG/EQUIP            
+26-03056 11/16/26   1 483175550 DECORATIONS FOR HERE          462.55   6-01-28-370-065             Budget        Aprv   142     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03056 11/17/26   2 TAX CREDIT ON ORDER #483175550           28.74-  6-01-28-370-065             Budget        Aprv   143     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03057 11/09/26   1 Back to School Silver Sponsor           530.40   T-03-56-200-011             Budget        Aprv   144     1
+                                                                       TOURIST DEVELOPMENT COMMISSION          
+26-03058 11/18/26   1 BALLOONS AND DECORATIONS FOR K           85.50   T-03-56-190-011             Budget        Aprv   145     1
+                                                                       RECREATION CENTER                       
+26-03059 11/02/26   1 91423686 PAINT BASKETBALL COUR        2,182.50   T-03-56-190-011             Budget        Aprv   146     1
+                                                                       RECREATION CENTER                       
+26-03060 11/16/26   1 FBINAA NJ 4th quarter mtg- Mad          275.00   6-01-25-240-041             Budget        Aprv   147     1
+                                                                       POLICE - CONFERENCES AND MTGS           
+26-03061 11/14/26   1 FEDEX538950099 - Purchase                15.65   6-01-20-145-036             Budget        Aprv   148     1
+                                                                       TAX COL- OFFICE SUPPL                   
+26-03062 10/29/26   1 Supplies for City Hall project           43.85   6-01-26-310-058             Budget        Aprv   149     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03062 11/09/26   2 3904474 LIGHTS FOR LIGHTHOUSE         1,007.04   6-01-28-370-065             Budget        Aprv   150     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03062 11/10/26   3 MINI NET LIGHTS FOR LIGHTHOUSE          571.12   6-01-28-370-065             Budget        Aprv   151     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03062 11/10/26   4 THE HOME DEPOT #0943 - Purchas          105.68   6-01-26-290-055             Budget        Aprv   152     1
+                                                                       PUB WKS-PLBING/AC/HTG EQUIP             
+26-03062 11/10/26   5 THE HOME DEPOT #0943 - Purchas           82.92   6-01-26-290-055             Budget        Aprv   153     1
+                                                                       PUB WKS-PLBING/AC/HTG EQUIP             
+26-03062 11/10/26   6 Supplies for Lighthouse christ           49.90   6-01-26-310-058             Budget        Aprv   154     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03062 11/10/26   7 WK43579399 LIGHTS FOR LIGHTHOU          401.42   6-01-28-370-065             Budget        Aprv   155     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03062 11/10/26   8 Zip ties for lighthouse decora           74.50   6-01-26-310-058             Budget        Aprv   156     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03062 11/12/26   9 Supplies Lighthouse deocr                 9.94   6-01-26-310-058             Budget        Aprv   157     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03062 11/16/26  10 Lighthouse Supplies                     133.66   6-01-26-310-058             Budget        Aprv   158     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03062 11/17/26  11 SUPPLIES FOR HEREFORD LIGHTHOU          156.47   6-01-28-370-044             Budget        Aprv   159     1
+                                                                       REC CTR-PROF ASSOC DUES                 
+26-03062 11/18/26  12 THE HOME DEPOT Supplies LH              601.62   6-01-26-310-054             Budget        Aprv   160     1
+                                                                       BLDGS & GRNDS-ELEC LTG/EQUIP            
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 12   
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-03062 11/18/26  13 THE HOME DEPOT #0943 - Purchas          137.26   6-01-26-290-055             Budget        Aprv   161     1
+                                                                       PUB WKS-PLBING/AC/HTG EQUIP             
+26-03062 11/18/26  14 Holiday Decorations Lighthouse           29.90   6-01-26-310-058             Budget        Aprv   162     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03062 11/25/26  15 09436209647 STORM SUPPLIES               97.87   6-01-25-265-056             Budget        Aprv   163     1
+                                                                       FIRE - FIRE & SAFETY EQUIPMENT          
+26-03062 11/24/26  16 WH53477986 BATTERIES                     74.86   6-01-28-370-058             Budget        Aprv   164     1
+                                                                       REC CTR-OTHER EQUIP & SUPPLIES          
+26-03062 11/04/26  17 THE HOME DEPOT Xmas Decor Ligh          927.99   T-03-56-190-011             Budget        Aprv   165     1
+                                                                       RECREATION CENTER                       
+26-03062 11/13/26  18 WH52012572 LIGHTS FOR HEREFORD          323.46   T-03-56-190-011             Budget        Aprv   166     1
+                                                                       RECREATION CENTER                       
+26-03062 11/17/26  19 WH52547122 REINDEER FOR HEREFO          129.00   T-03-56-190-011             Budget        Aprv   167     1
+                                                                       RECREATION CENTER                       
+26-03063 11/23/26   1 HARBOR FREIGHT TOOLS3305 - Pur          119.59   6-01-26-290-038             Budget        Aprv   168     1
+                                                                       PUB WKS-GEN HDWR & MINOR TOOLS          
+26-03063 11/23/26   2 HARBOR FREIGHT TOOLS3305 - Cre            4.61-  6-01-26-290-038             Budget        Aprv   169     1
+                                                                       PUB WKS-GEN HDWR & MINOR TOOLS          
+26-03064 11/20/26   1 PAYPAL  NJ IAAI - Purchase (sp          650.00   6-01-25-267-041             Budget        Aprv   170     1
+                                                                       FIRE SFTY/BUR-CONF & MEETINGS           
+26-03064 11/20/26   2 PAYPAL  NJ IAAI - Purchase (Bu          650.00   6-01-25-267-041             Budget        Aprv   171     1
+                                                                       FIRE SFTY/BUR-CONF & MEETINGS           
+26-03065 11/02/26   1 Laminating Supplies                      92.73   6-01-20-120-036             Budget        Aprv   172     1
+                                                                       MUN CLK - OFFICE SUPPLIES               
+26-03066 10/30/26   1 Dog Tags 2027                           183.55   6-01-20-120-036             Budget        Aprv   173     1
+                                                                       MUN CLK - OFFICE SUPPLIES               
+26-03067 11/04/26   1 IN  HALLOC INC LEADER PRI - Al           80.45   6-01-25-267-036             Budget        Aprv   174     1
+                                                                       FIRE SFTY/BUR-OFFICE SUPPLIES           
+26-03067 11/04/26   2 IN  HALLOC INC LEADER PRI - Pu          240.03   6-01-20-120-036             Budget        Aprv   175     1
+                                                                       MUN CLK - OFFICE SUPPLIES               
+26-03068 11/10/26   1 LIGHTS FOR LIGHTHOUSE CHRISTMA          239.76   6-01-28-370-065             Budget        Aprv   176     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03068 11/11/26   2 30090101314260601626 LIGHTS FO           99.98   6-01-28-370-065             Budget        Aprv   177     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03068 11/12/26   3 Xmas decor Lighthouse supplies           29.98   6-01-26-310-058             Budget        Aprv   178     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-03069 10/30/26   1 NJ EZPASS                                93.76   6-01-25-240-029             Budget        Aprv   179     1
+                                                                       POLICE-CONTRACTUAL SERVICES             
+26-03069 11/17/26   2 NJ EZPASS                                50.92   6-01-25-240-029             Budget        Aprv   180     1
+                                                                       POLICE-CONTRACTUAL SERVICES             
+26-03070 11/06/26   1 COMFORT NOW Repairs Fire Dept           414.50   6-01-26-310-021             Budget        Aprv   181     1
+                                                                       BLDGS & GRNDS - CONTR SVCS              
+26-03070 11/13/26   2 COMFORT NOW LLC Repairs to cit          611.50   6-01-26-310-021             Budget        Aprv   182     1
+                                                                       BLDGS & GRNDS - CONTR SVCS              
+26-03071 11/14/26   1 Press of Atlantic City Monthly           15.99   6-01-20-100-033             Budget        Aprv   183     1
+                                                                       GEN ADM-BOOKS AND PUBLICATIONS          
+26-03072 11/05/26   1 PROV INC. - Purchase (Babore t          260.00   6-01-22-195-042             Budget        Aprv   184     1
+                                                                       INSP OF CONSTR-EDUCATION AND TRAINING   
+26-03073 11/19/26   1 SQ  PARK PLACE PARKING - Purch           25.00   6-01-26-290-045             Budget        Aprv   185     1
+                                                                       PUB WKS - TRAVEL                        
+26-03074 11/12/26   1 Supplies for Carpenter                    9.78   6-01-26-310-058             Budget        Aprv   186     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 13   
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-03074 11/23/26   2 ALKALINE BATTERIES                       28.99   6-01-28-370-058             Budget        Aprv   187     1
+                                                                       REC CTR-OTHER EQUIP & SUPPLIES          
+26-03075 11/03/26   1 TRACTOR SUPPLY #2281 - Purchas          254.84   6-01-26-290-038             Budget        Aprv   188     1
+                                                                       PUB WKS-GEN HDWR & MINOR TOOLS          
+26-03076 11/05/26   1 EXCEL ELEVATOR November servic          219.48   6-01-26-310-021             Budget        Aprv   189     1
+                                                                       BLDGS & GRNDS - CONTR SVCS              
+26-03077 11/04/26   1 Urine Shipment                           61.81   6-01-25-240-093             Budget        Aprv   190     1
+                                                                       POLICE - MEDICAL EXPENSES               
+26-03077 11/05/26   2 1ZY3060X0399221257 RETURN RENT           63.32   6-01-25-265-036             Budget        Aprv   191     1
+                                                                       FIRE - OFFICE SUPPLIES                  
+26-03078 11/24/26   1 christmas cards                         232.90   6-01-25-240-036             Budget        Aprv   192     1
+                                                                       POLICE - OFFICE SUPPLIES                
+26-03079 11/05/26   1 WESTERN PEST SERVICES Monthly           426.81   6-01-26-310-021             Budget        Aprv   193     1
+                                                                       BLDGS & GRNDS - CONTR SVCS              
+26-03080 10/30/26   1 2000154-22802820 DAMP RID                35.97   6-01-28-370-035             Budget        Aprv   194     1
+                                                                       REC CTR - JANITORIAL SUPPLIES           
+26-03080 11/07/26   2 2000156-61295968 DRINKING WATE           59.70   6-01-28-370-036             Budget        Aprv   195     1
+                                                                       REC CTR - OFFICE SUPPLIES               
+26-03080 11/07/26   3 2000156-61295968 SNACKS FOR OP           24.06   6-01-28-370-065             Budget        Aprv   196     1
+                                                                       REC CTR - REC PROGRAM EQUIP & supplies  
+26-03080 11/12/26   4 Walmart water                            71.64   6-01-26-290-056             Budget        Aprv   197     1
+                                                                       PUB WKS-FIRE & OTHER SAFETY EQ          
+26-03080 11/07/26   5 2000156-61295968 HOT CHOCOLATE           72.83   T-03-56-190-011             Budget        Aprv   198     1
+                                                                       RECREATION CENTER                       
+26-03080 11/14/26   6 2000154-82099262 GIFTS FOR NW           413.70   T-03-56-190-011             Budget        Aprv   199     1
+                                                                       RECREATION CENTER                       
+26-03080 11/19/26   7 2000155-04581517 BASKETBALL CO           30.56   T-03-56-190-011             Budget        Aprv   200     1
+                                                                       RECREATION CENTER                       
+26-03080 11/19/26   8 2000154-70071875 ITEMS & GIFTS           81.92   T-03-56-190-011             Budget        Aprv   201     1
+                                                                       RECREATION CENTER                       
+26-03080 11/20/26   9 2000154-70071875 ITEMS AND GIF          778.36   T-03-56-190-011             Budget        Aprv   202     1
+                                                                       RECREATION CENTER                       
+26-03080 11/20/26  10 2000154-70071875 ITEMS AND GIF          663.60   T-03-56-190-011             Budget        Aprv   203     1
+                                                                       RECREATION CENTER                       
+26-03081 11/12/26   1 WB Mason Co - Purchase                  157.73   6-01-25-267-036             Budget        Aprv   204     1
+                                                                       FIRE SFTY/BUR-OFFICE SUPPLIES           
+26-03081 11/13/26   2 WB Mason Co - Purchase                   48.03   6-01-25-267-036             Budget        Aprv   205     1
+                                                                       FIRE SFTY/BUR-OFFICE SUPPLIES           
+26-03081 11/18/26   3 265656275 5 GALLON WATER BOTTL          153.61   6-01-28-370-036             Budget        Aprv   206     1
+                                                                       REC CTR - OFFICE SUPPLIES               
+26-03081 11/23/26   4 WB Mason Co - Purchase                   95.30   6-01-20-145-036             Budget        Aprv   207     1
+                                                                       TAX COL- OFFICE SUPPL                   
+26-03082 11/18/26   1 Zoom Monthly Subscription                33.98   6-01-20-100-033             Budget        Aprv   208     1
+                                                                       GEN ADM-BOOKS AND PUBLICATIONS          
+                                                           23,225.37 
+ 
+                        Count    Line Items                Amount
+        Checks:            65           236            647,861.16 
+ 
+There are NO errors or warnings in this listing.
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 14   
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Totals by Year-Fund
+Fund Description                      Fund        Budget Total    Revenue Total        G/L Total            Total 
+ 
+                                      6-01          250,197.25             0.00             0.00       250,197.25                   
+ 
+                                      C-04          241,354.71             0.00             0.00       241,354.71                   
+ 
+                                      G-02          135,880.50             0.00             0.00       135,880.50                   
+ 
+                                      T-03           19,921.73             0.00             0.00        19,921.73                   
+ 
+                   Total Of All Funds:              647,354.19             0.00             0.00       647,354.19                   
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 15   
+11:17 AM                                      Check Payment Batch Verification Listing                                              
+ 
+         Project Description                              Project No.         Project Total
+ 
+         1113 HOFFMAN CANAL                               P-25-9-2                    96.00                                         
+ 
+         421 W 19TH AVENUE                                P-26-10-2                  112.00                                         
+ 
+         2406 NEW YORK AVE                                P-26-11-1                   80.00                                         
+ 
+         121 W 4TH AVENUE                                 P-26-2-4                    58.97                                         
+ 
+         222 E 2ND AVENUE                                 P-26-8-1                    48.00                                         
+ 
+         121 E 18TH AVENUE                                Z-26-10-1                  112.00                                         
+ 
+                                Total Of All Projects:                               506.97                       
+                                                        G/L Posting Summary
+ 
+Account                      Description                                    Debits           Credits
+ 
+6-01-101-01-100-011          CASH-CURRENT FUND                                 33.35        250,230.60 
+6-01-201-20-000-000          CURRENT YEAR APPROPRIATIONS                  248,447.28             33.35 
+6-01-205-55-101-002          TAX OVERPAYMENTS                               1,783.32              0.00 
+                                     Totals for Fund 6-01   :             250,263.95        250,263.95                              
+ 
+6-02-101-01-000-000          DUE FROM CURRENT                                   0.00        135,880.50 
+6-02-213-40-700-266          2024 NJ UEZ Boardwalk Rehab Phase III        135,480.50              0.00 
+6-02-213-40-700-272          2023 FEMA BRIC GRANT-EQUIPMENT&SOFTWARE          400.00              0.00 
+                                     Totals for Fund 6-02   :             135,880.50        135,880.50                              
+ 
+6-03-101-01-000-009          CASH - UCC -THIRD PARTY                            0.00         11,277.00 
+6-03-101-01-000-011          CASH - AFFORDABLE HOUSING TRUST                    0.00            503.75 
+6-03-101-01-000-012          CASH-DEVELOPER DEPOSITS                            0.00            506.97 
+6-03-101-01-000-024          CASH - RECREATION CTR TRUST FD                     0.00          6,679.42 
+6-03-101-01-000-026          CASH - HEREFORD LIGHTHOUSE FD                      0.00            931.16 
+6-03-101-01-000-028          CASH - TOURIST DEV COMMISSION                      0.00            530.40 
+6-03-286-56-854-802          RES FOR UCC - THIRD PARTY                     11,277.00              0.00 
+6-03-286-56-854-803          RES FOR AFFORDABLE HOUSING                       503.75              0.00 
+6-03-286-56-856-801          RESERVE FOR DEVELOPERS DEPOSIT                   506.97              0.00 
+6-03-286-56-862-801          RESERVE FOR RECREATION CTR                     6,679.42              0.00 
+6-03-286-56-863-801          RESERVE FOR HEREFORD LIGHTHSE                    931.16              0.00 
+6-03-286-56-864-801          RESERVE FOR TOURIST DEVLPMT                      530.40              0.00 
+                                     Totals for Fund 6-03   :              20,428.70         20,428.70                              
+ 
+6-04-101-01-000-000          CASH-CAPITAL FUND                                  0.00        241,354.71 
+6-04-215-55-900-000          IMPROVEMENT AUTHORIZATIONS                   241,354.71              0.00 
+                                     Totals for Fund 6-04   :             241,354.71        241,354.71                              
+ 
+                                                 Grand Total:             647,927.86        647,927.86                              
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 1    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Batch Id: RB2       Batch Type: C   Batch Date: 12/15/26  Checking Account: CREST            G/L Credit: Budget G/L Credit
+Generate Direct Deposit: Y
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+Dir Dep     12/15/26   01445    ACTION UNIFORM CO.                     1500 S. New Road                                             
+26-01472 06/15/26   1 serving since name plates               172.00   6-01-25-240-032             Budget        Aprv     1     1
+                                                                       POLICE - CLOTHING & UNIFORMS            
+26-01570 07/01/26   1 pants                                   128.99   6-01-25-240-032             Budget        Aprv     3     1
+                                                                       POLICE - CLOTHING & UNIFORMS            
+26-01571 07/01/26   1 serving since name plate                 43.00   6-01-25-240-032             Budget        Aprv     4     1
+                                                                       POLICE - CLOTHING & UNIFORMS            
+26-01850 07/23/26   1 pants (gonzalez)                        120.00   6-01-25-240-032             Budget        Aprv     5     1
+                                                                       POLICE - CLOTHING & UNIFORMS            
+26-02224 09/04/26   1 serving since -j.flynn                   54.00   6-01-25-240-032             Budget        Aprv     6     1
+                                                                       POLICE - CLOTHING & UNIFORMS            
+26-03036 12/10/26   1 lt uniform items                        956.00   6-01-25-240-032             Budget        Aprv    70     1
+                                                                       POLICE - CLOTHING & UNIFORMS            
+26-03040 12/10/26   1 lts 1/4 zip                              92.00   6-01-25-240-032             Budget        Aprv    71     1
+                                                                       POLICE - CLOTHING & UNIFORMS            
+                                                            1,565.99 
+ 
+Dir Dep     12/15/26   01968    ANTHONY STEFANELLI                     505 E 12 AVE                                                 
+26-03021 12/09/26   1 Volunteer Stipend - Nov 2026            825.00   6-01-25-265-095             Budget        Aprv    65     1
+                                                                       Fire- Volunteer stipends                
+                                                              825.00 
+ 
+Dir Dep     12/15/26   02642    BASSETTI PHOTO INC                     110 SOUTH AVE                                                
+26-02974 12/03/26   1                                         935.00   6-01-25-265-032             Budget        Aprv    35     1
+                                                                       FIRE - CLOTHING & UNIFORMS              
+                                                              935.00 
+ 
+Dir Dep     12/15/26   02693    Bocchi Law LLC                         8 Hillside Avenue                                            
+26-02991 12/07/26   1 NWW adv NJDEP                           920.00   6-01-20-155-027             Budget        Aprv    47     1
+                                                                       LEGAL SERV-PROF SERVICES                
+                                                              920.00 
+ 
+Dir Dep     12/15/26   03097    Capri Construction Co., Inc.           4266 Post Road                                               
+26-03009 05/06/25   1 Rec Center Roof Replacement         211,184.61   C-04-55-967-020             Budget        Aprv    57     1
+                                                                       1967 - BUILDINGS, GROUNDS, & BEACHES    
+                                                          211,184.61 
+ 
+Dir Dep     12/15/26   03222    Computer Square, Inc.                  330 Mac Lane                                                 
+26-03035 12/10/26   1 CAD                                   9,800.00   6-01-25-240-029             Budget        Aprv    69     1
+                                                                       POLICE-CONTRACTUAL SERVICES             
+                                                            9,800.00 
+ 
+Dir Dep     12/15/26   03370    CAROLYN COLLIER                        318 E 6TH AVE                                                
+26-02977 12/03/26   1 YOGA INSTRUCTOR                          40.00   T-03-56-190-011             Budget        Aprv    38     1
+                                                                       RECREATION CENTER                       
+26-02977 12/03/26   2 GO W/ THE FLOW YOGA INSTRUCTOR           40.00   T-03-56-190-011             Budget        Aprv    39     1
+                                                                       RECREATION CENTER                       
+26-02977 12/03/26   3 GO W/ THE FLOW YOGA INSTRUCTOR           40.00   T-03-56-190-011             Budget        Aprv    40     1
+                                                                       RECREATION CENTER                       
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 2    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-02977 12/03/26   4 YOGA SCULPT INSTRUCTOR                   40.00   T-03-56-190-011             Budget        Aprv    41     1
+                                                                       RECREATION CENTER                       
+26-02977 12/03/26   5 YOGA SCULPT INSTRUCTOR                   40.00   T-03-56-190-011             Budget        Aprv    42     1
+                                                                       RECREATION CENTER                       
+                                                              200.00 
+ 
+Dir Dep     12/15/26   03665    Cape May Car Wash LLC                  525 Stone Harbor Blvd                                        
+26-03003 12/08/26   1 Various Car Washes - Nov 2026            12.00   6-01-22-195-099             Budget        Aprv    55     1
+                                                                       INSP OF CONSTRUCTION- COSTS             
+                                                               12.00 
+ 
+Dir Dep     12/15/26   03742    DONNA M COX                            1124 12TH AVE                                                
+26-02993 12/07/26   1 FACEPAINTER FOR KIDS CHRISTMAS          400.00   T-03-56-190-011             Budget        Aprv    52     1
+                                                                       RECREATION CENTER                       
+                                                              400.00 
+ 
+Dir Dep     12/15/26   04381    DOUG NORDBERG                          300 E 11TH                                                   
+26-02950 11/30/26   1 Reimbursement - Doug - Travel            25.00   6-01-26-290-045             Budget        Aprv    13     1
+                                                                       PUB WKS - TRAVEL                        
+26-02950 11/30/26   2 Reimbursement - Doug - Travel            10.87   6-01-26-290-045             Budget        Aprv    14     1
+                                                                       PUB WKS - TRAVEL                        
+                                                               35.87 
+ 
+Dir Dep     12/15/26   04506    ROBERT DAVIS                           100 CENTRAL AVENUE                                           
+26-02963 12/02/26   1 VOL STIPENDS NOV 2026                   400.00   6-01-25-265-095             Budget        Aprv    27     1
+                                                                       Fire- Volunteer stipends                
+                                                              400.00 
+ 
+Dir Dep     12/15/26   04539    DeBlasio & Associates, PC              4701 New Jersey Avenue                                       
+26-03004 01/09/26   1 Engineering - DPW Building            4,665.00   C-04-55-984-020             Budget        Aprv    56     1
+                                                                       1984 - BUILDINGS, GROUNDS, & BEACHES    
+                                                            4,665.00 
+ 
+Dir Dep     12/15/26   06425    Carmella Fullerton                     212 W. 10th Ave                                              
+26-03015 12/09/26   1 Volunteet Stipend - Nov 2026            400.00   6-01-25-265-095             Budget        Aprv    59     1
+                                                                       Fire- Volunteer stipends                
+                                                              400.00 
+ 
+Dir Dep     12/15/26   06886    TOM FULLERTON                          212 W 10TH AVENUE                                            
+26-03014 12/09/26   1 Volunteet Stipend - Nov 2026            400.00   6-01-25-265-095             Budget        Aprv    58     1
+                                                                       Fire- Volunteer stipends                
+                                                              400.00 
+ 
+Dir Dep     12/15/26   06947    FF1 Apparatus LLC                      34 Wilson Drive                                              
+26-02975 12/03/26   1 DEPARTMENT PHOTOGRAPHS                  555.14   6-01-25-265-025             Budget        Aprv    36     1
+                                                                       FIRE - MAINTENANCE OF VEHICLES          
+                                                              555.14 
+ 
+Dir Dep     12/15/26   06961    FRANCIS G NOLAN                        510 MULBERRY AVE                                             
+26-03020 12/09/26   1 Volunteer Stipend - Nov 2026            621.00   6-01-25-265-095             Budget        Aprv    64     1
+                                                                       Fire- Volunteer stipends                
+                                                              621.00 
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 3    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+ 
+Dir Dep     12/15/26   06994    DOUGLAS B FORD                         509 W ANDREWS AVE                                            
+26-02964 12/02/26   1 VOL STIPENDS NOV 2026                   604.00   6-01-25-265-095             Budget        Aprv    28     1
+                                                                       Fire- Volunteer stipends                
+                                                              604.00 
+ 
+Dir Dep     12/15/26   07654    GEORGE J KAROLYI                       5200 SHAWCREST                                               
+26-03016 12/09/26   1 Volunteet Stipend - Nov 2026            451.00   6-01-25-265-095             Budget        Aprv    60     1
+                                                                       Fire- Volunteer stipends                
+                                                              451.00 
+ 
+Dir Dep     12/15/26   08262    JENNIFER VAN SANT                                                                                   
+26-02997 12/07/26   1 REIMBURSE JVS JIF RETREAT                85.12   6-01-20-120-045             Budget        Aprv    54     1
+                                                                       MUN CLK - TRAVEL                        
+                                                               85.12 
+ 
+Dir Dep     12/15/26   10005    James A Munda                          528 E 6th Ave, Unit 2nd Fl                                   
+26-03019 12/09/26   1 Volunteer Stipend - Nov 2026            236.00   6-01-25-265-095             Budget        Aprv    63     1
+                                                                       Fire- Volunteer stipends                
+                                                              236.00 
+ 
+Dir Dep     12/15/26   10007    JAMES J AMENHAUSER                     1400 DEVANE STREET                                           
+26-02960 12/02/26   1 VOL STIPENDS NOV 2026                   723.00   6-01-25-265-095             Budget        Aprv    24     1
+                                                                       Fire- Volunteer stipends                
+                                                              723.00 
+ 
+Dir Dep     12/15/26   10274    Pasquale Jacketti                      246 36th Street                                              
+26-03023 12/09/26   1 Volunteer Stipend - Nov 2026            250.00   6-01-25-265-095             Budget        Aprv    67     1
+                                                                       Fire- Volunteer stipends                
+                                                              250.00 
+ 
+Dir Dep     12/15/26   11258    Michael Kerr                           528 East 6th Avenue                                          
+26-03017 12/09/26   1 Volunteet Stipend - Nov 2026            680.50   6-01-25-265-095             Budget        Aprv    61     1
+                                                                       Fire- Volunteer stipends                
+                                                              680.50 
+ 
+Dir Dep     12/15/26   12486    LESLIE CLINE                           1801 New York Ave                                            
+26-02962 12/02/26   1 VOL STIPENDS NOV 2026                   400.00   6-01-25-265-095             Budget        Aprv    26     1
+                                                                       Fire- Volunteer stipends                
+                                                              400.00 
+ 
+Dir Dep     12/15/26   130014   JUSTIN MELO                                                                                         
+26-03042 12/10/26   1 reimbursement                            27.05   6-01-25-240-041             Budget        Aprv    73     1
+                                                                       POLICE - CONFERENCES AND MTGS           
+                                                               27.05 
+ 
+Dir Dep     12/15/26   13329    MADDIE MCCRACKEN                       312 W CHESTNUT AVE                                           
+26-02996 12/07/26   1 REIMBURSE MM JIF RETREAT                 42.56   6-01-20-120-045             Budget        Aprv    53     1
+                                                                       MUN CLK - TRAVEL                        
+                                                               42.56 
+ 
+Dir Dep     12/15/26   13452    MALEY GIVENS, P.C.                     1150 HADDON AVENUE                                           
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 4    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-02935 11/25/26   1 Special Legal Counsel-Seaport        16,402.00   6-01-20-155-027             Budget        Aprv    11     1
+                                                                       LEGAL SERV-PROF SERVICES                
+26-02935 11/25/26   2 Special Legal Counsel-Seaport        10,502.50   6-01-20-155-027             Budget        Aprv    12     1
+                                                                       LEGAL SERV-PROF SERVICES                
+26-03096 12/11/26   1 Special Legal Counsel                   168.00   6-01-20-155-027             Budget        Aprv    76     1
+                                                                       LEGAL SERV-PROF SERVICES                
+26-03096 12/11/26   2 Special Legal Counsel-Seaport         4,336.00   6-01-20-155-027             Budget        Aprv    77     1
+                                                                       LEGAL SERV-PROF SERVICES                
+                                                           31,408.50 
+ 
+Dir Dep     12/15/26   13526    Idemia Identity & Security USA         14 Crosby Drive, 2nd Floor                                   
+26-01479 06/15/26   1 livescan upgrade                      4,994.00   6-01-25-240-029             Budget        Aprv     2     1
+                                                                       POLICE-CONTRACTUAL SERVICES             
+                                                            4,994.00 
+ 
+Dir Dep     12/15/26   13625    M.B.T. & Son Welding                   116 E Wildwood Ave                                           
+26-03083 12/11/26   1 High Water Truck Repairs              2,057.71   6-01-26-290-028             Budget        Aprv    75     1
+                                                                       PUB WKS MAINTOF CITY FLEET OVER 1 TON   
+                                                            2,057.71 
+ 
+Dir Dep     12/15/26   13717    MITCHELL NICHOLS ENTERPRISES           23 KING STREET                                               
+26-02952 11/30/26   1 2 Dumpster logs/2cords firewoo          800.00   6-01-26-290-056             Budget        Aprv    15     1
+                                                                       PUB WKS-FIRE & OTHER SAFETY EQ          
+26-02952 11/30/26   2 2 Dumpster logs/2cords firewoo          550.00   6-01-26-290-056             Budget        Aprv    16     1
+                                                                       PUB WKS-FIRE & OTHER SAFETY EQ          
+                                                            1,350.00 
+ 
+Dir Dep     12/15/26   13741    Lisa Munda                             528 E 6TH AVE UNIT 101                                       
+26-03018 12/09/26   1 Volunteet Stipend - Nov 2026            100.00   6-01-25-265-095             Budget        Aprv    62     1
+                                                                       Fire- Volunteer stipends                
+                                                              100.00 
+ 
+Dir Dep     12/15/26   13742    Samuel Myers                           406 E 8th Avenue                                             
+26-03022 12/09/26   1 Volunteer Stipend - Nov 2026            350.00   6-01-25-265-095             Budget        Aprv    66     1
+                                                                       Fire- Volunteer stipends                
+                                                              350.00 
+ 
+Dir Dep     12/15/26   14309    NEW HORIZON COMMUNICATIONS             P.O. Box 981073                                              
+26-02969 12/03/26   1 Phone Usage - Dec 2026                3,437.35   6-01-31-440-010             Budget        Aprv    33     1
+                                                                       TELEPHONE COSTS                         
+26-02969 12/03/26   2 Phone Usage - Dec 2026                2,400.00   6-01-26-310-021             Budget        Aprv    34     1
+                                                                       BLDGS & GRNDS - CONTR SVCS              
+                                                            5,837.35 
+ 
+Dir Dep     12/15/26   14550    Donald Nelson                          128 W. Glenwood Avenue                                       
+26-02966 12/02/26   1 VOL STIPENDS NOV 2026                   520.00   6-01-25-265-095             Budget        Aprv    30     1
+                                                                       Fire- Volunteer stipends                
+                                                              520.00 
+ 
+Dir Dep     12/15/26   15066    STEVE RANSOM                                                                                        
+26-03043 12/10/26   1 reimbursment                             69.27   6-01-25-240-042             Budget        Aprv    74     1
+                                                                       POLICE - EDUCATION & TRAINING           
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 5    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+                                                               69.27 
+ 
+Dir Dep     12/15/26   16214    PINELAND CONSTRUCTION, LLC             300 77TH STREET                                              
+26-02956 12/01/26   1 Trash Collection - Nov 2026          67,399.17   6-01-32-465-099             Budget        Aprv    21     1
+                                                                       GARBAGE COLLECTION COSTS                
+26-02956 12/01/26   2 Trash Collection - Nov 2026           6,075.00   6-01-32-465-099             Budget        Aprv    22     1
+                                                                       GARBAGE COLLECTION COSTS                
+26-02956 12/01/26   3 Trash Collection - Nov 2026              45.00   6-01-32-465-099             Budget        Aprv    23     1
+                                                                       GARBAGE COLLECTION COSTS                
+                                                           73,519.17 
+ 
+Dir Dep     12/15/26   18280    JUSTIN ROBINSON                                                                                     
+26-03041 12/10/26   1 reimbursement                            15.00   6-01-25-240-042             Budget        Aprv    72     1
+                                                                       POLICE - EDUCATION & TRAINING           
+                                                               15.00 
+ 
+Dir Dep     12/15/26   18364    RICHARD DAVIS                          304 E 14TH AVR                                               
+26-02968 12/02/26   1 VOL STIPENDS NOV 2026                   400.00   6-01-25-265-095             Budget        Aprv    32     1
+                                                                       Fire- Volunteer stipends                
+                                                              400.00 
+ 
+Dir Dep     12/15/26   18365    ROY BURNHAM                            228 E 8TH AVE                                                
+26-02961 12/02/26   1 VOL STIPENDS NOV 2026                   100.00   6-01-25-265-095             Budget        Aprv    25     1
+                                                                       Fire- Volunteer stipends                
+                                                              100.00 
+ 
+Dir Dep     12/15/26   18477    RYAN LEWANDOWSKI                       808 Cape Avenue                                              
+26-02965 12/02/26   1 VOL STIPENDS NOV 2026                   554.00   6-01-25-265-095             Budget        Aprv    29     1
+                                                                       Fire- Volunteer stipends                
+                                                              554.00 
+ 
+Dir Dep     12/15/26   18891    AMANDA HEGARTY                         2702 WEAVER AVE                                              
+26-03026 12/09/26   1 reimbursement                            19.40   6-01-25-240-042             Budget        Aprv    68     1
+                                                                       POLICE - EDUCATION & TRAINING           
+                                                               19.40 
+ 
+Dir Dep     12/15/26   18999    Maryanne Ruberton                      4106 Susquehanna Avenue                                      
+26-02992 12/07/26   1 CHAIR YOGA INSTRUCTOR                    40.00   T-03-56-190-011             Budget        Aprv    48     1
+                                                                       RECREATION CENTER                       
+26-02992 12/07/26   2 CHAIR YOGA INSTRUCTOR                    40.00   T-03-56-190-011             Budget        Aprv    49     1
+                                                                       RECREATION CENTER                       
+26-02992 12/07/26   3 CHAIR YOGA INSTRUCTOR                    40.00   T-03-56-190-011             Budget        Aprv    50     1
+                                                                       RECREATION CENTER                       
+26-02992 12/07/26   4 CHAIR YOGA INSTRUCTOR                    40.00   T-03-56-190-011             Budget        Aprv    51     1
+                                                                       RECREATION CENTER                       
+                                                              160.00 
+ 
+Dir Dep     12/15/26   19010    Rooney & Donohue, PC                   2123 Dune Drive, Suite 13                                    
+26-03100 12/11/26   1 North Shore v. NWW                    6,464.25   6-01-20-155-027             Budget        Aprv    79     1
+                                                                       LEGAL SERV-PROF SERVICES                
+26-03100 12/11/26   2 MBT                                   5,832.50   6-01-20-155-027             Budget        Aprv    80     1
+                                                                       LEGAL SERV-PROF SERVICES                
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 6    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-03100 12/11/26   3 Foley GRC Complaint                   1,292.00   6-01-20-155-027             Budget        Aprv    81     1
+                                                                       LEGAL SERV-PROF SERVICES                
+26-03100 12/11/26   4 DellaVella GRC Complaint              1,151.00   6-01-20-155-027             Budget        Aprv    82     1
+                                                                       LEGAL SERV-PROF SERVICES                
+                                                           14,739.75 
+ 
+Dir Dep     12/15/26   19443    SHORE QUALITY CLEANING                 91 CORSON TAVERN RD                                          
+26-02976 12/03/26   1 November DPW Cleaning                   460.00   6-01-26-310-021             Budget        Aprv    37     1
+                                                                       BLDGS & GRNDS - CONTR SVCS              
+                                                              460.00 
+ 
+Dir Dep     12/15/26   19445    THE SUN BY THE SEA                     PO BOX 2101                                                  
+26-03098 12/11/26   1 Councilman Simone Biz Cards             100.00   6-01-20-110-036             Budget        Aprv    78     1
+                                                                       MAYOR & COUNCIL - OFFC SUPPL            
+                                                              100.00 
+ 
+Dir Dep     12/15/26   19673    SEA BOX INC                            1 SEA BOX DRIVE                                              
+26-02988 12/04/26   1 Container Rental - Dec 2026             187.50   6-01-26-290-058             Budget        Aprv    43     1
+                                                                       PUB WKS - OTHER EQUIP & SUPPL           
+26-02988 12/04/26   2 Container Rental - Dec 2026             187.50   6-01-26-310-058             Budget        Aprv    44     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+26-02988 12/04/26   3 Container Rental - Dec 2026             375.00   6-01-26-290-058             Budget        Aprv    45     1
+                                                                       PUB WKS - OTHER EQUIP & SUPPL           
+26-02988 12/04/26   4 Container Rental - Dec 2026             375.00   6-01-26-310-058             Budget        Aprv    46     1
+                                                                       Buildings&Grounds Other Equip/Supplies  
+                                                            1,125.00 
+ 
+Dir Dep     12/15/26   19691    Starr Septic LLC                       3017 Delsea Drive                                            
+26-02954 11/30/26   1 standard RR                              65.00   6-01-26-290-052             Budget        Aprv    17     1
+                                                                       PUB WKS-JANITORIAL EQUIP                
+26-02954 11/30/26   2 Wheelchair RR                           425.00   6-01-26-290-052             Budget        Aprv    18     1
+                                                                       PUB WKS-JANITORIAL EQUIP                
+26-02954 11/30/26   3 add. cleaning                           996.00   6-01-26-290-052             Budget        Aprv    19     1
+                                                                       PUB WKS-JANITORIAL EQUIP                
+                                                            1,486.00 
+ 
+Dir Dep     12/15/26   20007    T-Mobile USA Inc.                      PO Box 742596                                                
+26-02763 12/08/26   2 City Cell Phones - Nov 2026           3,512.10   6-01-31-440-010             Budget        Aprv     7     1
+                                                                       TELEPHONE COSTS                         
+                                                            3,512.10 
+ 
+Dir Dep     12/15/26   20664    Fury J. Tassoni                        217 New York Avenue                                          
+26-02967 12/02/26   1 VOL STIPENDS NOV 2026                   723.00   6-01-25-265-095             Budget        Aprv    31     1
+                                                                       Fire- Volunteer stipends                
+                                                              723.00 
+ 
+Dir Dep     12/15/26   22374    VINCENT DERITIS                        123 W 19 AVE                                                 
+26-02906 11/23/26   1 reimbursement                            77.00   6-01-25-240-042             Budget        Aprv     8     1
+                                                                       POLICE - EDUCATION & TRAINING           
+                                                               77.00 
+ 
+Dir Dep     12/15/26   23055    CITY OF WILDWOOD                       ATTN: FINANCE OFFICE                                         
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 7    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Check No.   Check Date Vendor # Name                                   Street 1 of Address to be printed on Check
+ PO #    Enc Date Item Description                    Payment Amt      Charge Account              Account Type  Status Seq  Acct
+                                                                       Description
+26-02955 12/01/26   1 Fuel for NW Fire, DPW, Police        14,959.49   6-01-31-460-010             Budget        Aprv    20     1
+                                                                       GASOLINE COSTS                          
+                                                           14,959.49 
+ 
+Dir Dep     12/15/26   23071    WILLIAMS SCOTSMAN, INC                 PO BOX 91975                                                 
+26-02919 11/23/26   1 Trailer Lease - Nov 2026              4,096.00   6-01-26-315-025             Budget        Aprv     9     1
+                                                                       FLEET MAINT - LEASE PAYMENTS            
+26-02919 11/25/26   2 Trailer Lease - Nov 2026                553.30   6-01-26-315-025             Budget        Aprv    10     1
+                                                                       FLEET MAINT - LEASE PAYMENTS            
+                                                            4,649.30 
+ 
+Dir Dep     12/15/26   35241    SURFING PIG LLC                        231 W 10TH AVE                                               
+26-03103 12/11/26   1 Employee Holiday Luncheon             2,300.00   6-01-20-110-036             Budget        Aprv    83     1
+                                                                       MAYOR & COUNCIL - OFFC SUPPL            
+26-03103 12/11/26   2 Employee Holiday Luncheon               500.00   6-01-20-100-036             Budget        Aprv    84     1
+                                                                       GEN ADM - OFFICE SUPPLIES               
+                                                            2,800.00 
+ 
+                        Count    Line Items                Amount
+Direct Deposit:            53            84            402,504.88 
+ 
+There are NO errors or warnings in this listing.
+ 
+December 11, 2026                                      City of North Wildwood                                         Page No: 8    
+11:18 AM                                      Check Payment Batch Verification Listing                                              
+ 
+Totals by Year-Fund
+Fund Description                      Fund        Budget Total    Revenue Total        G/L Total            Total 
+ 
+                                      6-01          185,895.27             0.00             0.00       185,895.27                   
+ 
+                                      C-04          215,849.61             0.00             0.00       215,849.61                   
+ 
+                                      T-03              760.00             0.00             0.00           760.00                   
+ 
+                   Total Of All Funds:              402,504.88             0.00             0.00       402,504.88                   
+                                                        G/L Posting Summary
+ 
+Account                      Description                                    Debits           Credits
+ 
+6-01-101-01-100-011          CASH-CURRENT FUND                                  0.00        185,895.27 
+6-01-201-20-000-000          CURRENT YEAR APPROPRIATIONS                  185,895.27              0.00 
+                                     Totals for Fund 6-01   :             185,895.27        185,895.27                              
+ 
+6-03-101-01-000-024          CASH - RECREATION CTR TRUST FD                     0.00            760.00 
+6-03-286-56-862-801          RESERVE FOR RECREATION CTR                       760.00              0.00 
+                                     Totals for Fund 6-03   :                 760.00            760.00                              
+ 
+6-04-101-01-000-000          CASH-CAPITAL FUND                                  0.00        215,849.61 
+6-04-215-55-900-000          IMPROVEMENT AUTHORIZATIONS                   215,849.61              0.00 
+                                     Totals for Fund 6-04   :             215,849.61        215,849.61                              
+ 
+                                                 Grand Total:             402,504.88        402,504.88                              
