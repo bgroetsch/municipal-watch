@@ -1,0 +1,42 @@
+[
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning/Zoning Board",
+   "Historic Preservation Commission",
+   "other boards"
+  ],
+  "bytes": 297840,
+  "chars": 1622,
+  "context": "Documents | Select an item pdf 12-16-2026 - BOC Agenda (\n                                                                                                            pdf,                                           ",
+  "entity": "West Cape May",
+  "found_at": "2026-12-15T09:46:01+00:00",
+  "found_on": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11.html",
+  "id": "0d233ffd9871",
+  "kind": "agenda",
+  "link_text": "pdf 12-16-2026 - BOC Agenda (\n                                                                                                            pdf,                                                          ",
+  "ocr": false,
+  "source_id": "wcm-legal-notices",
+  "text_path": "docs/2026/wcm-legal-notices/0d233ffd9871.txt",
+  "url": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2077-12-16-2026-boc-agenda/file.html"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 1594101,
+  "chars": 1166,
+  "context": "2026 (20) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-15T09:46:01+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "c0c5ea7f27a4",
+  "kind": "unknown",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/c0c5ea7f27a4.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/Thinking%20of%20adding%20a%20New%20Tree%20to%20your%20Property.pdf"
+ }
+]
