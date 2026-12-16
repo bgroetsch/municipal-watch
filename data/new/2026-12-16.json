@@ -1,0 +1,68 @@
+[
+ {
+  "bodies": [
+   "Board of County Commissioners",
+   "Planning Board",
+   "Development Review Committee",
+   "Agricultural Development Board (farmland)",
+   "Open Space Review Board"
+  ],
+  "bytes": 131354,
+  "chars": 20109,
+  "context": "Dec 8, 2026 | Dec 8, 2026 \u2014\u2009Amended Dec 9, 2026 9:06 AM Board of County Commissioners Caucus and Regular Meetings Agenda 12-08-2026 Download\u00a0\u25bc Agenda Previous Versions",
+  "entity": "Cape May County",
+  "found_at": "2026-12-16T09:46:44+00:00",
+  "found_on": "https://www.capemaycountynj.gov/AgendaCenter",
+  "id": "df942af9691d",
+  "kind": "minutes",
+  "link_text": "",
+  "ocr": false,
+  "source_id": "county-agenda-center",
+  "text_path": "docs/2026/county-agenda-center/df942af9691d.txt",
+  "url": "https://www.capemaycountynj.gov/AgendaCenter/ViewFile/Minutes/_12082026-1643"
+ },
+ {
+  "bodies": [
+   "Board of County Commissioners",
+   "Planning Board",
+   "Development Review Committee",
+   "Agricultural Development Board (farmland)",
+   "Open Space Review Board"
+  ],
+  "bytes": 133524,
+  "chars": 829,
+  "context": "Dec 14, 2026 | Open Space Review Board Meeting - 12/14/2026 - Agenda",
+  "entity": "Cape May County",
+  "found_at": "2026-12-16T09:46:44+00:00",
+  "found_on": "https://www.capemaycountynj.gov/AgendaCenter",
+  "id": "b2461de4f6f6",
+  "kind": "minutes",
+  "link_text": "Open Space Review Board Meeting - 12/14/2026 - Agenda",
+  "ocr": false,
+  "source_id": "county-agenda-center",
+  "text_path": "docs/2026/county-agenda-center/b2461de4f6f6.txt",
+  "url": "https://www.capemaycountynj.gov/AgendaCenter/ViewFile/Agenda/_12142026-1645"
+ },
+ {
+  "bodies": [
+   "Board of County Commissioners",
+   "Planning Board",
+   "Development Review Committee",
+   "Agricultural Development Board (farmland)",
+   "Open Space Review Board"
+  ],
+  "bytes": 169485,
+  "chars": 15024,
+  "context": "Nov 9, 2026 | Nov 9, 2026 \u2014\u2009Posted Nov 9, 2026 10:39 AM Open Space Review Board Meeting Agenda - 11/9/2026 Download\u00a0\u25bc Agenda",
+  "entity": "Cape May County",
+  "found_at": "2026-12-16T09:46:44+00:00",
+  "found_on": "https://www.capemaycountynj.gov/AgendaCenter",
+  "id": "bb20fdddd407",
+  "kind": "minutes",
+  "link_text": "",
+  "ocr": false,
+  "source_id": "county-agenda-center",
+  "text_path": "docs/2026/county-agenda-center/bb20fdddd407.txt",
+  "url": "https://www.capemaycountynj.gov/AgendaCenter/ViewFile/Minutes/_11092026-1638"
+ }
+]
