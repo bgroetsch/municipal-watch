@@ -1,0 +1,195 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 341971,
+  "chars": 2226,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=10%2F03%2F2026&end_date=01%2F31%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "c43b41601bda",
+  "kind": "minutes",
+  "link_text": "11-16-2026 Special Meeting Minutes.pdf",
+  "ocr": true,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/c43b41601bda.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/45061/minutes/14c06f95b994495f83c5244fd247a267.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 1016303,
+  "chars": 8306,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=10%2F03%2F2026&end_date=01%2F31%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "83fe219502aa",
+  "kind": "minutes",
+  "link_text": "11-16-2026 Regular Meeting Minutes.pdf",
+  "ocr": true,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/83fe219502aa.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42178/minutes/58788d10537a4e49af828fe0b38ab37d.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 339461,
+  "chars": 2084,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=10%2F03%2F2026&end_date=01%2F31%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "7fdae4078cd4",
+  "kind": "minutes",
+  "link_text": "12-01-2026 Special Meeting Minutes.pdf",
+  "ocr": true,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/7fdae4078cd4.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/45426/minutes/1a062c2698df4ff2b53bb5f0932badee.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 1346233,
+  "chars": 10366,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=10%2F03%2F2026&end_date=01%2F31%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "55c736adc1dc",
+  "kind": "minutes",
+  "link_text": "12-01-2026 Regular Meeting Minutes.pdf",
+  "ocr": true,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/55c736adc1dc.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42179/minutes/47bd778ffe8d4f41a7da048a53ca5053.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 2477988,
+  "chars": 11458,
+  "context": "2026 (5) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "814bda0b676e",
+  "kind": "unknown",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/814bda0b676e.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/CMP%20Survey%20-%20Summary%20Report%20-%2015Dec2026.pdf"
+ },
+ {
+  "bodies": [
+   "Township Council"
+  ],
+  "bytes": 2030715,
+  "chars": 21893,
+  "context": "Agenda Packet | Resolutions",
+  "entity": "Lower Township",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://townshipoflower.org/mayor.php",
+  "id": "ed3b98993ed0",
+  "kind": "resolution",
+  "link_text": "Resolutions",
+  "ocr": true,
+  "source_id": "lt-council",
+  "text_path": "docs/2026/lt-council/ed3b98993ed0.txt",
+  "url": "https://townshipoflower.org/uploadfiles/Dec%207%20Resolutions.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 31995,
+  "chars": 1581,
+  "context": "PUBLIC NOTICES | 12.10.26 Zoning Board Notice of Action Taken",
+  "entity": "Middle Township",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "eb361a8134b1",
+  "kind": "notice",
+  "link_text": "12.10.26 Zoning Board Notice of Action Taken",
+  "ocr": false,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/eb361a8134b1.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/12.10.26-Zoning-Board-Action-Taken.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 63393,
+  "chars": 859,
+  "context": "Public Notices | Notice of Decision-514 W Baker Ave, LLC 20-26 - Posted 12/15/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "9920197d9576",
+  "kind": "decision",
+  "link_text": "Notice of Decision-514 W Baker Ave, LLC 20-26",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/9920197d9576.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1797345650_514%20W%20Baker%20Ave,%20LLC%2020-26.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 63529,
+  "chars": 892,
+  "context": "Public Notices | Notice of Decision-Rent Wildwood, LLC 19-26 - Posted 12/15/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "817ff160fd60",
+  "kind": "decision",
+  "link_text": "Notice of Decision-Rent Wildwood, LLC 19-26",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/817ff160fd60.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1797345602_Rent%20Wildwood,%20LLC%2019-26.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 65809,
+  "chars": 1065,
+  "context": "Public Notices | Notice of Decision-Jeryl Benner 2-24 (A) - Posted 12/15/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-17T09:46:10+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "b0b45bba2b3b",
+  "kind": "decision",
+  "link_text": "Notice of Decision-Jeryl Benner 2-24 (A)",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/b0b45bba2b3b.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1797345524_Jeryl%20Benner%2024-24(A).pdf"
+ }
+]
