@@ -1,0 +1,225 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 110724,
+  "chars": 3210,
+  "context": "10/06/2026 Special City Council Meeting 10/06/2026 @ 04:00PM\n2026-10-06\n20261006040000\nAll Day\n2026-10-06 04:00:00\nTuesday October  6, 2026\nOctober 06, 2026\n04:00 PM\n643 Washington St\n\nCape May\nNew Je",
+  "entity": "Cape May City",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=10%2F04%2F2026&end_date=02%2F01%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "1bf30fc976dc",
+  "kind": "minutes",
+  "link_text": "HPC Agenda 12-21-2026.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/1bf30fc976dc.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42328/agendas/e51f1f0961be4a878ed68833a6dbdd65.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning/Zoning Board",
+   "Historic Preservation Commission",
+   "other boards"
+  ],
+  "bytes": 35544,
+  "chars": 562,
+  "context": "Documents | Select an item pdf 12-28-2026 - Tax Assessor Notice for Publication_Date to Review 2027 Tax Assessment List (\n                                                                                          ",
+  "entity": "West Cape May",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11.html",
+  "id": "009e8b419043",
+  "kind": "notice",
+  "link_text": "pdf 12-28-2026 - Tax Assessor Notice for Publication_Date to Review 2027 Tax Assessment List (\n                                                                                                         ",
+  "ocr": false,
+  "source_id": "wcm-legal-notices",
+  "text_path": "docs/2026/wcm-legal-notices/009e8b419043.txt",
+  "url": "https://www.westcapemay.us/document-center-quick-links/legal-notices/2026-12-december-legal-notices/meeting-notices-agendas-11/2082-12-28-2026-tax-assessor-notice-for-publication-date-to-review-2027-tax-assessment-list/file.html"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 2466435,
+  "chars": 10888,
+  "context": "2026 (5) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "1fda23edaeaa",
+  "kind": "unknown",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/1fda23edaeaa.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/CMP%20Survey%20-%20Summary%20Report%20-%2016Dec2026%20-%20Public.pdf"
+ },
+ {
+  "bodies": [
+   "Township Council"
+  ],
+  "bytes": 1857870,
+  "chars": 21864,
+  "context": "December 21, 2026\u00a0- 5:00 | Agenda Packet",
+  "entity": "Lower Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://townshipoflower.org/mayor.php",
+  "id": "7d7f39c6490f",
+  "kind": "minutes",
+  "link_text": "Agenda Packet",
+  "ocr": true,
+  "source_id": "lt-council",
+  "text_path": "docs/2026/lt-council/7d7f39c6490f.txt",
+  "url": "https://townshipoflower.org/uploadfiles/Dec%2021%20Agenda%20packet.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 148181,
+  "chars": 1910,
+  "context": "opens in a new window Middle Matters Nomination Form",
+  "entity": "Middle Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "0fd8d268fb6a",
+  "kind": "agenda",
+  "link_text": "opens in a new window Middle Matters Nomination Form",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/0fd8d268fb6a.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/Middle-Matters-Nomination-Form.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 148181,
+  "chars": 1910,
+  "context": "opens in a new window Middle Matters Nomination Form",
+  "entity": "Middle Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/prior-meeting-minutes/committee-meeting-minutes-2026/",
+  "id": "0fd8d268fb6a",
+  "kind": "minutes",
+  "link_text": "opens in a new window Middle Matters Nomination Form",
+  "ocr": false,
+  "source_id": "mt-committee-minutes",
+  "text_path": "docs/2026/mt-committee-minutes/0fd8d268fb6a.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/Middle-Matters-Nomination-Form.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board"
+  ],
+  "bytes": 148181,
+  "chars": 1910,
+  "context": "opens in a new window Middle Matters Nomination Form",
+  "entity": "Middle Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://middletownship.com/departments/zoning-office/planning/planning-board-meeting-dates/",
+  "id": "0fd8d268fb6a",
+  "kind": "agenda",
+  "link_text": "opens in a new window Middle Matters Nomination Form",
+  "ocr": false,
+  "source_id": "mt-pb-agendas",
+  "text_path": "docs/2026/mt-pb-agendas/0fd8d268fb6a.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/Middle-Matters-Nomination-Form.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board"
+  ],
+  "bytes": 148181,
+  "chars": 1910,
+  "context": "opens in a new window Middle Matters Nomination Form",
+  "entity": "Middle Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://middletownship.com/departments/zoning-office/planning/planning-board-meeting-minutes/",
+  "id": "0fd8d268fb6a",
+  "kind": "minutes",
+  "link_text": "opens in a new window Middle Matters Nomination Form",
+  "ocr": false,
+  "source_id": "mt-pb-minutes",
+  "text_path": "docs/2026/mt-pb-minutes/0fd8d268fb6a.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/Middle-Matters-Nomination-Form.pdf"
+ },
+ {
+  "bodies": [
+   "Zoning Board"
+  ],
+  "bytes": 148181,
+  "chars": 1910,
+  "context": "opens in a new window Middle Matters Nomination Form",
+  "entity": "Middle Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://middletownship.com/departments/zoning-office/zoning/zoning-board-meeting-dates/",
+  "id": "0fd8d268fb6a",
+  "kind": "agenda",
+  "link_text": "opens in a new window Middle Matters Nomination Form",
+  "ocr": false,
+  "source_id": "mt-zb-agendas",
+  "text_path": "docs/2026/mt-zb-agendas/0fd8d268fb6a.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/Middle-Matters-Nomination-Form.pdf"
+ },
+ {
+  "bodies": [
+   "Zoning Board"
+  ],
+  "bytes": 148181,
+  "chars": 1910,
+  "context": "opens in a new window Middle Matters Nomination Form",
+  "entity": "Middle Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://middletownship.com/departments/zoning-office/zoning/zoning-board-meeting-minutes/",
+  "id": "0fd8d268fb6a",
+  "kind": "minutes",
+  "link_text": "opens in a new window Middle Matters Nomination Form",
+  "ocr": false,
+  "source_id": "mt-zb-minutes",
+  "text_path": "docs/2026/mt-zb-minutes/0fd8d268fb6a.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/Middle-Matters-Nomination-Form.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 148181,
+  "chars": 1910,
+  "context": "opens in a new window Middle Matters Nomination Form",
+  "entity": "Middle Township",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://middletownship.com/public-notices/",
+  "id": "0fd8d268fb6a",
+  "kind": "notice",
+  "link_text": "opens in a new window Middle Matters Nomination Form",
+  "ocr": false,
+  "source_id": "mt-notices",
+  "text_path": "docs/2026/mt-notices/0fd8d268fb6a.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/Middle-Matters-Nomination-Form.pdf"
+ },
+ {
+  "bodies": [
+   "Planning Board"
+  ],
+  "bytes": 4488817,
+  "chars": 24188,
+  "context": "2026 Planning Board Minutes | November 18, 2026 Planning Board Minutes",
+  "entity": "North Wildwood",
+  "found_at": "2026-12-18T09:45:53+00:00",
+  "found_on": "https://northwildwood.com/departments/zoningplanning-board/planning-board-agendas-minutes/",
+  "id": "a40e7c53efe0",
+  "kind": "minutes",
+  "link_text": "November 18, 2026 Planning Board Minutes",
+  "ocr": true,
+  "source_id": "nw-planning",
+  "text_path": "docs/2026/nw-planning/a40e7c53efe0.txt",
+  "url": "https://northwildwood.com/wp-content/uploads/2026/12/PB-Nov-2026-Meeting-minutes.pdf"
+ }
+]
