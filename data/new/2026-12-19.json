@@ -1,0 +1,113 @@
+[
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 698736,
+  "chars": 30087,
+  "context": "2026 (47) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-19T09:46:21+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "65c1f5c04e74",
+  "kind": "agenda",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/65c1f5c04e74.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2026/12-22-26.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 80291,
+  "chars": 5611,
+  "context": "CANCELLED | December 21, 2026 12-21 Agenda Bill List 21.21.2026 December 21, 2026 WS CANCELLED",
+  "entity": "Middle Township",
+  "found_at": "2026-12-19T09:46:21+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "cff23f14347d",
+  "kind": "agenda",
+  "link_text": "12-21 Agenda",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/cff23f14347d.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/12-21-Agenda.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 101769,
+  "chars": 90187,
+  "context": "CANCELLED | December 21, 2026 12-21 Agenda Bill List 21.21.2026 December 21, 2026 WS CANCELLED",
+  "entity": "Middle Township",
+  "found_at": "2026-12-19T09:46:21+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "f26c03bf6685",
+  "kind": "agenda",
+  "link_text": "Bill List 21.21.2026",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/f26c03bf6685.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/UPDATED-BILL-LIST-MEETING-12-21-26.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board",
+   "Zoning Board"
+  ],
+  "bytes": 269629,
+  "chars": 6988,
+  "context": "2026 Mayor and Commissioners Agendas | December 21 2026 - Meeting Agenda",
+  "entity": "Wildwood Crest",
+  "found_at": "2026-12-19T09:46:21+00:00",
+  "found_on": "https://wildwoodcrest.org/agendas.php",
+  "id": "eec168eb8591",
+  "kind": "agenda",
+  "link_text": "Meeting Agenda",
+  "ocr": false,
+  "source_id": "wc-agendas",
+  "text_path": "docs/2026/wc-agendas/eec168eb8591.txt",
+  "url": "https://wildwoodcrest.org/uploadfiles/Dec%2021.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners"
+  ],
+  "bytes": 13993,
+  "chars": 3658,
+  "context": "commissionersmeetings >\n            2026 | December 22, 2026 | Agenda | Board of Commissioners - 12/18/26",
+  "entity": "Wildwood",
+  "found_at": "2026-12-19T09:46:21+00:00",
+  "found_on": "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2026",
+  "id": "21e44b3fc3e0",
+  "kind": "agenda",
+  "link_text": "December 22, 2026 | Agenda | Board of Commissioners",
+  "ocr": false,
+  "source_id": "ww-commissioners",
+  "text_path": "docs/2026/ww-commissioners/21e44b3fc3e0.txt",
+  "url": "https://wildwoodnj.gov/uploads/documents/1797621737_Agenda.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 52228,
+  "chars": 717,
+  "context": "Public Notices | NOTICE OF INTENT TO AWARD - CORE & MAIN - PURCHASE OF WATER SERVICE GOODS, SETTERS, CURB STOPS AND VARIOUS OTHER RELATED PARTS FOR THE WILDWOOD WATER AND SEWER UTILITY - Posted 12/18/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-19T09:46:21+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "47e6dba18978",
+  "kind": "notice",
+  "link_text": "NOTICE OF INTENT TO AWARD - CORE & MAIN - PURCHASE OF WATER SERVICE GOODS, SETTERS, CURB STOPS AND VARIOUS OTHER RELATED PARTS FOR THE WILDWOOD WATER AND SEWER UTILITY",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/47e6dba18978.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1797615518_Notice%20of%20Intent%20to%20Award%20%20Core%20%20Main-SOURCEWELL-Water%20sewer%20storm%20solutions-%20Water-%20for%202027.pdf"
+ }
+]
