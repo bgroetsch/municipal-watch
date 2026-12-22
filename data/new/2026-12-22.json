@@ -1,0 +1,57 @@
+[
+ {
+  "bodies": [
+   "Board of Commissioners",
+   "Planning Board"
+  ],
+  "bytes": 72888,
+  "chars": 862,
+  "context": "2027 (1) | View",
+  "entity": "Cape May Point",
+  "found_at": "2026-12-22T09:46:15+00:00",
+  "found_on": "https://capemaypoint.org/documentcenter.php",
+  "id": "a578cbb6f215",
+  "kind": "notice",
+  "link_text": "View",
+  "ocr": false,
+  "source_id": "cmp-documents",
+  "text_path": "docs/2026/cmp-documents/a578cbb6f215.txt",
+  "url": "https://capemaypoint.org/uploaded_files/document/2027/2027%20EC%20Meeting%20Schedule.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 228075,
+  "chars": 47195,
+  "context": "CANCELLED | December 21, 2026 Detailed Agenda 12-21 Agenda Bill List \u2013 12.21.2026 December 21, 2026 WS CANCELLED",
+  "entity": "Middle Township",
+  "found_at": "2026-12-22T09:46:15+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "a2f7c7a32d39",
+  "kind": "agenda",
+  "link_text": "Detailed Agenda",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/a2f7c7a32d39.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/12-21-Public-Agenda.pdf"
+ },
+ {
+  "bodies": [
+   "Township Committee"
+  ],
+  "bytes": 103417,
+  "chars": 91812,
+  "context": "CANCELLED | December 21, 2026 Detailed Agenda 12-21 Agenda Bill List \u2013 12.21.2026 December 21, 2026 WS CANCELLED",
+  "entity": "Middle Township",
+  "found_at": "2026-12-22T09:46:15+00:00",
+  "found_on": "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+  "id": "32a63c49248e",
+  "kind": "agenda",
+  "link_text": "Bill List \u2013 12.21.2026",
+  "ocr": false,
+  "source_id": "mt-committee-agendas",
+  "text_path": "docs/2026/mt-committee-agendas/32a63c49248e.txt",
+  "url": "https://middletownship.com/wp-content/uploads/2026/12/REVISED-Detailed-Bill-List-12.21.2026.pdf"
+ }
+]
