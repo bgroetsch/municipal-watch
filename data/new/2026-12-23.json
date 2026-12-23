@@ -1,0 +1,62 @@
+[
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 207650,
+  "chars": 9273,
+  "context": "10/13/2026 Planning Board Meeting 10/13/2026 @ 06:00PM\n2026-10-13\n20261013060000\nAll Day\n2026-10-13 06:00:00\nTuesday October 13, 2026\nOctober 13, 2026\n06:00 PM\n643 Washington St\n\nCape May\nNew Jersey\n0",
+  "entity": "Cape May City",
+  "found_at": "2026-12-23T09:46:15+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=10%2F09%2F2026&end_date=02%2F06%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "f5341c1a20a2",
+  "kind": "minutes",
+  "link_text": "Zoning Board Minutes 11-19-2026.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/f5341c1a20a2.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42370/minutes/f315fac9fd014fafa008c0cce101765f.pdf"
+ },
+ {
+  "bodies": [
+   "City Council",
+   "Planning Board",
+   "Zoning Board",
+   "Historic Preservation Commission"
+  ],
+  "bytes": 176729,
+  "chars": 2035,
+  "context": "10/13/2026 Planning Board Meeting 10/13/2026 @ 06:00PM\n2026-10-13\n20261013060000\nAll Day\n2026-10-13 06:00:00\nTuesday October 13, 2026\nOctober 13, 2026\n06:00 PM\n643 Washington St\n\nCape May\nNew Jersey\n0",
+  "entity": "Cape May City",
+  "found_at": "2026-12-23T09:46:15+00:00",
+  "found_on": "https://www.capemaycity.com/meetings/get_list?selected_calendar_ids=182,183&start_date=10%2F09%2F2026&end_date=02%2F06%2F2027&search=&sort_order=date_start&current_webpage=meeting",
+  "id": "fed6ce7813cc",
+  "kind": "notice",
+  "link_text": "ZB Legal Notice Action 12-17-2026.pdf",
+  "ocr": false,
+  "source_id": "cmc-meetings-feed",
+  "text_path": "docs/2026/cmc-meetings-feed/fed6ce7813cc.txt",
+  "url": "https://www.capemaycity.com/meetingfiles/42371/attachments/b54813f6727143958d011e9cb6dbad36.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 84692,
+  "chars": 772,
+  "context": "Public Notices | 2027 PB Meeting Schedule - Posted 12/22/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-23T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "f730d66a7107",
+  "kind": "notice",
+  "link_text": "2027 PB Meeting Schedule",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/f730d66a7107.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1797948667_2027%20Meeting%20schedule.pdf"
+ }
+]
