@@ -1,0 +1,1492 @@
+SOURCE: https://townshipoflower.org/uploadfiles/Dec%2021%20Resolutions.pdf
+ENTITY: Lower Township
+LINK TEXT: Resolutions
+CONTEXT: Agenda Packet | Resolutions
+FOUND: 2026-12-24T09:46:15+00:00
+
+Signed Resolutions - December 21, 2026
+
+Res. #2026-388
+Res, #2026-389
+Res. #2026-390
+Res. #2026-394
+Res. #2026-392
+
+Res. #2026-393
+Res. #2026-394
+Res. #2026-395
+Res. #2026-396
+Res. #2026-397
+Res, #2026-398
+Res, #2026-399
+Res. #2026-400
+
+Res. #2026-401
+Res, #2026-402
+
+Authorization for the Payment of Vouchers $1,024,871.28
+
+A Resolution Authorizing Advertisement of a Notice to Bidders for Village Road Street End Bulkhead
+Renewal of Trailer Park Licenses for the Year 2027
+
+A Resolution Authorizing Execution of a Separation Agreement and General Release
+
+Authorizing the Sale of Township of Lower Surplus No Longer Needed for Public Use on GovDeals Online
+Auction Website
+
+Approval of Refunds for Fall Soccer Coaches 2026
+
+Approval of Refunds for Winter Basketball Coaches 2026
+
+Authorization for 2026 Incentive Award for Insurance Waiver
+
+Authorization for the Pay Out of Terminal Leave (D. Vanaman, $62,890.08)
+
+Authorization for the Pay Out of Terminal Leave (M. Laffey, $19,788.29)
+
+A Resolution to Accept 750 Route 9; Block 505, Lot 32, as Suitably improved for Development
+Authorization for the Pay Out of Accumulated Sick Time
+
+A Resolution Authorizing the Demolition and Removal of an Unsafe Structure Located at 115 Bentz Avenue,
+Villas, New Jersey, Block 190, Lot 20, and the Recording of a Municipal Lien for the Costs Associated
+Therewith
+
+Authorization for the Payout of Accumulated Sick Time (M. Perry, $15,000)
+
+A Resolution Providing for a Meeting Not Open to the Public in accordance with the provisions of the New
+Jersey Open Public Meetings Act, NJSA 10:4-12 Attorney/Client Privilege
+
+|
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+
+RESOLUTION #2026-388 i
+Title: AUTHORIZATION FOR THE PAYMENT OF VOUCHERS
+TOTAL COMPUTER GENERATED: $1,024,871.28 |
+TOTAL BILL LIST $1,024,871.28
+|
+|
+MOTION SECOND | AYE NAY RECUSE | ABSTAIN | ABSENT |
+CONRAD. < <
+WAREHAM. x x
+ROY x
+COOMBS, x _
+SIPPEL x
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify
+the foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on
+December 21, 2026.
+
+Mon Ao
+
+Karen Ss. Fourier, Tomah Clerk
+
+
+Page: 1
+
+‘Lower Township
+Bill List By Vendor Id
+
+42/17/2026
+
+12:40 PM
+
+Ranges Item Status Purchase Types Misc
+Range: First to Last Open: N Bid: ¥ P.O. Type: All
+Revd Batch Id Range: First fo Last Vold: N State: Y Include Project Line Yes
+Paid: N Other: Y items:
+Held: ¥ Exempt: Y Format: Condensed
+Apri N Include Non-Budgeted: Y
+Revd: ¥ Vendors: All
+Vendor # Name
+P.O. # PO Date Description Status. Amount Void Amount | Contract. PO Type
+00030 A.E. STONE INC.
+25-02162 08/12/25 HOTASPHALT Open $1,853.95, $0.00 B
+00153 ATLANTIC CITY ELECTRIC
+26-03091 12/10/26 ACE NOVEMBER 2026 ST LIGHTS Open $46,926.52 $0.00
+26-03118 12/16/26 ATLANTIC CITY ELECTRIC DEC 26 Open $1,493,866 $0.00
+Vendor Total: $48,420.38
+00179 AVERY TEITLER:
+26-01014 06/07/26 PB SOLICITOR SALARY (CONT.) Open $1,041.67 $0.00 B
+26-03089 12/10/26 PB RESOLUTION VOUCHERS Open $600.00 $0.00
+Vendor Total: $1,641.67
+00194 ADVANCED VIDEO & SOUND LLC
+26-00663 03/27/26 PICKLEBALL COURT CAMERAS Open $4,950.00 $0.00
+00199 AUTO ZONE INC
+26-03054 12/07/26 BATTERIES/DPW Open $445.98 $0.00
+00322 THOMAS BEEBY
+26-03130 12/17/26 MEDICAL CLAIMS Open $191.39 $0.00
+00611 COUNTY OF CAPE MAY (FUEL)
+26-03062 12/08/26 GASOLINE/DIESEL/DPW Open $30,920.50 $0.00
+26-03063 12/08/26 NO LEAD /DPW OCT. Open $19,278.22 $0.00
+Vendor Total: $60,198.72
+01171 VERIZON WIRELESS - TOWNHALL
+26-03093 12/11/26 VERIZON IPHONE 10/29- 11/28 Open $1,650.73 $0.00
+01200 DELTA DENTAL PLAN OF NJ
+26-03082 12/09/26 NOV 2026 DENTAL ADMIN Open $1,442.10 $0.00
+26-03083 12110/26 NOV 2026 DENTAL CLAIMS Open $11,639.70 $0.00
+Vendor Total: $13,281.80
+01201 DELL MARKETING LP
+26-02357 09/29/26 FS new PC's Open $496.08 $0.00
+01235 DELMONT SAW MILL
+26-02182 09/08/26 TRAILER PLANKS/DPW Open $1,586.25 $0.00
+01269 DISCOUNT HYDRAULICS
+26-02890 12/01/26 CHELSEAPTO/DPW Open $3,890.61 $0.00
+01281 JEFFREY DOUGLASS
+26-03108 12/15/26 J DOUGLASS CLOTHING ALLOWANCE Open $464.44 $0.00
+
+Page: 2
+
+Vendor #
+P.O, #
+
+01741
+26-03052
+
+01806
+
+26-00947
+26-03058
+
+01873
+
+26-03055
+
+02025
+26-03053
+
+02099
+26-03125
+
+02134
+26-03121
+
+02175
+26-03124
+
+02247
+26-02981
+
+02811
+26-03122
+
+03387
+26-03061
+
+03460
+26-02929
+
+03544
+26-03099
+
+03608
+26-02991
+
+03688
+26-0288
+
+03705
+26-03069
+
+03810
+26-03116
+
+03834
+
+PO Date
+
+12/07/26
+
+04/28/26
+12/07/26
+
+12/07/26
+
+12/07/26
+
+12/16/26
+
+42/16/26
+
+12/16/26
+
+12/01/26
+
+12/16/26
+
+12/07/26
+
+11/23/26
+
+12/14/26
+
+12101/26
+
+11/18/26
+
+12/08/26
+
+12/15/26
+
+Lower Township
+Bil List By Vendor Id
+
+Name
+Description Status
+
+GENTILIN! CHEVROLET, LLC
+TANK /DPW Open
+
+ANTHONY J HARVATT, Il, ESQ
+
+ZBA SOLICITOR SALARY (CONT.) Open.
+ZBA RESOLUTION VOUCHERS Open
+Vendor Total:
+HOME DEPOT
+MATERIALS/OPW Open
+
+HUNTER TRUCK SALES & SERVICE
+
+PARTS/DPW. Open
+EILEEN KREIS
+
+MEDICARE SUPPLEMENT Open
+THOMAS KEYWOOD
+
+MEDICAL CLAIMS Open
+BRUCE KLAUSING
+
+VISION REIMEBURSEMENT Open
+
+LAWSON PRODUCTS INC.
+
+SUPPLIES/DPW Open
+JAMES MOY
+
+VISION AND MEDICAL CLAIMS Open
+POGUE INC.
+
+PRE EMPLOYMENT/DPW Open
+
+V.E. RALPH & SON, INC.
+S,M,L,XL GLOVES & PEDAED PADS = Open
+
+PORTER LEE CORP
+BEAST EVIDENCE SYSTEMANNUAL Open
+
+SEAWAVE CORPORATION*
+Ad Villas 100 Project Open
+
+SOUTHERN NJ CHAPTER NIGP
+December 2026 QPA Meeting Open
+
+MICHAELA, SORENSEN
+COURT CONFLICT PROSECUTOR Open
+
+MUNICIPAL UTIL AUTH USAGE COST
+3RD QTR BILLING 7/15- 10/15/26 Open
+
+CAPE MAY COUNTY TREASURER/HAVE
+
+Amount
+
+$30.65
+
+$1,041.50
+$800.00
+$1,841.50
+
+$25.04
+
+$630.00
+
+$260.76
+
+$137.66
+
+$125.00
+
+$699.90
+
+$312.01
+
+$1,350.00
+
+$2,586.80
+
+$1,185.00
+
+$300.00
+
+$55.00
+
+$1,007.50
+
+$2,226.67
+
+Void Amount
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+42/17/2026
+
+PO Type
+
+12:40 PM
+
+Page: 3 Lower Township 12/17/2026
+Bill List By Vendor Id
+
+12:40 PM
+
+Vendor # Name
+P.O. # PO Date Description Status Amount Void Amount Contract PO Type
+03834 CAPE MAY COUNTY TREASURER/HAVE Account Continued
+26-03090 12/10/26 2026 PILOT MONIES 3rd & 4th Qt Open $2,970.49 $0.00
+03844 GIACOMO TROMBETTA
+26-03123 12/16/26 MEDICARE SUPPLEMENT Open $1,200.00 $0.00
+03899 UPS:
+26-03067 12/08/26 SHIPPING URINE TO STATE LAB Open $102.31 $0.00 PC1
+03974 VERIZON WIRELESS MDT POLICE
+26-03047 12/07/26 10/21/2026 TO 11/20/2026 MDTS Open $911.47 $0.00
+03985 VILLAS NAPAAUTO PARTS
+26-02954 11/24/26 RDS/SANT/RECY/DPW Open $3,905.25 $0.00
+04089 WIZARD'S FESTIVAL OF FUN, INC
+26-02434 10/07/26 FERRY MERRY CHRISTMAS Open $8,450.00 $0.00
+04097 CINTAS FIRST AID AND SAFETY
+26-03028 12/03/26 FIRST AID SUPPLIES/DPW Open $77.31 $0.00
+26-03056 12/07/26 BOCA FIRST AID SUPPLIES Open $32.57 $0.00
+26-03096 12/14/26 TOWNHALL RESTOCK 12/2/26 Open $35.16 $0.00
+
+Vendor Total: $146.04
+04266 NJ DEPT OF HEALTH&SENIOR SVCS.
+26-03114 12/15/26 Nov Dog License fees Open $34.80 $0.00
+05066 MICHAEL REEB
+26-03104 12/15/26 DJ SERVICES: CHRISTMAS PARADE Open $250.00 $0.00
+06038 ALIANO BROTHER GENERAL CONTACT
+26-00418 02/25/26 RES #2026-105 DPW BUILDING Open $542,884.72 $0.00 B
+2023 ATLANTIC TACTICAL INC
+26-03033 12/03/26 HIGH SPEED DUTY GEAR Open $975.85 $0.00
+5053 ANTHONY GRETO.
+25-00289 04/27/25 2025 EQUIPMENT ALLOWANCE Open $132.86 $0,00
+5055 MATTHEW GAMBLE
+25-00285 01/27/25 2025 EQUIPMENT ALLOWANCE Open $108.00 $0.00
+26-00840 04/14/26 2026 EQUIPMENT ALLOWANCE, Open $65.08 $0.00
+
+Vendor Total: $173.08
+5065 JAMES MCNULTY
+25-00295. 01/27/25 2025 EQUIPMENT ALLOWANCE Open $150.00 $0.00
+26-00849 04/14/26 2026 EQUIPMENT ALLOWANCE Open $123.49 $0.00
+
+Vendor Total: $273.49
+6071 UNITED UNIFORMS LIMITED LIAB
+26-02437 10/07/26 UNIFORMS PTL MIGUEL VALENCIA = Open. $1,098.00 $0.00
+
+26-02625, 10/29/26 UNIFORM SHIRT S/O SLUDER #619 Open. $65.00 $0.00
+
+Page: 4
+
+Vendor #
+P.O. #
+
+6071
+26-02834
+
+6079
+
+26-00273
+26-00831
+26-03110
+
+7062
+25-00272
+26-00830
+
+7098
+26-02528
+26-03111
+
+715,
+26-02486
+
+7228
+26-03051
+
+7310
+26-02945,
+
+7359
+256-00296
+26-00850
+
+7385
+25-00281
+
+7443
+26-00886
+
+7618
+26-03064
+
+7687
+26-03119
+
+7820
+
+25-00778
+25-03033,
+25-03082
+25-03094
+26-00419
+
+PO Date
+
+11/40/26
+
+01/27/25
+04/14/26
+12/15/26
+
+01/27/25
+04/14/26
+
+10/16/26
+12/15/26
+
+10/13/26
+
+12/07/26
+
+11/24/26
+
+01/27/25
+04/14/26
+
+01/27/25
+
+04/16/26.
+
+12/08/26
+
+12/16/26
+
+03/24/25
+1114/25
+14/24125,
+11/21/25
+02/25/26
+
+Name.
+Description Status Amount
+UNITED UNIFORMS LIMITED LIAB Account Continued
+ADMIN BADGES ORDER Open $1,188.00
+Vendor Total: $2,361.00
+KAITLIN BOYLE
+2025 EQUIPMENT ALLOWANCE Open $141.02
+2026 EQUIPMENT ALLOWANCE Open $38.95
+TRAINING PARKING REIMBURSEMENT Open $20.00
+Vendor Total: $199.97
+LOUIS BARTLESON
+2025 EQUIPMENT ALLOWANCE Open $150.00
+2026 EQUIPMENT ALLOWANCE Open $150.00
+Vendor Total: $300.00
+SHORE VETERINARIAN ANIMAL
+AC CALLOUTS SEPTEMBER 2026 Open $475.00
+AC CALLOUTS NOVEMBER 2026 Open $100.00
+Vendor Total: $575.00
+CALIBRE PRESS
+2027 STREET SURVIVAL SEMINAR Open $807.00
+SOUTH STATE INC.
+HP PATCH/IDPW Open $1,620.00 «
+CORELOGIC REAL ESTATE TAX SER
+KUHN 8-740 L-4.02 Open $1,194.36
+ANTHONY MICCICHE
+2025 EQUIPMENT ALLOWANCE Open $150.00
+2026 EQUIPMENT ALLOWANCE Open $137.78
+Vendor Total: $287.78
+JASON FELSING
+2025 EQUIPMENT ALLOWANCE Open $137.00
+R, MAXWELL CONSTRUCTION INC
+MUNICIPAL POOL BUILDING REPLAC Open $187,975.60
+MEGONIGAL ELECTRIC LLC
+REPLACE LIGHT TIMER @BENNETTS Open $450.00
+ENHANCED WEB SERVICES
+C LEWIS ELECTRONIC SIGNATURE = Open $29.95
+DEBLASIO & ASSOCIATES, P.C
+RES #25-136 POOL BUILDING 90K Open $3,000.00
+RES#25-249 CO#3 PHASE II Open $1,282.56
+RES 2025-380 LTC071 ARCTIC AVE Open $3,075.00
+RES 25-383 CO #1 LTC070 DEL Open $2,641.80
+
+RES #2026-106 DPW BUILDING
+
+Lower Township
+Bill List By Vendor Id
+
+Open $14,119.83
+
+Vold Amount
+
+$0.00
+
+$0.00
+$0,00
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+Contract
+
+12/17/2026
+
+PO Type
+
+ooo wD
+
+12:40 PM
+
+Page: 5
+
+Vendor #
+PO.#
+
+7820
+
+26-01476
+26-01747
+26-01922
+26-02319
+26-02814
+26-02839
+26-03086
+
+7839
+26-03127
+
+7921
+26-00302
+
+26-00856
+
+7929
+
+26-02912
+26-02987
+26-03021
+26-03041
+26-03060
+
+8197
+26-00264
+
+8211
+26-03095,
+
+8491
+25-00278
+26-00837
+
+8655
+26-03009
+
+8721
+26-00080
+26-02765
+
+8735
+26-00630
+
+8848
+26-02980
+
+26-03128
+
+PO Date
+
+06/16/26
+07/20/26
+08/07/26
+09/25/26
+11/10/26
+11/10/26
+12/10/26
+
+1216/26
+
+01/27/25
+04/14/26
+
+11/19/26
+12/01/26
+12/03/26
+12/03/26
+12/07/26
+
+01/28/26
+
+12/14/26
+
+01/27/25
+04/14/26
+
+12/03/26
+
+01/13/26
+11/06/26
+
+03/24/26
+
+12/01/26
+12/16/26
+
+Name
+Description
+
+DEBLASIO & ASSOCIATES, P.C
+
+RES#2026-210 ROTARY PHASE 2
+RES 2026-124 LTC071 ARCTIC
+
+RES 2026-267 LTC078 BEVERLY RD
+RES 202-313 LTC074 LINCOLN BLV
+RES#26-343 FINAL DESIGN CANAL
+RES 2026-337 LTC 078 BEVERLY
+PB ENGINEER VOUCHERS.
+
+JAMES DIETTERICH
+MEDICAL CLAIMS
+
+WILLIAM PORCH
+2025 EQUIPMENT ALLOWANCE
+
+2026 EQUIPMENT ALLOWANCE
+
+AMAZON CAPITAL SERVICES, INC
+COURT OFFICE SUPPLIES
+
+RELAYS & OFFICE SUPPLIES
+
+2026 & 2027 FOLDER YEAR LABELS
+NEW YEARS EVE SUPPLIES
+
+Lights for townhall
+
+GREAT AMERICAN FINANCIAL SERV
+LEASE MAIL MACHINE 1/26-12/26
+
+CONFIRES FIRE PROT SERV LLC
+MILLMAN CENTER INSPECTION
+
+PATRICK DUNN
+2025 EQUIPMENT ALLOWANCE
+2026 EQUIPMENT ALLOWANCE
+
+DOLLAR GENERAL
+SHELTER WATER STORM 11-26-26
+
+BLANEY, WEINBERG, & CURIO, PC
+RES 26-02 LABOR DNE 40K
+
+Prosecutor Middle Twp
+
+SURENIAN EDWARDS & NOLAN LLC
+Affordable Housing Res 23-13
+
+COMFORT NOW LLC
+RTUS CONFERENCE ROOM/OPW
+
+REC CENTER- BO!LER/BELT REPAIR
+
+Lower Township
+Bill List By Vendor Id
+
+Status Amount
+Account Continued
+Open $361.53
+Open $13,084.24
+Open $375.00
+Open $334.00
+Open $880.00
+Open $2,880.00
+Open $712.50
+Vendor Total: $42,746.46
+Open $393.29
+Open $51.90
+Open $122.97
+Vendor Total: $174.87
+Open $126.75
+Open $201.33
+Open $52.18
+Open $143.28
+Open $151.92
+Vendor Total: $675.46
+Open $650.00
+Open $280.00
+Open $150.00
+Open $12.38
+Vendor Total: $162.38
+Open $10.00
+Open $374.00
+Open $3,833.33
+Vendor Total: $4,207.33
+Open $320.00
+Open $626.50
+Open $1,331.75
+
+Void Amount
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+$0.00
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+Contract
+
+12/17/2026
+
+12:40 PM
+
+PO Type
+
+vooD
+
+PC1
+
+Page: 6
+
+Vendor #
+P.O.#
+
+8848
+
+8865
+26-03103
+
+8909
+26-03117
+
+8927
+26-03017
+
+9026
+26-03012
+
+26-03027
+
+9127
+
+26-03100
+
+9140
+26-03015,
+
+9166
+26-00420
+
+9169
+26-03081
+
+9180
+26-02988
+
+9224
+26-03092
+
+9309
+25-00305
+
+9316
+26-00062
+
+9367
+26-03088
+
+9391
+26-03098
+
+9447
+26-03120
+
+9453
+26-02889,
+
+PO Date
+
+12/15/26
+
+12/16/26
+
+12/03/26
+
+12/03/26
+12/03/26
+
+1215/26
+
+12/03/26
+
+02/25/26
+
+12/09/26
+
+1201/26
+
+12/11/26
+
+01/27/25
+
+01/12/26
+
+12/10/26
+
+12/14/26
+
+12/16/26
+
+11/49/26
+
+Name
+Description
+
+COMFORT NOW LLC
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+Account Continued
+
+Vendor Total:
+
+CAPE ENVIRONMENTAL TESTING LAB
+
+ATH QUARTER TESTING-BENNETT'S.
+
+COMCAST BUSINESS PD INTERNET
+COMCAST PD INTERNET #708748079
+
+TIM CASWELL.
+FALL SOCCER OFFICIAL
+
+STARR SEPTIC LLC
+FALL SOCCER-PORTA-POTS,
+LUXURY BATHROOM /DPW
+
+JR. TIGERS WRESTLING CLUB
+
+2026-2027 LEAGUE FEES
+
+BILL MULLIGAN
+FALL SOCCER OFFICIAL
+
+REMINGTON & VERNICK ENG II INC
+RES #2026-108 BOCA ROOF & HVAC
+
+EB EMPLOYEE SOLUTIONS LLC
+DEC 2026 DIFF CARD ADMIN
+
+ANTHONY BAKER ENTMT LLC
+DUO FOR CHRISTMAS PARADE
+
+CHRISTINA LEWIS
+‘CANDY REIMBURSEMENT
+
+NICHOLAS ROMANTINO
+2025 EQUIPMENT ALLOWANCE
+
+THE BELASCO LAW FIRM LLC
+RES 26-01 DNE $140K
+
+CANON U.S.A, INC
+LARGE FORMAT MAINTENANCE
+
+IRON MOUNTAIN INCORPORATED
+UNPAID INVOICE- DOCUVAULT
+
+JENNIFER FLECK
+PARKING REIMBURSEMENT
+
+CAPITAL ONE TRADE CREDIT
+MONTHLY REC. NOVEMBER '26
+
+Open
+
+Open
+
+Open
+
+Open
+Open
+Vendor Total:
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Open
+
+Amount
+
+$1,958.25
+
+$110.00
+
+$2,049.21
+
+$780.00
+
+$158.00
+$1,448.00
+
+$1,606.00
+
+$600.00
+
+$760.00
+
+$900.00
+
+$3,926.00
+
+$850.00
+
+$141.83
+
+$135.74
+
+$6,617.13
+
+$6,323.33
+
+$168.05
+
+$25.00
+
+$513.96
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+PO Type
+
+12/17/2026
+12:40 PM
+
+Page: 7
+
+Vendor #
+PO.#
+
+9463
+26-03107
+
+9487
+26-03031
+
+9495
+26-02619
+
+9530
+26-03016
+
+9534
+26-00842
+
+9535
+25-00282
+
+9543
+26-03126
+
+9589
+
+26-03023
+26-03057
+26-03097
+
+BLAUE
+
+25-02156
+
+CARROT
+26-03042
+
+DOUGHERT
+26-03129
+
+EVANROOS
+26-03020
+
+LOWER
+26-03084
+
+MICHAO15.
+26-02520
+
+PRINCE
+26-03018
+
+SEASH
+26-03024
+
+PO Date
+
+12/15/26
+
+12/03/26
+
+10/29/26
+
+12/03/26
+
+04/44/26
+
+01/27/25
+
+12/6/26
+
+12/03/26
+12/07/26
+12/14/26
+
+08/08/25,
+
+12/03/26
+
+12/17/26
+
+12/03/26
+
+12/10/26
+
+10/16/26
+
+42/03/26
+
+12/03/26
+
+Lower Township
+Bill List By Vendor Id
+
+Name
+Description Status
+
+AT&T ENTERPRISES, LLC
+FS MOBILE DEVICES 10/27-11/26 Open
+
+PICTURE PERFECT TRANSPORT
+FERRY MERRY CHRISTMAS 12/13/26 Open.
+
+BLUE VOICE INC.
+CORE + WORKSPACE 12/26-11/27 Open
+
+Dan Harvey
+FALL SOCCER OFFICIAL Open
+
+James Gestwicki
+
+2026 EQUIPMENT ALLOWANCE Open
+Catherine DelGuidice
+
+2025 EQUIPMENT ALLOWANCE Open
+Robert Osborn
+
+VISION REIMBURSEMENT Open
+
+South Jersey Culligan
+PD WATER DELIVERY 11/18/2026 Open
+
+BOCA WATER Open
+TOWNHALL WATER RESTOCK 11/18 Open
+Vendor Total:
+
+LAUER ASSOCIATES INC
+
+PHASE || FOSTER HOUSE Open
+FREEDOM AND GLORY
+
+FLAGS FOR TOWNSHIP: Open
+GEORGIA DOUGHERTY
+
+MEDICAL CLAIM- DENTAL Open
+
+Evan Ridgeway
+
+FALL SOCCER OFFICIAL Open
+LOWER TOWNSHIP:
+
+DIFF CARD USAGE NOV 2026 Open
+Michael Moore
+
+FERRY MERRY CHRISTMAS DUO. Open
+
+STEPHEN PRINCE JR
+FALL SOCCER OFFICIAL Open
+
+SEASHORE COMMUNITY CHURCH
+2026 NOVEMBER WARMING CENTER Open
+
+Amount
+
+$153.99
+
+$450.00
+
+$12,000.00
+
+$80.00
+
+$150.00
+
+$150.00
+
+$75.00
+
+$330.66
+$60.66
+$40.66
+$431.98
+
+$1,000.00
+
+$326.48
+
+$1,136.05
+
+$320.00
+
+$24,949.83
+
+$500.00
+
+$700.00
+
+$5,010.00
+
+Void Amount
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$0.00
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+Contract
+
+PO Type
+
+12/17/2026
+12:40 PM
+
+Page: 8
+
+Vendor #
+P.O. #
+
+SURETY
+26-03039
+
+VINCEO05
+26-03019
+
+PO Date
+
+12/03/26
+
+12/03/26
+
+Name
+Description
+
+SURETY TITLE OCEAN CITY
+BLOCK 652 LOT 1
+
+Vincent Mitchum,
+FALL SOCCER OFFICIAL
+
+Lower Township
+Bill List By Vendor Id
+
+Status
+
+Open
+
+Open
+
+Amount
+
+$81.18
+
+$100.00
+
+Void Amount — Contract
+
+$0.00
+
+$0.00
+
+PO Type
+
+1217/2026
+12:40 PM
+
+Total Purchase Orders:
+
+138 Total P.O. Line Items: 0 Total List Amount:
+
+$1,024,871.28 Total Void Amount: $0.00
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+RESOLUTION #2026-389
+
+STREET END BULKHEAD
+
+1
+i
+|
+|
+|
+|
+Title: A RESOLUTION AUTHORIZING ADVERTISEMENT OF A NOTICE TO BIDDERS FOR VILLAGE ROAD |
+NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Lower, County of |
+Cape May, State of New Jersey, that the Township Clerk is hereby authorized to advertise a Notice to Bidderson
+the Township Website on December 23, 2026. /
+|
+BE IT FURTHER RESOLVED that the Bid Documents and drawings for the proposed work for the Village |
+Road Street End Bulkhead are hereby approved and are available through DeBlasio & Associates.
+
+FURTHER RESOLVED that sealed proposals will be received by the Lower Township Clerk's Office, 2600
+Bayshore Road, Villas, NJ on Tuesday, January 12, 2027 at 10 a.m. prevailing time for the Village Road Street End
+Bulkhead,
+
+MOTION [SECOND [AYE NAY RECUSE [ABSTAIN [ABSENT |
+CONRAD ¥ x
+
+WAREHAM | _< x
+
+ROY x -
+
+COOMBS X
+SIPPEL x —
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify |
+the foregoing to be a true and exact copy of a resolution duly authorized by the Township Counc at a meeting held on
+December 21, 2026. ge (2
+‘ K hes bog fy OI
+Karen 8. Fourier, 2 Tonstip Clerk
+
+
+Title:
+
+WHEREAS, the following applicants have submitted applications for renewal of their trailer park licenses
+
+TOWNSHIP OF LOWER, COUNTY OF CAPE MAY, STATE OF NEW JERSEY
+
+RESOLUTION #2027-390
+
+RENEWAL OF TRAILER PARK LICENSES FOR THE YEAR 2027
+
+for the year 2027; and
+
+WHEREAS, the appropriate license fees have been received and the real estate taxes on subject
+properties are current.
+
+NOW, THEREFORE, BE IT RESOLVED by the Township Council of the Township of Lower, County
+of Cape May, State of New Jersey that the renewal of the following trailer park licenses for the year 2027 are
+
+hereby approved:
+NAME LOCATION
+NHC-NJ 102 LLC t/a Cape May Crossing 878 Route 109 South
+William & Sharon Herker ta Cape May Landing 755 Route 9
+William & Sharon Herker ta Cape Meadows 306 Route 9
+Vicki Timberman ta Broadway Mobile Park, LLC 1115 Seashore Road
+LGC Shaw, LLC 5200 Shawcrest Road
+MOTION | SECOND | AYE NAY RECUSE | ABSTAIN | ABSENT
+
+CONRAD < x
+
+WAREHAM x x
+
+ROY x
+
+COOMBS K _ ;
+
+SIPPEL x
+
+|, Karen S. Fournier, Township Clerk of the Township of Lower, County of Cape May, State of New Jersey, do hereby certify
+the foregoing to be a true and exact copy of a resolution duly authorized by the Township Council at a meeting held on
+December 21, 2026.
+
+ry
+
+J aa
+a Vf
+bane
+
+oe ~
+Karen S. Fournier, Township Clerk
+

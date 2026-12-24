@@ -1,0 +1,182 @@
+[
+ {
+  "bodies": [
+   "Township Council"
+  ],
+  "bytes": 102433,
+  "chars": 5339,
+  "context": "Resolutions | Minutes",
+  "entity": "Lower Township",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://townshipoflower.org/mayor.php",
+  "id": "1d50a26f1248",
+  "kind": "minutes",
+  "link_text": "Minutes",
+  "ocr": true,
+  "source_id": "lt-council",
+  "text_path": "docs/2026/lt-council/1d50a26f1248.txt",
+  "url": "https://townshipoflower.org/uploadfiles/Dec%207%20Minutes.pdf"
+ },
+ {
+  "bodies": [
+   "Township Council"
+  ],
+  "bytes": 1719418,
+  "chars": 18758,
+  "context": "Agenda Packet | Resolutions",
+  "entity": "Lower Township",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://townshipoflower.org/mayor.php",
+  "id": "ef165d07f2a2",
+  "kind": "resolution",
+  "link_text": "Resolutions",
+  "ocr": true,
+  "source_id": "lt-council",
+  "text_path": "docs/2026/lt-council/ef165d07f2a2.txt",
+  "url": "https://townshipoflower.org/uploadfiles/Dec%2021%20Resolutions.pdf"
+ },
+ {
+  "bodies": [
+   "Board of Commissioners"
+  ],
+  "bytes": 120946,
+  "chars": 7801,
+  "context": "commissionersmeetings >\n            2026 | December 9, 2026 | Minutes | Board of Commissioners - 12/23/26",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2026",
+  "id": "7a089fc63f01",
+  "kind": "minutes",
+  "link_text": "December 9, 2026 | Minutes | Board of Commissioners",
+  "ocr": false,
+  "source_id": "ww-commissioners",
+  "text_path": "docs/2026/ww-commissioners/7a089fc63f01.txt",
+  "url": "https://wildwoodnj.gov/uploads/documents/1798031902_December%209,%202026%20Regular%20Minutes.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 94175,
+  "chars": 892,
+  "context": "Public Notices | Notice of Change in Public Notice Procedure - Posted 12/23/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "ba42b08b45f6",
+  "kind": "notice",
+  "link_text": "Notice of Change in Public Notice Procedure",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/ba42b08b45f6.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1798033492_Notice%20of%20Change%20in%20Public%20Notice%20Procedure.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 117052,
+  "chars": 4897,
+  "context": "Public Notices | Resolution No. 511-12-26 - Awarding Towing Services Contract to Bob's Auto Body - Posted 12/23/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "7164bcc01e7b",
+  "kind": "resolution",
+  "link_text": "Resolution No. 511-12-26 - Awarding Towing Services Contract to Bob's Auto Body",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/7164bcc01e7b.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1798033452_Resolution%20NO.%20511-12-26%20-%20Awarding%20Towing%20Service%20Contract%20to%20Bob's%20Auto%20Body.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 118518,
+  "chars": 4730,
+  "context": "Public Notices | Resolution NO. 510-12-26 - Authorizing Professional Service Contract with DeBlasio & Associates P.C. for Safe Streets for all (SS4A) Supplemental Planning Projects - Posted 12/23/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "46b18b79c48e",
+  "kind": "resolution",
+  "link_text": "Resolution NO. 510-12-26 - Authorizing Professional Service Contract with DeBlasio & Associates P.C. for Safe Streets for all (SS4A) Supplemental Planning Projects",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/46b18b79c48e.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1798033392_Resolution%20No.%20510-12-26%20-%20Authorizing%20Professional%20Service%20Contract%20with%20DiBlasio%20&%20Asociates,%20P.C.%20for%20Safe%20Streets%20for%20all%20SS4A%20Supplemental%20Planning%20Project.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 100171,
+  "chars": 2094,
+  "context": "Public Notices | Resolution No. 507-12-26 - Authorizing Mayor to Execute Grant Award Contract with the County of Cape May, Divisions of Culture & Heritage, Local Arts Programs Grant - Posted 12/23/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "420af21e7260",
+  "kind": "resolution",
+  "link_text": "Resolution No. 507-12-26 - Authorizing Mayor to Execute Grant Award Contract with the County of Cape May, Divisions of Culture & Heritage, Local Arts Programs Grant",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/420af21e7260.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1798033290_Resolution%20No.%20507-12-26%20-%20Authorizing%20the%20Mayor%20to%20execute%20Grant%20Award%20Contract%20with%20the%20County%20of%20Cape%20May,%20Division%20of%20Culture%20&%20Heritage.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 88375,
+  "chars": 1900,
+  "context": "Public Notices | Resolution No. 505-12-26 - Amending Contract with Triad Associates for Grant Coordinator Services - Posted 12/23/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "72b50e2916fb",
+  "kind": "resolution",
+  "link_text": "Resolution No. 505-12-26 - Amending Contract with Triad Associates for Grant Coordinator Services",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/72b50e2916fb.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1798033191_Resolution%20No.%20505-12-26%20-%20Amending%20contract%20with%20Triad%20Associates%20for%20Grant%20Coordinator%20Services.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 84395,
+  "chars": 963,
+  "context": "Public Notices | Ordinance No. 1370-26, Establishing Titles and Salary Ranges for Officers and Employees - Final - Posted 12/23/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "6c3642f8a81e",
+  "kind": "notice",
+  "link_text": "Ordinance No. 1370-26, Establishing Titles and Salary Ranges for Officers and Employees - Final",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/6c3642f8a81e.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1798032951_Ordinance%20No.%201370-26,%20Establishing%20Titles%20and%20Salary%20Ranges%20for%20Officers%20and%20Employees.pdf"
+ },
+ {
+  "bodies": [
+   "Public notices"
+  ],
+  "bytes": 84655,
+  "chars": 927,
+  "context": "Public Notices | Ordinance No. 1369-26, Amending General Ordinances of Wildwood Establishing No-Wake Restrictions for Motor Vehicles on Flooded Roadways - Final - Posted 12/23/2026",
+  "entity": "Wildwood",
+  "found_at": "2026-12-24T09:46:15+00:00",
+  "found_on": "https://wildwoodnj.gov/publicnotices",
+  "id": "4cd65e608acd",
+  "kind": "notice",
+  "link_text": "Ordinance No. 1369-26, Amending General Ordinances of Wildwood Establishing No-Wake Restrictions for Motor Vehicles on Flooded Roadways - Final",
+  "ocr": false,
+  "source_id": "ww-notices",
+  "text_path": "docs/2026/ww-notices/4cd65e608acd.txt",
+  "url": "https://wildwoodnj.gov/publicnotice/1798032817_Ordinance%20No.%201369-26,%20Amending%20General%20Ordinances%20of%20the%20City%20of%20Wildwood%20establishing%20No-Wake%20Restrictions%20for%20Motor%20Vehciles%20on%20Flooded%20Roadways.pdf"
+ }
+]

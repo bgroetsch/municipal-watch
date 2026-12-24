@@ -1,0 +1,170 @@
+SOURCE: https://wildwoodnj.gov/uploads/documents/1798031902_December%209,%202026%20Regular%20Minutes.pdf
+ENTITY: Wildwood
+LINK TEXT: December 9, 2026 | Minutes | Board of Commissioners
+CONTEXT: commissionersmeetings >
+            2026 | December 9, 2026 | Minutes | Board of Commissioners - 12/23/26
+FOUND: 2026-12-24T09:46:15+00:00
+
+  
+REGULAR COMMISSION MINUTES OF THE WILDWOOD 
+COMMISSIONERS IN THE COUNTY OF CAPE MAY, NEW JERSEY 
+ 
+Wednesday, December 9, 2026 
+Commissioner’s Meeting Room 
+Time: 5:00 p.m. 
+ 
+MEETING CALLED 
+Meeting called to order by the Mayor.  
+ 
+PLEDGE OF ALLEGIANCE 
+Commissioner Mikulski leads in the Pledge of Allegiance to the Flag.  
+ 
+ROLL CALL 
+City Clerk called the roll and the following Commissioners answered to their names: 
+  McConnell – here (via zoom), Mikulski – here, Troiano - here 
+ 
+OTHERS ATTENDING 
+Steven Morris, Solicitor 
+Lisa A. Brown, City Clerk 
+Sallyann Burke, Aide to City Clerk 
+ 
+OPEN PUBLIC MEETING ANNOUNCEMENT 
+As per N.J.S.A. 10:4-12, the City Clerk read the Open Public Meetings Act Announcement. 
+ 
+PRESENTATIONS:  None. 
+ 
+APPROVAL OF MINUTES: 
+November 24, 2026 Regular Meeting 
+ 
+MOTION: McConnell  SECOND: Mikulski 
+ROLL CALL: McConnell – Yes, Mikulski – Yes, Troiano – Yes 
+ 
+ORDINANCES:   
+1369-26 Ordinance Amending the General Ordinances of the City of Wildwood establishing No-Wake 
+Restrictions for Motor Vehicles on Flooded Roadways 
+(INTRODUCTION/FIRST READING) 
+ 
+MOTION: Troiano  SECOND: Mikulski 
+ROLL CALL: McConnell – Yes, Mikulski – Yes, Troiano – Yes 
+The Mayor announced Ordinance No. 1369-26 has passed First Reading 
+ 
+1370-26 Ordinance Establishing Titles and Salary Ranges for Officers and Employees of the City of 
+Wildwood 
+(INTRODUCTION/FIRST READING) 
+ 
+MOTION: Troiano  SECOND: Mikulski 
+ROLL CALL: McConnell – Yes, Mikulski – Yes, Troiano – Yes 
+The Mayor announced Ordinance No. 1370-26 has passed First Reading 
+ 
+EARLY PUBLIC COMMENT:   None. 
+ 
+RESOLUTIONS:  City Clerk read the resolutions listed on the agenda.  
+ 
+476-12-26 Authorizing Transfers between Budget Appropriations 
+477-12-26 Authorizing award of an Emergency Repair contract to Perna Finnigan, Inc. for Sewer Repairs at 
+Wildwood Avenue in the amount not to exceed $68,848.91 
+478-12-26 Authorizing award of an Emergency Repair contract to Perna Finnigan, Inc. for Sewer Repairs at 
+Pine and Pacific Avenues in the amount not to exceed $27,279.17 
+479-12-26 Authorizing a three (3) year Shared Services Agreement with the Borough of West Wildwood 
+for Emergency Medical Services and Fire Services commencing January 1, 2027 through 
+December 31, 2029 
+480-12-26 Authorizing a six (6) year Shared Services Agreement with the County of Cape May for Board 
+of Health Services commencing January 1, 2027 through December 31, 2027 
+481-12-26 Awarding bid to Charla Lewis for concessions contract to provide Fitness/Yoga Classes on the 
+City Beach for a term of four (4) years (2027-2030) for a total contract amount of $10,115.86 
+  
+482-12-26 Awarding bid to Billy’s Beach Service for concessions contract to provide Chair and Umbrella 
+Rentals on the City Beach for a term of four (4) years (2027-2030) for a total contract amount of 
+$219,177.03 
+483-12-26 Authorizing advertisement and Notice to Bidders for Concessions Contract to sell Ice Cream on 
+the City Beach to be published on the City’s official website on December 10, 2026, in the Press 
+of Atlantic City on December 15, 2026 and the Cape May County Herald on December 16, 2026 
+with bids to be received on Tuesday, December 29, 2026 at 10:00am 
+484-12-26 Authorizing advertisement and Notice to Bidders for Concessions Contract to sell Iced Coffee on 
+the City Beach to be published on the City’s official website on December 10, 2026 with bids to 
+be received on December 22, 2026 at 10:00am 
+485-12-26 Authorizing the release of an Irrevocable Letter of Credit to Crest Savings Bank re: 209 E. 
+Schellenger Avenue in the amount of $12,715.20 
+486-12-26 Authorizing the release of an Irrevocable Letter of Credit to Crest Savings Bank re: 209 E. 
+Schellenger Avenue and 3501-11 Pacific Avenue in the amount of $48,936.00 
+487-12-26 Approving Change Order No. 3A as submitted by Appalachia Hydrogeologic & Environmental 
+Consulting, LLC on behalf of FM Schiavone Construction re: LCP Critical Wildlife Habitat 
+Plantings & Pathway/Walkway Final Surfacing – Wildwood Back Bay Landfill to furnish and 
+install a temporary irrigation system (increase of $24,024.00 for a new contract amount of 
+$939,332.56) 
+488-12-26 Amending contract with Core & Main for the purchase of water works service goods, meter 
+setters, curb stops, repair clamps and other various related parts for the Wildwood Water Utility 
+(increase of $50,000.00 for a new contract amount of $574,356.94) 
+489-12-26 Declaring Delta Dental as the City of Wildwood Dental Insurance Provider for a term of one-
+year, effective January 1, 2027 – December 31, 2027 
+490-12-26 Declaring Vision Service Plan (VSP) as the City of Wildwood Vision Insurance Provider for a 
+term of one-year, effective January 1, 2027 – December 31, 2027 
+491-12-26 Authorizing option to extend Shared Services Agreement with the City of North Wildwood for 
+Municipal Tax Assessor for a period of one-year beginning January 1, 2027 through December 
+31, 2027 
+492-12-26 Authorizing Emergency Contract with Anzelone Electric Company for Emergency Damaged 
+Electrical Main Service at the Recreation Center in the amount not to exceed $9,125.00 
+493-12-26 Authorizing refund to the County of Cape May for unused Land of the Free grant funds in the 
+amount of $2,708.34 
+494-12-26 Authorizing refund to the County of Cape May for unused Youth Arts Program grant funds in 
+the amount of $3,075.00 
+495-12-26 Authorizing Site Access Agreements and Work Authorizations for the Otten’s Harbor Flood 
+Mitigation Project - Bulkhead Improvements 
+496-12-26 Authorizing the payment of bills in the amount of $5,722,470.87 dated December 9, 2026 
+497-12-26 Authorizing filing of all reports and other data contained in this agenda 
+498-12-26 Authorizing a Shared Service Agreement with the Greater Wildwood Tourism Improvement and 
+Development Authority for EMT Staffing at the Wildwood Convention Center  
+499-12-26 Authorizing payment of bills – Additional 1 in the amount of $441,022.89 dated December 9, 
+2026 
+500-12-26 Authorizing payment of bills – Additional 2 in the amount of $25,000.00 dated December 9, 
+2026 
+ 
+ 
+MOTION: McConnell   SECOND: Mikulski 
+ROLL CALL: McConnell – Yes, Mikulski – Yes, Troiano – Yes  
+ 
+REPORTS: 
+•Engineers Report – On file in the City Clerk’s Office.  
+ 
+ANNOUNCEMENTS:   
+• The Mayor announced that the next Board of Commissioner’s Meeting is scheduled for Tuesday, December 
+   22, 2026 at 3:00pm 
+ 
+COMMUNICATIONS:  None. 
+ 
+NEW BUSINESS:   
+• Raffle Application as submitted by Cape May Chamber Education Foundation for an event to be held on      
+  October 20, 2027 located at 4501 Boardwalk (50/50) 
+ 
+MOTION: McConnell   SECOND: Mikulski 
+ROLL CALL: McConnell – Yes, Mikulski – Yes, Troiano – Yes  
+ 
+OLD BUSINESS:  None. 
+ 
+  
+PUBLIC COMMENT:  During regularly scheduled Board of Commissioners Meeting.  Remarks will limit to 
+five (5) minutes per person.  The City Clerk will be keeper of time and advise speaker when time has expired.  
+Each member of the public will be permitted to speak only once per meeting.  Criticism of public employees 
+will be directed to the Human Resources Department during work hours only. 
+ 
+ADJOURNED: There being no further business to discuss, this meeting was adjourned at 5:04 pm.  Remarks 
+as typed highlighted not verbatim as to subject matter. 
+ 
+MOTION: McConnell SECOND: Mikulski 
+ROLL CALL: McConnell – Yes, Mikulski – Yes, Troiano – Yes  
+ 
+ 
+___________________________________________ 
+Krista McConnell, COMMISSIONER 
+ 
+___________________________________________ 
+Steve Mikulski, COMMISSIONER 
+ 
+___________________________________________ 
+Ernest Troiano, Jr., MAYOR 
+ 
+ 
+ATTEST:____________________________________ 
+Lisa A. Brown, City Clerk  
+ 
+DATE MINUTES APPROVED: December 22, 2026 
