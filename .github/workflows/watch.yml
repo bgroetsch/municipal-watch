@@ -1,14 +1,11 @@
 name: Nightly municipal watch
 
 on:
-  schedule:
-    # 1:20 AM Eastern, year-round (adjusts for daylight saving);
-    # finished well before the 6:05 AM Eastern brief.
-    - cron: "20 1 * * *"
-      timezone: "America/New_York"
-  push:   # the GitHub catch-up task starts a run by updating this file
-    branches: [main]
-    paths: ["triggers/watch.txt"]
+  # Retired 2026-12-28: collection moved off GitHub. Nightly schedule and the
+  # catch-up push trigger removed; manual "Run workflow" still works.
+  # To restore, put back:
+  #   schedule: [{cron: "20 1 * * *", timezone: "America/New_York"}]
+  #   push: {branches: [main], paths: ["triggers/watch.txt"]}
   workflow_dispatch:
     inputs:
       only:
