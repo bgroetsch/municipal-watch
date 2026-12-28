@@ -114,12 +114,25 @@ class Fetcher:
         self.s.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
         self._browser = None
         self._pw = None
+        self.last: dict = {}  # what the most recent fetch actually returned
+
+    @staticmethod
+    def _describe(html: str) -> dict:
+        soup = BeautifulSoup(html or "", "lxml")
+        title = soup.title.get_text(" ", strip=True) if soup.title else ""
+        body = soup.get_text(" ", strip=True)
+        return {"title": title[:120], "anchors": len(soup.find_all("a", href=True)),
+                "bytes": len(html or ""), "text": body[:300]}
 
     def html(self, url: str) -> str:
         """Return page HTML. Falls back to a headless browser on errors/blocks."""
         err = None
         try:
             r = self.s.get(url, timeout=45)
+            self.last = {"via": "http", "status": r.status_code, "final_url": r.url,
+                         "server": r.headers.get("Server", ""),
+                         "ctype": r.headers.get("Content-Type", ""),
+                         **self._describe(r.text if "html" in r.headers.get("Content-Type", "") else "")}
             if r.status_code == 200 and "json" in r.headers.get("Content-Type", ""):
                 return json_to_html(r.json())
             if r.status_code == 200 and "<a" in r.text.lower():
@@ -141,6 +154,7 @@ class Fetcher:
             page = self._browser.new_page(user_agent=UA)
             page.goto(url, wait_until="networkidle", timeout=60_000)
             html = page.content()
+            self.last = {"via": "browser", "final_url": page.url, **self._describe(html)}
             page.close()
             return html
         except Exception as e:  # playwright missing or page failed
@@ -351,14 +365,17 @@ def run(only: str | None = None, dry: bool = False) -> int:
     new_total = 0
 
     for sid, src in sources.items():
-        if only and sid != only:
+        if only and sid not in only.split(","):
             continue
         h = health.setdefault(sid, {})
         print(f"[{sid}] {fill(src['url'])}")
         try:
             docs, raw = crawl(fetcher, src)
             if raw == 0:
-                raise RuntimeError("no document links found (page changed or blocked?)")
+                d = getattr(fetcher, "last", {}) or {}
+                print(f"    diag: {json.dumps(d)[:900]}", file=sys.stderr)
+                what = f"{d.get('via')} HTTP {d.get('status', '?')}, title {d.get('title')!r}, {d.get('anchors')} links"
+                raise RuntimeError(f"no document links found (page changed or blocked?) [{what}]")
         except Exception as e:
             h["consecutive_failures"] = h.get("consecutive_failures", 0) + 1
             h["last_error"] = f"{type(e).__name__}: {e}"[:300]
